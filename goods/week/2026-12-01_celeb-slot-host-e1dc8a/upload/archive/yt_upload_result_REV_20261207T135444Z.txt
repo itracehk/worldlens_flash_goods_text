@@ -1,0 +1,10 @@
+video_id=1OhyuGGjOXI
+privacy=public
+studio=https://studio.youtube.com/video/1OhyuGGjOXI/edit
+watch=https://youtu.be/1OhyuGGjOXI
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+source=youtube_confirmed_public
+synced_at=2026-12-01T17:40:11Z
+title=黃仁勳｜私人風波→辭職空窗與復職定錨

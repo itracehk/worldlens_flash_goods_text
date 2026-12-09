@@ -1,0 +1,8 @@
+video_id=PdD1DGPYe7g
+privacy=—
+studio=https://studio.youtube.com/video/PdD1DGPYe7g/edit
+watch=https://youtu.be/PdD1DGPYe7g
+source=sync_yt_to_goods
+synced_at=2026-12-07T13:54:44Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun

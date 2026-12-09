@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 3,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_03.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_03.jpg",
+      "response": {
+        "history": {
+          "id": "QuFZDri9k0KFmKiectMi",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "8nRC4SkdM88QXXC9i0iP",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144123457_997c03ca_1796144123566_fe902808.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144123457_997c03ca_1796144123693_38e2202c.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796144101933,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "QuFZDri9k0KFmKiectMi"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_03_openart_raw.jpg",
+      "shot": "3",
+      "label": "分鏡3｜階段一：家族信託 1400 億美元與高管任用壓力（00:48 – 01:36）"
+    }
+  ]
+}

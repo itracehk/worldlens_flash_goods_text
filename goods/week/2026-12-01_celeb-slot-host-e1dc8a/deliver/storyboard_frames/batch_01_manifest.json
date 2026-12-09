@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 1,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_01.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_01.jpg",
+      "response": {
+        "history": {
+          "id": "JFVwa3SV70Rb9G3Pm37Y",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "sRXxJD9joKFuGXJl5SoE",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796143986662_4e827b73_1796143986724_836f8a90.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796143986662_4e827b73_1796143986876_cbf3a820.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796143966166,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "JFVwa3SV70Rb9G3Pm37Y"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_01_openart_raw.jpg",
+      "shot": "1",
+      "label": "分鏡1｜開場：半個月劇烈轉折與三段主線（00:00 – 00:26）"
+    }
+  ]
+}

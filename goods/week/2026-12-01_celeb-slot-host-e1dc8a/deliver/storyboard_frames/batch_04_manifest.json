@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 4,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_04.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_04.jpg",
+      "response": {
+        "history": {
+          "id": "51HZNIwu2sOFmNQeJ9HH",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "2ZIovIpZbtHI7qCAVYG5",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144152260_f3695c7a_1796144152442_1943b2ad.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144152260_f3695c7a_1796144152748_3101efae.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796144131640,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "51HZNIwu2sOFmNQeJ9HH"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_04_openart_raw.jpg",
+      "shot": "4",
+      "label": "分鏡4｜階段二：11/8 調查與 11/12 閃電交棒空窗（01:36 – 02:18）"
+    }
+  ]
+}

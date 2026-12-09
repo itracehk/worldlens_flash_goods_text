@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06_celeb-slot-host-4f18db",
+  "batch": 4,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_04",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_04/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "26NF6SyOYJYaIYZ7nPwY",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "vrhiMgfcIM7E76Cx1Woq",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796548256733_8bd20cc4_1796548256794_a090fa8c.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796548256733_8bd20cc4_1796548256974_e6e42010.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796548235167,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "26NF6SyOYJYaIYZ7nPwY"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_04/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_04/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 77.79,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "4",
+      "label": "分鏡4｜階段二｜百款鏡框與明星聯名破圈"
+    }
+  ]
+}

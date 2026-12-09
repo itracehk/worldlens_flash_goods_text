@@ -1,0 +1,20 @@
+[
+  {
+    "rid": "RES-01",
+    "lib_id": "bd8fc831cf3f0636eb83f5be4943a388",
+    "local_ref": "assets/storyboard_refs/RES-01.jpg",
+    "copied_from": "bd8fc831cf3f0636eb83f5be4943a388"
+  },
+  {
+    "rid": "RES-02",
+    "lib_id": "ec0c66c83d53294c8483f6b321d183be",
+    "local_ref": "assets/storyboard_refs/RES-02.svg",
+    "copied_from": "ec0c66c83d53294c8483f6b321d183be"
+  },
+  {
+    "rid": "RES-03",
+    "lib_id": "aa625b9cde5b405ac2c60cc9afa0f86c",
+    "local_ref": "assets/storyboard_refs/RES-03.svg",
+    "copied_from": "aa625b9cde5b405ac2c60cc9afa0f86c"
+  }
+]

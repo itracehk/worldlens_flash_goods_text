@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-31b1f6",
+  "batch": 1,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_01",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_01/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "oEWTVzsCinNz948pY7rv",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "2dQZ91Of4DqgXJ4iqFuC",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480144378_9f85000f_1796480144517_2af7e152.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480144378_9f85000f_1796480144751_9f72a80d.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796480124969,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "oEWTVzsCinNz948pY7rv"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_01/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_01/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 70.03,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "1",
+      "label": "分鏡1｜下階觀察｜現金流壓力與海外加碼懸念"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-08_celeb-slot-host-7000a2",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-08-PLATE": {
+      "reuse_key": "openart-2026-12-08_celeb-slot-host-7000a2-shot-08",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_08/plate.png",
+      "title": "鏡8 OpenArt 滿幅資訊圖",
+      "local_ref": "deliver/shot_pieces/shot_08/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 8,
+      "name": "結尾｜帶走這兩件核心事實",
+      "t0": "00:00.000",
+      "t1": "01:03.000",
+      "layers": [
+        {
+          "rid": "SHOT-08-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          },
+          "out": {
+            "at": "01:03.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 8,
+    "kind": "shot_piece"
+  }
+}

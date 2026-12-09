@@ -1,0 +1,9 @@
+video_id=VVzp4mp__oQ
+privacy=—
+studio=https://studio.youtube.com/video/VVzp4mp__oQ/edit
+watch=https://youtu.be/VVzp4mp__oQ
+source=sync_yt_to_goods
+synced_at=2026-12-07T13:54:43Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=薩勒曼 Salman｜千億體育與沙漠城｜2026年12月6日

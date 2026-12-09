@@ -1,0 +1,339 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "RES-01": {
+      "reuse_key": "elon-musk-royal-society-crop",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg",
+      "title": "馬斯克肖像",
+      "license_note": "Commons｜署名見 META",
+      "lib_id": "f339d0c185b0650880b5fb215c205e14",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-02": {
+      "reuse_key": "spacex-logo-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/SpaceX-Logo.svg",
+      "title": "SpaceX 黑字透明標誌",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "c398156a443c171a4c658bd8d612ab8c",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    },
+    "RES-03": {
+      "reuse_key": "fcc-official-seal-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/2/23/Seal_of_the_Federal_Communications_Commission.svg",
+      "title": "美國聯邦通訊委員會 FCC 徽章",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "cdc43c05cfc135596602d9c7c5017d72",
+      "local_ref": "assets/storyboard_refs/RES-03.svg"
+    },
+    "RES-04": {
+      "reuse_key": "tesla-motors-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg",
+      "title": "特斯拉官方標誌",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "1c32e840b1679569c0055a0ede126e7a",
+      "local_ref": "assets/storyboard_refs/RES-04.svg"
+    },
+    "SHOT-01-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-01",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_01.png",
+      "title": "鏡1 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_01.png"
+    },
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_02.png",
+      "title": "鏡2 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_02.png"
+    },
+    "SHOT-03-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-03",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_03.png",
+      "title": "鏡3 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_03.png"
+    },
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_04.png",
+      "title": "鏡4 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_04.png"
+    },
+    "SHOT-05-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-05",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_05.png",
+      "title": "鏡5 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_05.png"
+    },
+    "SHOT-06-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-06",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_06.png",
+      "title": "鏡6 OpenArt 透明主視覺",
+      "local_ref": "deliver/storyboard_frames/shot_06.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜天上算力與地上配股雙定案",
+      "t0": "00:00.000",
+      "t1": "00:34.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:34.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1620,
+          "y": 56,
+          "w": 220,
+          "h": 220,
+          "crop": "circle",
+          "in": {
+            "at": "00:03.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:34.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜上市後的能源、費率與軌道機房",
+      "t0": "00:00.000",
+      "t1": "00:28.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_up",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-04",
+          "z": 20,
+          "x": 1660,
+          "y": 56,
+          "w": 180,
+          "h": 180,
+          "in": {
+            "at": "00:04.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1400,
+          "y": 256,
+          "w": 440,
+          "h": 80,
+          "in": {
+            "at": "00:07.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "階段一｜星智系統獲批與十年部署考核",
+      "t0": "00:00.000",
+      "t1": "00:53.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:53.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-03",
+          "z": 20,
+          "x": 1640,
+          "y": 56,
+          "w": 200,
+          "h": 200,
+          "in": {
+            "at": "00:05.000",
+            "effect": "scale_in",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:53.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "階段二｜180 億美元兒童帳戶配股落地",
+      "t0": "00:00.000",
+      "t1": "00:50.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:50.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1400,
+          "y": 56,
+          "w": 440,
+          "h": 80,
+          "in": {
+            "at": "00:12.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:50.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "家庭卡關點｜三大現實限制與閉鎖規則",
+      "t0": "00:00.000",
+      "t1": "00:37.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:33.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:33.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ]
+}

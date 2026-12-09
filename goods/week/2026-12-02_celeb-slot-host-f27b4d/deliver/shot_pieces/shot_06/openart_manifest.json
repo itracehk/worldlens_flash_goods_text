@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "batch": 6,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "iHfX8WSmRdyGBBtsShj2",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "RTKFuqZUWXHxOG8FUFmH",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796393136832_f3e36ce8_1796393136877_a86f8d62.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796393136832_f3e36ce8_1796393137040_2e071712.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796393117441,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "iHfX8WSmRdyGBBtsShj2"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 80.13,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "6",
+      "label": "分鏡6｜結尾｜帶走這兩件"
+    }
+  ]
+}

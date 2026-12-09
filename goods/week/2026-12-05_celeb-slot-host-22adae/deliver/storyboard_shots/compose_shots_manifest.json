@@ -1,0 +1,55 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜九十五歲合約與六成五股權雙定案",
+      "duration_sec": 30.41,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜百貨一樓定價權與你的精品帳單",
+      "duration_sec": 28.7,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_02/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "階段章一｜五位子女各據山頭與每月午餐面試",
+      "duration_sec": 31.68,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_03/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "階段章二｜章程從八十五改九十五，多出兒子十年",
+      "duration_sec": 47.54,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_04/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "階段章三｜控股合併鎖死六成五與消費逆風壓陣",
+      "duration_sec": 57.67,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_05/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "duration_sec": 38.28,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_06/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": true,
+  "merged_to": "deliver/yt_upload.mp4"
+}

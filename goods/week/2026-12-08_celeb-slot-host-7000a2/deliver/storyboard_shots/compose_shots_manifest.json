@@ -1,0 +1,71 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜百萬訴訟與六億信託案",
+      "duration_sec": 28.25,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "背景｜二十億美元的龐大帝國",
+      "duration_sec": 35.74,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_02/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "內鬥｜帝國攝政王與繼承人",
+      "duration_sec": 19.37,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_03/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "裁決｜百萬訴訟費與資產保護",
+      "duration_sec": 38.04,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_04/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "指控｜奢華生活與未授權獎金",
+      "duration_sec": 29.5,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_05/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "警鐘｜權力鉗制與權益維護",
+      "duration_sec": 22.01,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_06/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "name": "終局｜六億信託的法律泥潭",
+      "duration_sec": 27.43,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_07/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "name": "結尾｜帶走這兩件核心事實",
+      "duration_sec": 27.74,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_08/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": true,
+  "merged_to": "deliver/yt_upload.mp4"
+}

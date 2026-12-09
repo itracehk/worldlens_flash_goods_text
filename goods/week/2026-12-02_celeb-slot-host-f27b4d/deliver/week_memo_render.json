@@ -1,0 +1,9 @@
+{
+  "mode": "week_memo_v14",
+  "shots": 7,
+  "crossfade_sec": 0.5,
+  "frame_fit": "safe",
+  "audio_sec": 203.69,
+  "memo": "deliver/storyboard_memo_v14.md",
+  "frames_dir": "deliver/storyboard_frames"
+}

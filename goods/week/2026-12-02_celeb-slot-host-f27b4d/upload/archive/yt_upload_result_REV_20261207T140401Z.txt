@@ -1,0 +1,10 @@
+video_id=PdD1DGPYe7g
+privacy=private
+studio=https://studio.youtube.com/video/PdD1DGPYe7g/edit
+watch=https://youtu.be/PdD1DGPYe7g
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=human_pass
+thumb_source=studio_ai
+thumb_local=deliver/thumb.jpg
+thumb_out_source=out_source/IMNmibeqFaung.png

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "batch": 2,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "QSoPNnBl5I6tRfdWV9g0",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "R48k8wnVvDv3CPbGn8Uv",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411914746_9cd6e8e9_1796411914971_cc54ebb6.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411914746_9cd6e8e9_1796411915328_1547eef0.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796411893299,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "QSoPNnBl5I6tRfdWV9g0"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 65.68,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "2",
+      "label": "分鏡2｜日常連結｜百貨一樓定價權與你的精品帳單（00:36 – 01:08）"
+    }
+  ]
+}

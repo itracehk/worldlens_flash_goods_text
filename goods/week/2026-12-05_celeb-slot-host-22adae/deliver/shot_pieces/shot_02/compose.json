@@ -1,0 +1,78 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-02-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_02/plate.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖：百貨一樓定價權與你的精品帳單",
+      "local_ref": "deliver/shot_pieces/shot_02/plate.png"
+    },
+    "RES-02": {
+      "reuse_key": "lvmh-wordmark-logo",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/b/b1/LVMH_logo.svg",
+      "title": "LVMH 集團字標",
+      "license_note": "Wikimedia Commons｜Public Domain / Trademark",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 2,
+      "name": "日常連結｜百貨一樓定價權與你的精品帳單",
+      "t0": "00:00.000",
+      "t1": "00:32.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:32.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1460,
+          "y": 64,
+          "w": 380,
+          "h": 84,
+          "in": {
+            "at": "00:06.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:31.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 2,
+    "kind": "shot_piece"
+  }
+}

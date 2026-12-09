@@ -1,0 +1,247 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-06_zuckerberg-glasses",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "RES-01": {
+      "reuse_key": "mark-zuckerberg-portrait",
+      "kind": "commons",
+      "uri": "",
+      "title": "馬克·祖克柏肖像（待 K05 掛庫 mark-zuckerberg）",
+      "license_note": "待 K05 補齊",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-02": {
+      "reuse_key": "meta-platforms-wordmark",
+      "kind": "commons",
+      "uri": "",
+      "title": "Meta 企業字標（待 K05）",
+      "license_note": "待 K05 補齊",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.png"
+    },
+    "RES-03": {
+      "reuse_key": "ray-ban-wordmark",
+      "kind": "commons",
+      "uri": "",
+      "title": "Ray-Ban 雷朋標誌（待 K05）",
+      "license_note": "待 K05 補齊",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-03.png"
+    },
+    "SHOT-01-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-01",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_01.png",
+      "title": "鏡1 OpenArt 滿幅資訊圖（開場｜三大動作）"
+    },
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_02.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖（日常連結｜偷拍防備）"
+    },
+    "SHOT-03-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-03",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_03.png",
+      "title": "鏡3 OpenArt 滿幅資訊圖（階段一｜純音訊43克）"
+    },
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_04.png",
+      "title": "鏡4 OpenArt 滿幅資訊圖（階段二｜百款鏡框聯名）"
+    },
+    "SHOT-05-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-05",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_05.png",
+      "title": "鏡5 OpenArt 滿幅資訊圖（階段三｜Q3市佔報告）"
+    },
+    "SHOT-06-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-06",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_06.png",
+      "title": "鏡6 OpenArt 滿幅資訊圖（結尾｜帶走這兩件）"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜拆掉鏡頭的三大動作",
+      "t0": "00:00.000",
+      "t1": "00:34.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:34.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 48,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": { "at": "00:03.000", "effect": "fade", "dur_sec": 0.5 },
+          "out": { "at": "00:33.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜社交飯局的偷拍防備",
+      "t0": "00:00.000",
+      "t1": "00:34.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:34.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-03",
+          "z": 20,
+          "x": 1560,
+          "y": 56,
+          "w": 300,
+          "h": 80,
+          "in": { "at": "00:06.000", "effect": "slide_left", "dur_sec": 0.5 },
+          "out": { "at": "00:33.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "階段一｜拿掉鏡頭的純音訊妥協",
+      "t0": "00:00.000",
+      "t1": "00:36.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:36.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1540,
+          "y": 56,
+          "w": 320,
+          "h": 80,
+          "in": { "at": "00:04.000", "effect": "fade", "dur_sec": 0.5 },
+          "out": { "at": "00:35.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "階段二｜百款鏡框與明星聯名破圈",
+      "t0": "00:00.000",
+      "t1": "00:36.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:36.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-03",
+          "z": 20,
+          "x": 1560,
+          "y": 56,
+          "w": 300,
+          "h": 80,
+          "in": { "at": "00:05.000", "effect": "fade", "dur_sec": 0.5 },
+          "out": { "at": "00:35.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "階段三與下階｜Q3市佔突圍與下階展望",
+      "t0": "00:00.000",
+      "t1": "00:42.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:42.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 48,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": { "at": "00:04.000", "effect": "fade", "dur_sec": 0.5 },
+          "out": { "at": "00:41.000", "effect": "fade", "dur_sec": 0.3 }
+        },
+        {
+          "rid": "RES-02",
+          "z": 25,
+          "x": 1540,
+          "y": 268,
+          "w": 320,
+          "h": 80,
+          "in": { "at": "00:28.000", "effect": "slide_left", "dur_sec": 0.5 },
+          "out": { "at": "00:41.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:33.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:33.000", "effect": "cut", "dur_sec": 0 }
+        }
+      ]
+    }
+  ]
+}

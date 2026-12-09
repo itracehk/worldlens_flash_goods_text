@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06_celeb-slot-host-4f18db",
+  "batch": 1,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_01",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_01/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "UKjlJLnE5pMv7n5WeI12",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "GDTOM5Uuif2Y8VhcgKec",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796545883866_32744d20_1796545883905_bcf799af.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796545883866_32744d20_1796545884112_1674df34.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796545862824,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "UKjlJLnE5pMv7n5WeI12"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_01/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_01/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 77.35,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "1",
+      "label": "分鏡1｜開場｜拆掉鏡頭的三大動作"
+    }
+  ]
+}

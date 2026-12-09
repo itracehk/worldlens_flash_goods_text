@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-06_celeb-slot-host-4f18db",
+  "batch": 3,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_03",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_03/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "56a2qSSmRPzCwNyNAkVR",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "gWm9rBaWEJkdF8LPThYJ",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796548164363_dfa847ce_1796548164464_510451c1.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796548164363_dfa847ce_1796548164668_596d4093.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796548143390,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "56a2qSSmRPzCwNyNAkVR"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_03/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/shot_pieces/shot_03/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 79.02,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "3",
+      "label": "分鏡3｜階段一｜拿掉鏡頭的純音訊妥協"
+    }
+  ]
+}

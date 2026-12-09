@@ -1,0 +1,380 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "RES-01": {
+      "reuse_key": "bernard-arnault-portrait-2017",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bernard_Arnault_%283%29_-_2017_%28cropped%29.jpg",
+      "title": "貝爾納·阿爾諾肖像",
+      "license_note": "Wikimedia Commons｜CC BY-SA 2.0",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-02": {
+      "reuse_key": "lvmh-wordmark-logo",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/b/b1/LVMH_logo.svg",
+      "title": "LVMH 集團字標",
+      "license_note": "Wikimedia Commons｜Public Domain / Trademark",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    },
+    "RES-03": {
+      "reuse_key": "dior-wordmark-logo",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dior_Logo.svg",
+      "title": "Dior 迪奧字標",
+      "license_note": "Wikimedia Commons｜Public Domain / Trademark",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-03.svg"
+    },
+    "SHOT-01-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_01.png",
+      "title": "鏡1 OpenArt 滿幅資訊圖：九十五歲合約與六成五股權雙定案"
+    },
+    "SHOT-02-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_02.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖：百貨一樓定價權與你的精品帳單"
+    },
+    "SHOT-03-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_03.png",
+      "title": "鏡3 OpenArt 滿幅資訊圖：五位子女各據山頭與每月午餐面試"
+    },
+    "SHOT-04-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_04.png",
+      "title": "鏡4 OpenArt 滿幅資訊圖：章程從八十五改九十五，多出兒子十年"
+    },
+    "SHOT-05-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_05.png",
+      "title": "鏡5 OpenArt 滿幅資訊圖：控股合併鎖死六成五與消費逆風壓陣"
+    },
+    "SHOT-06-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_06.png",
+      "title": "鏡6 OpenArt 滿幅資訊圖：結尾｜帶走這兩件"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜九十五歲合約與六成五股權雙定案",
+      "t0": "00:00.000",
+      "t1": "00:36.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:36.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 56,
+          "w": 180,
+          "h": 180,
+          "crop": "circle",
+          "in": {
+            "at": "00:05.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 21,
+          "x": 80,
+          "y": 64,
+          "w": 360,
+          "h": 80,
+          "in": {
+            "at": "00:08.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜百貨一樓定價權與你的精品帳單",
+      "t0": "00:00.000",
+      "t1": "00:32.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:32.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1460,
+          "y": 64,
+          "w": 380,
+          "h": 84,
+          "in": {
+            "at": "00:06.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:31.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "階段章一｜五位子女各據山頭與每月午餐面試",
+      "t0": "00:00.000",
+      "t1": "00:38.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:38.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 80,
+          "y": 56,
+          "w": 170,
+          "h": 170,
+          "crop": "circle",
+          "in": {
+            "at": "00:04.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-03",
+          "z": 21,
+          "x": 1540,
+          "y": 64,
+          "w": 300,
+          "h": 84,
+          "in": {
+            "at": "00:14.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "階段章二｜章程從八十五改九十五，多出兒子十年",
+      "t0": "00:00.000",
+      "t1": "00:42.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:42.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-03",
+          "z": 20,
+          "x": 1540,
+          "y": 64,
+          "w": 300,
+          "h": 84,
+          "in": {
+            "at": "00:24.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:41.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "階段章三｜控股合併鎖死六成五與消費逆風壓陣",
+      "t0": "00:00.000",
+      "t1": "00:48.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:48.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 80,
+          "y": 64,
+          "w": 360,
+          "h": 80,
+          "in": {
+            "at": "00:12.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:47.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 21,
+          "x": 1660,
+          "y": 56,
+          "w": 180,
+          "h": 180,
+          "crop": "circle",
+          "in": {
+            "at": "00:26.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:47.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:34.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:34.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ]
+}

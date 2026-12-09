@@ -1,0 +1,34 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_mbs-sovereign-empire",
+  "canvas": { "w": 1920, "h": 1080, "bg": "#F6F3EC", "fps": 25 },
+  "resources": {
+    "SHOT-06-PLATE": {
+      "reuse_key": "openart-mbs-shot-06",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_06.png",
+      "title": "鏡6 OpenArt 滿幅雙欄結尾卡"
+    }
+  },
+  "shots": [
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:30.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:30.000", "effect": "cut", "dur_sec": 0 }
+        }
+      ]
+    }
+  ],
+  "piece": { "shot_id": 6, "kind": "shot_piece" }
+}

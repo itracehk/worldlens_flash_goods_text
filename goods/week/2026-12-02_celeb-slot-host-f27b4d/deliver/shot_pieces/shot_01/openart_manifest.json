@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "batch": 1,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "B902VeEGf9UL5HkFRCwl",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "KEpIpu6RNhxH43gntEb4",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796385826688_c26056bc_1796385826905_ec919f60.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796385826688_c26056bc_1796385827234_8af18fe5.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796385802593,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "B902VeEGf9UL5HkFRCwl"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 77.38,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "1",
+      "label": "分鏡1｜開場｜本階收束與三件框架"
+    }
+  ]
+}

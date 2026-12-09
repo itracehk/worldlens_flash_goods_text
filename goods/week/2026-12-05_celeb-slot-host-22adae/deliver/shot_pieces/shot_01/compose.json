@@ -1,0 +1,106 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-01-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_01/plate.png",
+      "title": "鏡1 OpenArt 滿幅資訊圖：九十五歲合約與六成五股權雙定案",
+      "local_ref": "deliver/shot_pieces/shot_01/plate.png"
+    },
+    "RES-01": {
+      "reuse_key": "bernard-arnault-portrait-2017",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bernard_Arnault_%283%29_-_2017_%28cropped%29.jpg",
+      "title": "貝爾納·阿爾諾肖像",
+      "license_note": "Wikimedia Commons｜CC BY-SA 2.0",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-02": {
+      "reuse_key": "lvmh-wordmark-logo",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/b/b1/LVMH_logo.svg",
+      "title": "LVMH 集團字標",
+      "license_note": "Wikimedia Commons｜Public Domain / Trademark",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜九十五歲合約與六成五股權雙定案",
+      "t0": "00:00.000",
+      "t1": "00:36.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:36.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 56,
+          "w": 180,
+          "h": 180,
+          "crop": "circle",
+          "in": {
+            "at": "00:05.000",
+            "effect": "scale_in",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 21,
+          "x": 80,
+          "y": 64,
+          "w": 360,
+          "h": 80,
+          "in": {
+            "at": "00:08.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 1,
+    "kind": "shot_piece"
+  }
+}

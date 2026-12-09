@@ -1,0 +1,81 @@
+{
+  "worker": "week_shot_audio_worker.py",
+  "run": "goods/week/2026-12-05_celeb-slot-host-22adae",
+  "last_action": "render_shot_06",
+  "mode": "shot_piece|goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_06/narration.txt",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜九十五歲合約與六成五股權雙定案",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜百貨一樓定價權與你的精品帳單",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_02/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 3,
+      "name": "階段章一｜五位子女各據山頭與每月午餐面試",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 4,
+      "name": "階段章二｜章程從八十五改九十五，多出兒子十年",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_04/audio.mp3",
+      "chunk_span": [
+        0,
+        7
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_04/narration.txt",
+      "piece_lines": 7,
+      "status": "missing"
+    },
+    {
+      "id": 5,
+      "name": "階段章三｜控股合併鎖死六成五與消費逆風壓陣",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05/audio.mp3",
+      "chunk_span": [
+        0,
+        8
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05/narration.txt",
+      "piece_lines": 8,
+      "status": "missing"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "mp3": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_06/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_06/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    }
+  ],
+  "merge_target": "audio/ep_auto_1p2x.mp3"
+}

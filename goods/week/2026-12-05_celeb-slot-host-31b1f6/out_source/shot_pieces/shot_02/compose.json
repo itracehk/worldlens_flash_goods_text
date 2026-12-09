@@ -1,0 +1,52 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_mbs-sovereign-empire",
+  "canvas": { "w": 1920, "h": 1080, "bg": "#F6F3EC", "fps": 25 },
+  "resources": {
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-mbs-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_02.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖"
+    },
+    "RES-02": {
+      "reuse_key": "pif-emblem",
+      "kind": "commons",
+      "uri": "https://wikimedia.org",
+      "title": "沙烏地公共投資基金標誌",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 2,
+      "name": "日常連結｜你的油價與球賽轉播帳單",
+      "t0": "00:00.000",
+      "t1": "00:18.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.4 },
+          "out": { "at": "00:18.000", "effect": "cut", "dur_sec": 0 }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "in": { "at": "00:04.000", "effect": "slide_left", "dur_sec": 0.4 },
+          "out": { "at": "00:17.000", "effect": "fade", "dur_sec": 0.3 }
+        }
+      ]
+    }
+  ],
+  "piece": { "shot_id": 2, "kind": "shot_piece" }
+}

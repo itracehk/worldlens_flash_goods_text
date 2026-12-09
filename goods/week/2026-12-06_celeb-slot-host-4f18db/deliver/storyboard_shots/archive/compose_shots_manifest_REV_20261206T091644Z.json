@@ -1,0 +1,14 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜拆掉鏡頭的三大動作",
+      "duration_sec": 33.86,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": false
+}

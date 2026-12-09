@@ -1,0 +1,101 @@
+{
+  "run": "2026-12-05_celeb-slot-host-31b1f6",
+  "stage": "uploaded",
+  "updated_at": "2026-12-05T18:56:14Z",
+  "narration_uri": "goods/week/2026-12-05_celeb-slot-host-31b1f6/audio/narration_v2_hormone.txt",
+  "portrait": {
+    "library_slug": null,
+    "file_uri": "goods/week/2026-12-05_celeb-slot-host-31b1f6/assets/portrait.jpg",
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "vertical_uri": "goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/yt_upload.mp4",
+    "thumb_uri": "https://i.ytimg.com/vi/VVzp4mp__oQ/maxresdefault.jpg",
+    "title_desc_uri": null,
+    "cover_preview_uri": null,
+    "video_uri": "goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/yt_upload.mp4"
+  },
+  "youtube": {
+    "video_id": "VVzp4mp__oQ",
+    "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+    "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": null,
+    "title": "薩勒曼 Salman｜千億體育與沙漠城｜2026年12月6日",
+    "studio_synced_at": "2026-12-05T18:56:14Z",
+    "published_at": "2026-12-05T16:39:10Z"
+  },
+  "channel_key": "dahang_kuaixun",
+  "channel_keys": [
+    "dahang_kuaixun"
+  ],
+  "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "VVzp4mp__oQ",
+      "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+      "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "薩勒曼 Salman｜千億體育與沙漠城｜2026年12月6日",
+      "studio_synced_at": "2026-12-05T18:56:14Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "VVzp4mp__oQ",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "薩勒曼 Salman｜千億體育與沙漠城｜2026年12月6日",
+      "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+      "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+      "recorded_at": "2026-12-05T18:56:14Z",
+      "updated_at": "2026-12-05T18:56:14Z",
+      "receipt": {
+        "video_id": "VVzp4mp__oQ",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+        "watch": "https://youtu.be/VVzp4mp__oQ",
+        "thumb": null,
+        "uploaded_at": "2026-12-05T18:56:14Z",
+        "upload_status": "uploaded",
+        "title": "薩勒曼 Salman｜千億體育與沙漠城｜2026年12月6日"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ],
+  "narration_archive": [],
+  "topic_archive": [],
+  "audio_archive": [],
+  "video_archive": [],
+  "portrait_run_archive": [],
+  "last_error": null,
+  "lifecycle": {
+    "cur_no": 1,
+    "cur_key": "topic",
+    "topic_payload": {
+      "studio_title": null,
+      "gate_check": null,
+      "vs_public": null,
+      "hooks": [],
+      "risks": null,
+      "k01_at": null,
+      "k02_at": null
+    }
+  },
+  "publish_channel_id": "dahang_kuaixun",
+  "publish_youtube_channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "product_code": "匯報"
+}

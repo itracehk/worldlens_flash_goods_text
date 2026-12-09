@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-31b1f6",
+  "batch": 4,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_04",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_04/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "WGlbzudV8SG2mesAd6By",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "1c63XxaXLCi6E1rDlpQl",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480539496_eb66403f_1796480540035_071d4664.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480539496_eb66403f_1796480540238_430f7462.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796480517424,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "WGlbzudV8SG2mesAd6By"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_04/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_04/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 63.58,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "4",
+      "label": "分鏡4｜階段二｜矽谷排隊與沙漠未來城縮水定案"
+    }
+  ]
+}

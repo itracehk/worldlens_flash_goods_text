@@ -1,0 +1,78 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_04/plate.png",
+      "title": "鏡4 OpenArt 透明主視覺",
+      "local_ref": "deliver/shot_pieces/shot_04/plate.png"
+    },
+    "RES-02": {
+      "reuse_key": "spacex-logo-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/SpaceX-Logo.svg",
+      "title": "SpaceX 黑字透明標誌",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "c398156a443c171a4c658bd8d612ab8c",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 4,
+      "name": "階段二｜180 億美元兒童帳戶配股落地",
+      "t0": "00:00.000",
+      "t1": "00:50.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:50.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1400,
+          "y": 56,
+          "w": 440,
+          "h": 80,
+          "in": {
+            "at": "00:12.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:50.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 4,
+    "kind": "shot_piece"
+  }
+}

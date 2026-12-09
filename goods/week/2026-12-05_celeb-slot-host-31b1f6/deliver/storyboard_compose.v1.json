@@ -1,0 +1,315 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_celeb-slot-host-31b1f6",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-01-PLATE": {
+      "reuse_key": "openart-mbs-shot-01",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_01.png",
+      "title": "鏡1 OpenArt 滿幅資訊圖"
+    },
+    "RES-01": {
+      "reuse_key": "mbs-portrait",
+      "kind": "commons",
+      "uri": "https://wikimedia.org",
+      "title": "薩勒曼公開肖像",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-mbs-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_02.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖"
+    },
+    "RES-02": {
+      "reuse_key": "pif-emblem",
+      "kind": "commons",
+      "uri": "https://wikimedia.org",
+      "title": "沙烏地公共投資基金標誌",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.png"
+    },
+    "SHOT-03-PLATE": {
+      "reuse_key": "openart-mbs-shot-03",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_03.png",
+      "title": "鏡3 OpenArt 滿幅資訊圖"
+    },
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-mbs-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_04.png",
+      "title": "鏡4 OpenArt 滿幅資訊圖"
+    },
+    "SHOT-05-PLATE": {
+      "reuse_key": "openart-mbs-shot-05",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_05.png",
+      "title": "鏡5 OpenArt 滿幅資訊圖"
+    },
+    "SHOT-06-PLATE": {
+      "reuse_key": "openart-mbs-shot-06",
+      "kind": "openart_plate",
+      "uri": "deliver/storyboard_frames/shot_06.png",
+      "title": "鏡6 OpenArt 滿幅雙欄結尾卡"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜兆元支票簿與預算重組定案",
+      "t0": "00:00.000",
+      "t1": "00:34.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:34.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": {
+            "at": "00:03.000",
+            "effect": "fade",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:33.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜你的油價與球賽轉播帳單",
+      "t0": "00:00.000",
+      "t1": "00:18.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:18.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "in": {
+            "at": "00:04.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:17.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "階段一｜黑金換流量・買斷全球體育娛樂",
+      "t0": "00:00.000",
+      "t1": "00:52.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:52.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": {
+            "at": "00:05.000",
+            "effect": "fade",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:51.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "階段二｜矽谷排隊與沙漠未來城縮水定案",
+      "t0": "00:00.000",
+      "t1": "01:02.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "01:02.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "in": {
+            "at": "00:04.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "01:01.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "下階觀察｜現金流壓力與海外加碼懸念",
+      "t0": "00:00.000",
+      "t1": "00:32.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:32.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 60,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": {
+            "at": "00:03.000",
+            "effect": "fade",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:31.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:30.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:30.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ]
+}

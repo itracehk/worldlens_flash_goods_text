@@ -1,0 +1,58 @@
+{
+  "worker": "week_capcut_worker.py",
+  "capcut_note": "ops/template/WEEK/notes/使用 CapCut（剪映國際版）製片的核心流程.md",
+  "run": "goods/week/2026-12-08_celeb-slot-host-7000a2",
+  "inputs": {
+    "storyboard_memo": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/storyboard_memo_v14.md",
+    "storyboard_frames": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/storyboard_frames",
+    "frame_count": 0,
+    "audio": "deliver/shot_pieces/shot_NN/audio.mp3（逐鏡；併片不用整軌 mp3）",
+    "narration": "shot_pieces/shot_NN/narration.txt＋全集 audio/narration_*.txt（寫稿）"
+  },
+  "outputs": {
+    "full": "deliver/yt_upload.mp4",
+    "preview_canonical": "deliver/storyboard_compose_preview_<N>s.mp4（--compose-overlays）",
+    "preview_legacy": "deliver/storyboard_capcut_preview.mp4（xfade 旁路）",
+    "manifest": "deliver/capcut_compose.json"
+  },
+  "steps": [
+    {
+      "capcut": "1 建立專案與比例（16:9）",
+      "ffmpeg": "flash_video_spec WEEK_FRAME 1920×1080；輸出 yt_upload.mp4",
+      "env": "（固定橫板）"
+    },
+    {
+      "capcut": "2 粗剪（OpenArt 靜幀素材＋時軸節奏）",
+      "ffmpeg": "shot_XX.jpg（OpenArt）→ build_shot_segments；Ken Burns＝ffmpeg",
+      "env": "flash_storyboard_openart --batch N｜WEEK_MEMO_KEN_BURNS"
+    },
+    {
+      "capcut": "3 轉場／疊層／調色",
+      "ffmpeg": "xfade=fade（疊化）；frame_fit=safe|letterbox|cover 統一底色",
+      "env": "WEEK_MEMO_CROSSFADE=0.5｜WEEK_MEMO_FIT=safe"
+    },
+    {
+      "capcut": "4 字幕與配音",
+      "ffmpeg": "逐鏡 shot_pieces/audio.mp3 + 本鏡 ASS → movie.mp4",
+      "env": "week_shot_audio_worker --render-shots｜禁整軌 ep_auto mp3 當主路"
+    },
+    {
+      "capcut": "5 匯出 1080p",
+      "ffmpeg": "libx264 crf20 aac 192k +faststart",
+      "env": "WEEK_MEMO_FPS=25|30"
+    }
+  ],
+  "cli": {
+    "plan": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --plan",
+    "preview_compose_34s": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --preview-sec 34 --compose-overlays",
+    "preview_3s": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --preview-sec 3",
+    "render": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --render"
+  },
+  "last_action": "merge_shots",
+  "render_mode": "week_compose_merge",
+  "crossfade_sec": 0.5,
+  "frame_fit": "safe",
+  "ken_burns": false,
+  "fps": 25,
+  "output_mp4": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/yt_upload.mp4"
+}

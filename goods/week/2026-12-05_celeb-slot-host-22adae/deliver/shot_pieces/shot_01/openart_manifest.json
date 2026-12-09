@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "batch": 1,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "40QpPquUNogumQfRbaeb",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "y71bEM3sqmzOhg3OPGtS",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411869788_1d841d40_1796411869831_fa9909a4.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411869788_1d841d40_1796411870012_5b720b08.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796411848755,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "40QpPquUNogumQfRbaeb"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_01/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 80.04,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "1",
+      "label": "分鏡1｜開場｜九十五歲合約與六成五股權雙定案（00:00 – 00:36）"
+    }
+  ]
+}

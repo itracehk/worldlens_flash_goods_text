@@ -1,0 +1,106 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-03-PLATE": {
+      "reuse_key": "2026-12-05_celeb-slot-host-22adae",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_03/plate.png",
+      "title": "鏡3 OpenArt 滿幅資訊圖：五位子女各據山頭與每月午餐面試",
+      "local_ref": "deliver/shot_pieces/shot_03/plate.png"
+    },
+    "RES-01": {
+      "reuse_key": "bernard-arnault-portrait-2017",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bernard_Arnault_%283%29_-_2017_%28cropped%29.jpg",
+      "title": "貝爾納·阿爾諾肖像",
+      "license_note": "Wikimedia Commons｜CC BY-SA 2.0",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-03": {
+      "reuse_key": "dior-wordmark-logo",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dior_Logo.svg",
+      "title": "Dior 迪奧字標",
+      "license_note": "Wikimedia Commons｜Public Domain / Trademark",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-03.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 3,
+      "name": "階段章一｜五位子女各據山頭與每月午餐面試",
+      "t0": "00:00.000",
+      "t1": "00:38.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:38.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 80,
+          "y": 56,
+          "w": 170,
+          "h": 170,
+          "crop": "circle",
+          "in": {
+            "at": "00:04.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-03",
+          "z": 21,
+          "x": 1540,
+          "y": 64,
+          "w": 300,
+          "h": 84,
+          "in": {
+            "at": "00:14.000",
+            "effect": "slide_left",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 3,
+    "kind": "shot_piece"
+  }
+}

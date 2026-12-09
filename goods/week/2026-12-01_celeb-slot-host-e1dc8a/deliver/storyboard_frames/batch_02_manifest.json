@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 2,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_02.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_02.jpg",
+      "response": {
+        "history": {
+          "id": "6jcOe2pyzP27YnkOQoAG",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "oaeLI7eFrXNklbAcMMrU",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144093764_7338e6b3_1796144093830_f649bd85.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144093764_7338e6b3_1796144093976_308186a7.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796144072434,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "6jcOe2pyzP27YnkOQoAG"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_02_openart_raw.jpg",
+      "shot": "2",
+      "label": "分鏡2｜日常連結：AI 算力晶片與家庭帳本（00:26 – 00:48）"
+    }
+  ]
+}

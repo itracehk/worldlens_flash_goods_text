@@ -1,0 +1,55 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜兆元支票簿與預算重組定案",
+      "duration_sec": 30.31,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜你的油價與球賽轉播帳單",
+      "duration_sec": 13.82,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_02/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "階段一｜黑金換流量・買斷全球體育娛樂",
+      "duration_sec": 45.22,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_03/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "階段二｜矽谷排隊與沙漠未來城縮水定案",
+      "duration_sec": 50.5,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_04/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "下階觀察｜現金流壓力與海外加碼懸念",
+      "duration_sec": 23.3,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_05/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "duration_sec": 22.06,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_06/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": true,
+  "merged_to": "deliver/yt_upload.mp4"
+}

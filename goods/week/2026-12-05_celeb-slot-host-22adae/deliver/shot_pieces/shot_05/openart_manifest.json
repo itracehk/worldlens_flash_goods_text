@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "batch": 5,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "2gSMFmQ1AGbw77eM21Pn",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "10AhLJkY8qkIjWH0Po78",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796412026482_edac808e_1796412026536_7a4de4fc.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796412026482_edac808e_1796412026879_c49aca69.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796412005456,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "2gSMFmQ1AGbw77eM21Pn"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_05/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 77.69,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "5",
+      "label": "分鏡5｜階段章三｜控股合併鎖死六成五與消費逆風壓陣（02:28 – 03:16）"
+    }
+  ]
+}

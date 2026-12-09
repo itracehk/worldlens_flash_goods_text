@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "batch": 5,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "iQru4n0yksOGr8nJsthC",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "9hvX2Kho5fbD8EslvsBh",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796391313413_4c2ef8d2_1796391314051_39d38a3f.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796391313413_4c2ef8d2_1796391314265_47016b84.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796391289841,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "iQru4n0yksOGr8nJsthC"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 80.23,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "5",
+      "label": "分鏡5｜家庭卡關｜申領閉鎖與稀釋三關"
+    }
+  ]
+}

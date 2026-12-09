@@ -1,0 +1,54 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜拆掉鏡頭的三大動作",
+      "duration_sec": 33.86,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜社交飯局的偷拍防備",
+      "duration_sec": 33.34,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_02/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "階段一｜拿掉鏡頭的純音訊妥協",
+      "duration_sec": 36.7,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_03/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "階段二｜百款鏡框與明星聯名破圈",
+      "duration_sec": 41.95,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_04/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "name": "階段三與下階｜Q3市佔突圍與下階展望",
+      "duration_sec": 48.91,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_05/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "duration_sec": 21.02,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_06/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": false
+}

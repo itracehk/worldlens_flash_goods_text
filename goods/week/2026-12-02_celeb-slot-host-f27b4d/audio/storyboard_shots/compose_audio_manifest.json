@@ -1,0 +1,81 @@
+{
+  "worker": "week_shot_audio_worker.py",
+  "run": "goods/week/2026-12-02_celeb-slot-host-f27b4d",
+  "last_action": "render_shot_06",
+  "mode": "shot_piece|goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/narration.txt",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜本階收束與三件框架",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_01/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜電費帳本與軌道機房",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_02/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_02/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 3,
+      "name": "階段一｜星智獲批與十年部署考核",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_03/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_03/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 4,
+      "name": "階段二｜180 億美元兒童帳戶配股落地",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_04/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_04/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 5,
+      "name": "家庭卡關｜申領閉鎖與稀釋三關",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_05/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "mp3": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-02_celeb-slot-host-f27b4d/deliver/shot_pieces/shot_06/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    }
+  ],
+  "merge_target": "audio/ep_auto_1p2x.mp3"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 6,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_06.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_06.jpg",
+      "response": {
+        "history": {
+          "id": "UkPbGjhtf1n3DABu5pQ9",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "mp7QzdblMV51kq10Ve3L",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144209784_06aeef3d_1796144209982_c19f5b1c.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144209784_06aeef3d_1796144210128_70f1df3a.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796144189816,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "UkPbGjhtf1n3DABu5pQ9"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_06_openart_raw.jpg",
+      "shot": "6",
+      "label": "分鏡6｜下階一句：國會聽證與出口審查另篇再聊（03:04 – 03:22）"
+    }
+  ]
+}

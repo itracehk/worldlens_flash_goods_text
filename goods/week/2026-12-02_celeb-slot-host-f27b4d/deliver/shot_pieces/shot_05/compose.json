@@ -1,0 +1,51 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-05-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-05",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_05/plate.png",
+      "title": "鏡5 OpenArt 透明主視覺",
+      "local_ref": "deliver/shot_pieces/shot_05/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 5,
+      "name": "家庭卡關｜申領閉鎖與稀釋三關",
+      "t0": "00:00.000",
+      "t1": "00:37.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 5,
+    "kind": "shot_piece"
+  }
+}

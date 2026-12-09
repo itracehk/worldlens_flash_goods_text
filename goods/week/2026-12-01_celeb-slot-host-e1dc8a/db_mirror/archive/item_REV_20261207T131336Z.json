@@ -1,0 +1,308 @@
+{
+  "run": "2026-12-01_celeb-slot-host-e1dc8a",
+  "stage": "uploaded",
+  "updated_at": "2026-12-06T12:34:59Z",
+  "narration_uri": "/Users/dev1012/Projects/goods-week/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+  "portrait": {
+    "library_slug": "jensen-huang",
+    "file_uri": "/Users/dev1012/Projects/goods-week/week/2026-12-01_celeb-slot-host-e1dc8a/assets/portrait.jpg",
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "video_uri": "/Users/dev1012/Projects/goods-week/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_upload.mp4",
+    "vertical_uri": "/Users/dev1012/Projects/goods-week/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_upload.mp4",
+    "thumb_uri": null,
+    "title_desc_uri": "/Users/dev1012/Projects/goods-week/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/week_yt_title_desc.txt",
+    "cover_preview_uri": null
+  },
+  "youtube": {
+    "video_id": "1OhyuGGjOXI",
+    "watch_uri": "https://youtu.be/1OhyuGGjOXI",
+    "studio_uri": "https://studio.youtube.com/video/1OhyuGGjOXI/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": "deferred",
+    "title": "黃仁勳｜私人風波→辭職空窗與復職定錨",
+    "studio_synced_at": "2026-12-01T17:40:11Z"
+  },
+  "channel_key": "dahang_kuaixun",
+  "channel_keys": [
+    "dahang_kuaixun"
+  ],
+  "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "1OhyuGGjOXI",
+      "watch_uri": "https://youtu.be/1OhyuGGjOXI",
+      "studio_uri": "https://studio.youtube.com/video/1OhyuGGjOXI/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": "deferred",
+      "title": "黃仁勳｜私人風波→辭職空窗與復職定錨",
+      "studio_synced_at": "2026-12-01T17:40:11Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "1OhyuGGjOXI",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "黃仁勳｜私人風波→辭職空窗與復職定錨",
+      "watch_uri": "https://youtu.be/1OhyuGGjOXI",
+      "studio_uri": "https://studio.youtube.com/video/1OhyuGGjOXI/edit",
+      "recorded_at": "2026-12-01T17:23:21Z",
+      "updated_at": "2026-12-01T17:40:11Z",
+      "receipt": {
+        "video_id": "1OhyuGGjOXI",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/1OhyuGGjOXI/edit",
+        "watch": "https://youtu.be/1OhyuGGjOXI",
+        "thumb": "deferred",
+        "uploaded_at": "2026-12-01T17:23:21Z",
+        "upload_status": "uploaded",
+        "title": "黃仁勳｜私人風波→辭職空窗與復職定錨"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ],
+  "narration_archive": [
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T173058Z.txt",
+      "saved_at": "2026-11-30T17:30:58Z",
+      "note": "文稿寫完",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T173058Z.txt",
+      "saved_at": "2026-11-30T17:30:58Z",
+      "note": "文稿寫完",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T173105Z.txt",
+      "saved_at": "2026-11-30T17:31:05Z",
+      "note": "文稿寫完",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T173105Z.txt",
+      "saved_at": "2026-11-30T17:31:05Z",
+      "note": "文稿寫完",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T174336Z.txt",
+      "saved_at": "2026-11-30T17:43:36Z",
+      "note": "文稿寫完",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T174336Z.txt",
+      "saved_at": "2026-11-30T17:43:36Z",
+      "note": "文稿寫完",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T174343Z.txt",
+      "saved_at": "2026-11-30T17:43:43Z",
+      "note": "文稿寫完",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T174343Z.txt",
+      "saved_at": "2026-11-30T17:43:43Z",
+      "note": "文稿寫完",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T175339Z.txt",
+      "saved_at": "2026-11-30T17:53:39Z",
+      "note": "import 匯報-黃仁勳 文稿",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T175339Z.txt",
+      "saved_at": "2026-11-30T17:53:39Z",
+      "note": "import 匯報-黃仁勳 文稿",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T175339Z.txt",
+      "saved_at": "2026-11-30T17:53:39Z",
+      "note": "import 匯報-黃仁勳 文稿",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T175344Z.txt",
+      "saved_at": "2026-11-30T17:53:44Z",
+      "note": "匯入firefox匯報黃仁勳文稿+分鏡",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261130T175344Z.txt",
+      "saved_at": "2026-11-30T17:53:44Z",
+      "note": "匯入firefox匯報黃仁勳文稿+分鏡",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261201T131446Z.txt",
+      "saved_at": "2026-12-01T13:14:46Z",
+      "note": "O25 out_source 匯入",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261201T131446Z.txt",
+      "saved_at": "2026-12-01T13:14:46Z",
+      "note": "O25 out_source 匯入",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261201T131453Z.txt",
+      "saved_at": "2026-12-01T13:14:53Z",
+      "note": "external_ai_import",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/narration_v2_hormone_REV_20261201T131453Z.txt",
+      "saved_at": "2026-12-01T13:14:53Z",
+      "note": "external_ai_import",
+      "kind": "write_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/narration_v2_hormone.txt"
+    }
+  ],
+  "topic_archive": [
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/topic/archive/CURRENT_REV_20261130T172733Z.md",
+      "saved_at": "2026-11-30T17:27:33Z",
+      "note": "redo K01",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/topic/CURRENT.md",
+      "part": "topic"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/topic/archive/CURRENT_REV_20261130T175339Z.md",
+      "saved_at": "2026-11-30T17:53:39Z",
+      "note": "import 匯報-黃仁勳 選題",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/topic/CURRENT.md",
+      "part": "topic"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/archive/yt_title_desc_REV_20261130T175531Z.txt",
+      "saved_at": "2026-11-30T17:55:31Z",
+      "note": "import firefox week_yt_title_desc",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_title_desc.txt",
+      "part": "title_desc"
+    }
+  ],
+  "audio_archive": [
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/ep_auto_1p2x_REV_20261201T151151Z.mp3",
+      "saved_at": "2026-12-01T15:11:51Z",
+      "note": "pre_tts",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/ep_auto_1p2x.mp3",
+      "part": "audio"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/archive/ep_auto_1p2x_REV_20261201T151300Z.mp3",
+      "saved_at": "2026-12-01T15:13:00Z",
+      "note": "pre_tts",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/audio/ep_auto_1p2x.mp3",
+      "part": "audio"
+    }
+  ],
+  "video_archive": [
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/archive/yt_upload_REV_20261130T185501Z.mp4",
+      "saved_at": "2026-11-30T18:55:01Z",
+      "note": "pre_ffmpeg",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_upload.mp4",
+      "part": "video"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/archive/yt_upload_REV_20261201T151610Z.mp4",
+      "saved_at": "2026-12-01T15:16:10Z",
+      "note": "pre_ffmpeg",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_upload.mp4",
+      "part": "video"
+    },
+    {
+      "uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/archive/yt_upload_REV_20261201T152924Z.mp4",
+      "saved_at": "2026-12-01T15:29:24Z",
+      "note": "pre_ffmpeg",
+      "kind": "redo_snapshot",
+      "source_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/yt_upload.mp4",
+      "part": "video"
+    }
+  ],
+  "portrait_run_archive": [],
+  "last_error": null,
+  "lifecycle": {
+    "cur_no": 2,
+    "cur_key": "narration",
+    "topic_payload": {
+      "studio_title": "黃仁勳｜私人風波→辭職空窗與復職定錨",
+      "gate_check": "門檻自檢｜①帝國席②AI晶片③華語熟臉④肖像庫足⑥創辦人敘事",
+      "vs_public": "用戶匯入匯報-黃仁勳（firefox）｜可過",
+      "hooks": [],
+      "risks": null,
+      "k01_at": "2026-12-01T13:14:46Z",
+      "k02_at": null,
+      "slot_reserved_at": "2026-12-01T01:22:21.005678+08:00",
+      "slot_note": "flash_open_product",
+      "knife_summary": "執掌萬億算力帝國的掌門人因私人感情風波與家族治理疑慮閃電辭職，經過十一天權力空窗與獨立調查後，董事會正式請回定錨並立下新合規紅線。",
+      "topic_brief": "1. **私人裂縫爆發（11/08）：** 向結縭逾四十年妻子坦承婚外情並向董事會披露更多感情風波後，外界焦點轉向家族信託與高層親屬任職的利益邊界，董事會隨即成立獨立調查委員會。\n2. **閃電辭職交棒（11/12）：** 黃仁勳宣佈辭去執行長、總裁與董事職務，由財務長克雷斯出任臨時執行長，輝達首度設立獨立董事長進行權力切割。\n3. **市場與供應鏈震盪：** 權力空窗期間全球科技業與投資人高度觀望，千億美元家族信託的穩定度與算力交付節奏成為市場焦點。\n4. **復職落槌定案（11/23）：** 獨立調查告一段落後，董事會正式宣佈黃仁勳重返三大核心職務並同步收緊合規制度，單日股價強彈逾三成，本階段治理風波正式收束。",
+      "storyboard_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_memo_v14.md",
+      "work_order": "匯報-黃仁勳",
+      "studio_title_display": "黃仁勳｜國際視野匯報",
+      "p04_srt_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/lyrics_estimate.srt",
+      "p06_cover_uri": "goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/thumb_prompt_p06.md"
+    }
+  },
+  "product_code": "匯報",
+  "topic_note": "O25 out_source 匯入",
+  "title": "黃仁勳｜私人風波→辭職空窗與復職定錨",
+  "publish_channel_id": "dahang_kuaixun",
+  "publish_youtube_channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "publish_secrets_slot": "B"
+}

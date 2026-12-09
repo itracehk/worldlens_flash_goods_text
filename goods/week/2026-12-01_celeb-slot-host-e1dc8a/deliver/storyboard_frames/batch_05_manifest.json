@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-01_celeb-slot-host-e1dc8a",
+  "batch": 5,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_05.jpg",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o shot_05.jpg",
+      "response": {
+        "history": {
+          "id": "sfXRSK98Oqnp80qciFD7",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "qzhQQtWbv0Jp1cQ4l2R5",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144180276_aaf175be_1796144180385_660be60f.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796144180276_aaf175be_1796144180560_367b1137.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796144159958,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "sfXRSK98Oqnp80qciFD7"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/worldlens_week/goods/week/2026-12-01_celeb-slot-host-e1dc8a/deliver/storyboard_frames/shot_05_openart_raw.jpg",
+      "shot": "5",
+      "label": "分鏡5｜階段三：11/23 全票復職與股價大漲逾三成（02:18 – 03:04）"
+    }
+  ]
+}

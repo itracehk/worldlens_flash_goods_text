@@ -1,0 +1,11 @@
+{
+  "mode": "capcut_preview",
+  "preview_sec": 235.0,
+  "shots_in_preview": 7,
+  "shot_timing": "equal",
+  "frame_fit": "safe",
+  "crossfade_sec": 0.5,
+  "ken_burns": false,
+  "fps": 25,
+  "output": "storyboard_capcut_preview.mp4"
+}

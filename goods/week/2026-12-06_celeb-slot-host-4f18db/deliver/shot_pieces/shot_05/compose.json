@@ -1,0 +1,106 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-06_celeb-slot-host-4f18db",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-05-PLATE": {
+      "reuse_key": "openart-2026-12-06-zuckerberg-glasses-shot-05",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_05/plate.png",
+      "title": "鏡5 OpenArt 滿幅資訊圖（階段三｜Q3市佔報告）",
+      "local_ref": "deliver/shot_pieces/shot_05/plate.png"
+    },
+    "RES-01": {
+      "reuse_key": "mark-zuckerberg-portrait",
+      "kind": "commons",
+      "uri": "",
+      "title": "馬克·祖克柏肖像（待 K05 掛庫 mark-zuckerberg）",
+      "license_note": "待 K05 補齊",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-01.jpg"
+    },
+    "RES-02": {
+      "reuse_key": "meta-platforms-wordmark",
+      "kind": "commons",
+      "uri": "",
+      "title": "Meta 企業字標（待 K05）",
+      "license_note": "待 K05 補齊",
+      "lib_id": "",
+      "local_ref": "assets/storyboard_refs/RES-02.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 5,
+      "name": "階段三與下階｜Q3市佔突圍與下階展望",
+      "t0": "00:00.000",
+      "t1": "00:42.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:42.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-01",
+          "z": 20,
+          "x": 1660,
+          "y": 48,
+          "w": 200,
+          "h": 200,
+          "crop": "circle",
+          "in": {
+            "at": "00:04.000",
+            "effect": "fade",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:41.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 25,
+          "x": 1540,
+          "y": 268,
+          "w": 320,
+          "h": 80,
+          "in": {
+            "at": "00:28.000",
+            "effect": "slide_left",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "00:41.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 5,
+    "kind": "shot_piece"
+  }
+}

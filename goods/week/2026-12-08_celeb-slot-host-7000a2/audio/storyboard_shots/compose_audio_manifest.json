@@ -1,0 +1,105 @@
+{
+  "worker": "week_shot_audio_worker.py",
+  "run": "goods/week/2026-12-08_celeb-slot-host-7000a2",
+  "last_action": "render_shot_08",
+  "mode": "shot_piece|goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_08/narration.txt",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜百萬訴訟與六億信託案",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_01/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_01/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 2,
+      "name": "背景｜二十億美元的龐大帝國",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_02/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_02/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 3,
+      "name": "內鬥｜帝國攝政王與繼承人",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_03/audio.mp3",
+      "chunk_span": [
+        0,
+        3
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_03/narration.txt",
+      "piece_lines": 3,
+      "status": "missing"
+    },
+    {
+      "id": 4,
+      "name": "裁決｜百萬訴訟費與資產保護",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_04/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_04/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 5,
+      "name": "指控｜奢華生活與未授權獎金",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_05/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_05/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 6,
+      "name": "警鐘｜權力鉗制與權益維護",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_06/audio.mp3",
+      "chunk_span": [
+        0,
+        3
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_06/narration.txt",
+      "piece_lines": 3,
+      "status": "missing"
+    },
+    {
+      "id": 7,
+      "name": "終局｜六億信託的法律泥潭",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_07/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_07/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    },
+    {
+      "id": 8,
+      "name": "結尾｜帶走這兩件核心事實",
+      "mp3": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_08/audio.mp3",
+      "chunk_span": [
+        0,
+        4
+      ],
+      "narration_piece": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_08/narration.txt",
+      "piece_lines": 4,
+      "status": "missing"
+    }
+  ],
+  "merge_target": "audio/ep_auto_1p2x.mp3"
+}

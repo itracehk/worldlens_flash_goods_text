@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-31b1f6",
+  "batch": 3,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_03",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_03/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "v9oQgFvMHqKtFdxLlcK1",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "PX7cup5nK0aOY3WlbOwM",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480420625_6d050947_1796480420819_7eb2aa63.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796480420625_6d050947_1796480421309_a2c55e97.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796480399323,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "v9oQgFvMHqKtFdxLlcK1"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_03/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week-copilot/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/shot_pieces/shot_03/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 77.0,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "3",
+      "label": "分鏡3｜階段一｜黑金換流量・買斷全球體育娛樂"
+    }
+  ]
+}

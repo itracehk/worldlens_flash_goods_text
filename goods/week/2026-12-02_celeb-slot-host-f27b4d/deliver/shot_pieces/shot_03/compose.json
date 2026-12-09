@@ -1,0 +1,78 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-03-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-03",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_03/plate.png",
+      "title": "鏡3 OpenArt 透明主視覺",
+      "local_ref": "deliver/shot_pieces/shot_03/plate.png"
+    },
+    "RES-03": {
+      "reuse_key": "fcc-official-seal-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/2/23/Seal_of_the_Federal_Communications_Commission.svg",
+      "title": "美國聯邦通訊委員會 FCC 徽章",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "cdc43c05cfc135596602d9c7c5017d72",
+      "local_ref": "assets/storyboard_refs/RES-03.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 3,
+      "name": "階段一｜星智獲批與十年部署考核",
+      "t0": "00:00.000",
+      "t1": "00:53.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:53.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-03",
+          "z": 20,
+          "x": 1640,
+          "y": 56,
+          "w": 200,
+          "h": 200,
+          "in": {
+            "at": "00:05.000",
+            "effect": "scale_in",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:53.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 3,
+    "kind": "shot_piece"
+  }
+}

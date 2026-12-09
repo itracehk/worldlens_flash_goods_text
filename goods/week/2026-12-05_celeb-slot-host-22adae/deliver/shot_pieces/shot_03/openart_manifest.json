@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "batch": 3,
+  "model": "nano-banana-pro",
+  "frames_dir": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03",
+  "dry_run": false,
+  "results": [
+    {
+      "ok": true,
+      "exit_code": 0,
+      "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03/plate.png",
+      "cmd_preview": "/usr/local/bin/openart generate image <prompt> --model nano-banana-pro -o plate.png",
+      "response": {
+        "history": {
+          "id": "plnGCFJ6UhvzkoStyYWI",
+          "status": "completed"
+        },
+        "resources": [
+          {
+            "id": "DYPa4rXElmSxIOOsR4U6",
+            "url": "https://cdn.openart.ai/openart-ai/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411953463_8b1d8682_1796411953705_fd892084.png",
+            "thumbnailUrl": "https://cdn.openart.ai/openart/thumbnail/production/2026-12/create-image/FMy2BUmU01wUjmhqocbv/image_1796411953463_8b1d8682_1796411953937_e50ccc23.webp",
+            "resourceType": "image",
+            "status": "completed",
+            "createdAt": 1796411930465,
+            "sourceType": "generation",
+            "generation": {
+              "historyId": "plnGCFJ6UhvzkoStyYWI"
+            }
+          }
+        ]
+      },
+      "downloaded": true,
+      "openart_raw": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03/plate_openart_raw.png",
+      "alpha_plate": {
+        "ok": true,
+        "dest": "/Users/dev1012/Projects/worldlens_week/goods/week/2026-12-05_celeb-slot-host-22adae/deliver/shot_pieces/shot_03/plate.png",
+        "path": "chroma_fallback",
+        "keyed_pct": 71.53,
+        "alpha_plate": true,
+        "thresh": 28
+      },
+      "shot": "3",
+      "label": "分鏡3｜階段章一｜五位子女各據山頭與每月午餐面試（01:08 – 01:46）"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜百萬訴訟與六億信託案",
+      "duration_sec": 28.25,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "name": "背景｜二十億美元的龐大帝國",
+      "duration_sec": 35.74,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_02/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "name": "內鬥｜帝國攝政王與繼承人",
+      "duration_sec": 19.37,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_03/movie.mp4",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "name": "裁決｜百萬訴訟費與資產保護",
+      "duration_sec": 38.04,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_04/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": false
+}

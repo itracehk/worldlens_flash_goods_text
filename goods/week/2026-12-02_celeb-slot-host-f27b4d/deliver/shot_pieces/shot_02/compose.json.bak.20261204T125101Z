@@ -1,0 +1,105 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-2026-12-02_celeb-slot-host-f27b4d-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_02/plate.png",
+      "title": "鏡2 OpenArt 透明主視覺",
+      "local_ref": "deliver/shot_pieces/shot_02/plate.png"
+    },
+    "RES-04": {
+      "reuse_key": "tesla-motors-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg",
+      "title": "特斯拉官方標誌",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "1c32e840b1679569c0055a0ede126e7a",
+      "local_ref": "assets/storyboard_refs/RES-04.svg"
+    },
+    "RES-02": {
+      "reuse_key": "spacex-logo-svg",
+      "kind": "commons",
+      "uri": "https://upload.wikimedia.org/wikipedia/commons/d/de/SpaceX-Logo.svg",
+      "title": "SpaceX 黑字透明標誌",
+      "license_note": "Commons｜Public Domain",
+      "lib_id": "c398156a443c171a4c658bd8d612ab8c",
+      "local_ref": "assets/storyboard_refs/RES-02.svg"
+    }
+  },
+  "shots": [
+    {
+      "id": 2,
+      "name": "日常連結｜電費帳本與軌道機房",
+      "t0": "00:00.000",
+      "t1": "00:28.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 40,
+          "y": 40,
+          "w": 1024,
+          "h": 1024,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_up",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-04",
+          "z": 20,
+          "x": 1660,
+          "y": 56,
+          "w": 180,
+          "h": 180,
+          "in": {
+            "at": "00:04.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        },
+        {
+          "rid": "RES-02",
+          "z": 20,
+          "x": 1400,
+          "y": 256,
+          "w": 100%,
+          "h": 240,
+          "in": {
+            "at": "00:07.000",
+            "effect": "fade",
+            "dur_sec": 0.4
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 2,
+    "kind": "shot_piece"
+  }
+}

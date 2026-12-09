@@ -1,0 +1,61 @@
+{
+  "run": "2026-12-06_celeb-slot-host-4f18db",
+  "stage": "draft",
+  "updated_at": "2026-12-05T19:25:14Z",
+  "narration_uri": null,
+  "portrait": {
+    "library_slug": null,
+    "file_uri": null,
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "vertical_uri": null,
+    "thumb_uri": null,
+    "title_desc_uri": null,
+    "cover_preview_uri": null
+  },
+  "youtube": {
+    "video_id": null,
+    "watch_uri": null,
+    "studio_uri": null,
+    "privacy": null,
+    "upload_status": null,
+    "thumb_status": null,
+    "title": null,
+    "studio_synced_at": null
+  },
+  "channel_key": null,
+  "channel_keys": [],
+  "channel_id": null,
+  "youtube_by_channel": {},
+  "upload_history": [],
+  "narration_archive": [],
+  "topic_archive": [],
+  "audio_archive": [],
+  "video_archive": [],
+  "portrait_run_archive": [],
+  "last_error": null,
+  "lifecycle": {
+    "cur_no": 1,
+    "cur_key": "topic",
+    "topic_payload": {
+      "studio_title": "新集｜國際視野匯報｜2026年12月6日",
+      "gate_check": null,
+      "vs_public": null,
+      "hooks": [],
+      "risks": null,
+      "k01_at": null,
+      "k02_at": null,
+      "slot_reserved_at": "2026-12-06T03:25:14.578867+08:00",
+      "slot_note": "flash_open_product"
+    }
+  },
+  "product_code": "匯報",
+  "topic_note": "flash_open_product",
+  "title": "新集｜國際視野匯報｜2026年12月6日"
+}
