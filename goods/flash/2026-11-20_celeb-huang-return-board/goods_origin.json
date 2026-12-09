@@ -1,0 +1,17 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2026-11-19T16:57:00Z",
+  "birthplace": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "born_via": "local",
+  "origin": "local",
+  "recorded_at": "2026-12-05T10:06:22Z",
+  "local_kind": "import",
+  "local_kind_label": "匯入／手拷",
+  "note": "inferred ground tree (copied or legacy; no birth file)"
+}

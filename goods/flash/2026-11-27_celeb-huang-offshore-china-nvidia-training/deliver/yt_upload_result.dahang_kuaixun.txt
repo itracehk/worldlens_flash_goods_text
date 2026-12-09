@@ -1,0 +1,5 @@
+video_id=VK_PXAH-oXg
+privacy=public
+studio=https://studio.youtube.com/video/VK_PXAH-oXg/edit
+watch=https://youtu.be/VK_PXAH-oXg
+thumb=api_set_studio_check

@@ -1,0 +1,18 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-29_celeb-slot-host-f44141 --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=3zA4XAWP8Sk
+privacy=public
+upload_status=uploaded
+title=奧特曼 Altman｜訴訟與書庫門｜2026年11月29日
+published_at=2026-11-29T12:17:47Z
+view_count=24
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/3zA4XAWP8Sk/edit
+watch=https://youtu.be/3zA4XAWP8Sk
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-08T02:04:30Z
+source=online_refresh

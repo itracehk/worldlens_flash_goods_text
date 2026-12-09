@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-05_celeb-slot-host-191946 --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=IO0U0PLTF-Y
+privacy=public
+upload_status=uploaded
+published_at=2026-12-05T08:13:03Z
+view_count=35
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/IO0U0PLTF-Y/edit
+watch=https://youtu.be/IO0U0PLTF-Y
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-08T02:04:22Z
+source=online_refresh

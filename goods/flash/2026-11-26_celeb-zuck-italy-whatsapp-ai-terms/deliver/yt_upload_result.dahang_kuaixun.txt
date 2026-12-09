@@ -1,0 +1,5 @@
+video_id=hoc6rSe_90I
+privacy=public
+studio=https://studio.youtube.com/video/hoc6rSe_90I/edit
+watch=https://youtu.be/hoc6rSe_90I
+thumb=verified

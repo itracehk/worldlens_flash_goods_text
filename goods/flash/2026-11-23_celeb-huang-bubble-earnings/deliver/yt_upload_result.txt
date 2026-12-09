@@ -1,0 +1,5 @@
+video_id=cgtEovb_gmk
+privacy=public
+studio=https://studio.youtube.com/video/cgtEovb_gmk/edit
+watch=https://youtu.be/cgtEovb_gmk
+thumb=verified

@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-27_celeb-bezos-prometheus-coceo-manufacturing --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=zmu2dNaVRSk
+privacy=public
+upload_status=uploaded
+title=貝佐斯 Bezos｜復出與製造席｜2026年11月27日
+published_at=2026-11-27T05:46:49Z
+view_count=108
+like_count=2
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/zmu2dNaVRSk/edit
+watch=https://youtu.be/zmu2dNaVRSk
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=human_pass
+online_synced_at=2026-12-08T02:04:31Z
+source=online_refresh

@@ -1,0 +1,3 @@
+# PLACEHOLDER｜快訊讲稿｜产品ID=2026-11-29_celeb-slot-host-4f25f0
+# 口播意群 |秒数
+# 替换后删除 narration_v2_hormone.txt.PLACEHOLDER

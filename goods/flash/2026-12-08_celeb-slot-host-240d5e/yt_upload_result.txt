@@ -1,0 +1,15 @@
+video_id=7NlbCzfEaZA
+privacy=public
+upload_status=uploaded
+published_at=2026-12-08T10:40:12Z
+view_count=70
+like_count=1
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/7NlbCzfEaZA/edit
+watch=https://youtu.be/7NlbCzfEaZA
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-09T04:41:41Z
+source=online_refresh

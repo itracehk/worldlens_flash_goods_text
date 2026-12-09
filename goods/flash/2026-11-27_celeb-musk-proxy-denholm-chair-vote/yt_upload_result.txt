@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-27_celeb-musk-proxy-denholm-chair-vote --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=L_IVFFkkspg
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜副評與董事長｜2026年11月27日
+published_at=2026-11-27T14:03:46Z
+view_count=344
+like_count=1
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/L_IVFFkkspg/edit
+watch=https://youtu.be/L_IVFFkkspg
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=pending_cover
+online_synced_at=2026-12-08T02:04:31Z
+source=online_refresh

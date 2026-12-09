@@ -1,0 +1,8 @@
+Portrait library: larry-ellison
+Method: 製作（OpenArt paid asset — reuse only; do NOT regenerate）
+Model: nano-banana-2 image2image
+historyId: knJRrfWMoFL0WKXM8Z1M
+resourceId: ahe9bXMZWPxGy7S61z0V
+Canonical: ops/assets/portraits/larry-ellison/
+Rule: reuse library only; do NOT re-run OpenArt for the same person.
+Note: AI-generated likeness for circular avatar; not a Wikimedia download.

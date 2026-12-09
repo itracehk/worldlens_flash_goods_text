@@ -1,0 +1,26 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2026-12-07T04:31:08Z",
+  "birthplace": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "cloud_born_at": "2026-12-07T04:31:08Z",
+  "grounded_at": "2026-12-07T04:31:08Z",
+  "ground_place": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "previous_realm": "cloud",
+  "born_via": "local",
+  "origin": "local",
+  "local_kind": "import",
+  "local_kind_label": "匯入／手拷",
+  "recorded_at": "2026-12-07T04:31:08Z",
+  "note": "inferred: ground content over cloud tree",
+  "video_id": "GMPj6zGVX4s"
+}

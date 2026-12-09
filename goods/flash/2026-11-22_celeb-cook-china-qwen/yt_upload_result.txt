@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-22_celeb-cook-china-qwen --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=LN6D4nKCIm4
+privacy=public
+upload_status=uploaded
+title=庫克 Cook｜批文與通義｜2026年11月22日
+published_at=2026-11-21T19:51:31Z
+view_count=172
+like_count=3
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/LN6D4nKCIm4/edit
+watch=https://youtu.be/LN6D4nKCIm4
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:36Z
+source=online_refresh

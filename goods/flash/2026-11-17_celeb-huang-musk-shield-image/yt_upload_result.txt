@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-17_celeb-huang-musk-shield-image --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=TPErx4-i7-g
+privacy=public
+upload_status=uploaded
+title=黃仁勳 × 馬斯克｜金鐘罩與形象｜2026年11月17日
+published_at=2026-11-16T18:00:04Z
+view_count=18
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/TPErx4-i7-g/edit
+watch=https://youtu.be/TPErx4-i7-g
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=human_pass
+online_synced_at=2026-12-08T02:04:41Z
+source=online_refresh

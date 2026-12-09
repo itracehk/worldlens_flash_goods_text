@@ -1,0 +1,17 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2026-12-08T07:02:04Z",
+  "birthplace": {
+    "host_nickname": "ITRACE-MM",
+    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "out": "worldlens_flash_DEPLOY"
+  },
+  "born_via": "local",
+  "origin": "local",
+  "recorded_at": "2026-12-08T07:02:04Z",
+  "local_kind": "k00",
+  "local_kind_label": "開產品 K00",
+  "note": "flash_maker_episode_full"
+}

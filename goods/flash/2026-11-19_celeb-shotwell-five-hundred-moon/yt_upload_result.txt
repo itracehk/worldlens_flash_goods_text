@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-19_celeb-shotwell-five-hundred-moon --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=-tA9l3EJVsA
+privacy=public
+upload_status=uploaded
+title=肖特威爾 Shotwell｜五百次與登月帳｜2026年11月19日
+published_at=2026-11-19T14:42:36Z
+view_count=10
+like_count=1
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/-tA9l3EJVsA/edit
+watch=https://youtu.be/-tA9l3EJVsA
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:39Z
+source=online_refresh

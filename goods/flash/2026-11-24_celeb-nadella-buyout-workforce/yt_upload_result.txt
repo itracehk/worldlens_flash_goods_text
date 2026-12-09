@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-24_celeb-nadella-buyout-workforce --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=Tyom64KaM9c
+privacy=public
+upload_status=uploaded
+title=納德拉 Nadella｜買斷與編制｜2026年11月24日
+published_at=2026-11-24T07:12:21Z
+view_count=11
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/Tyom64KaM9c/edit
+watch=https://youtu.be/Tyom64KaM9c
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:34Z
+source=online_refresh

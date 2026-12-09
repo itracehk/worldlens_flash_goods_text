@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-20_celeb-huang-return-board --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=k3Emv47BRkM
+privacy=public
+upload_status=uploaded
+title=黃仁勳 Huang｜復出與拒收｜2026年11月20日
+published_at=2026-11-20T01:54:43Z
+view_count=976
+like_count=11
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/k3Emv47BRkM/edit
+watch=https://youtu.be/k3Emv47BRkM
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:38Z
+source=online_refresh

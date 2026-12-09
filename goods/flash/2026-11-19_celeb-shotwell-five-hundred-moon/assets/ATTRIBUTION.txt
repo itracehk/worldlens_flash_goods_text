@@ -1,0 +1,7 @@
+Portrait library: gwynne-shotwell
+Method: 製作（OpenArt paid asset — reuse only; do NOT regenerate）
+Model: nano-banana-2 image2image
+historyId: ZgojKR6JfQNpvoM6i2hj
+resourceId: rztROzlrhQHS6oina87L
+Canonical: ops/assets/portraits/gwynne-shotwell/
+Rule: reuse library only; do NOT re-run OpenArt for the same person.

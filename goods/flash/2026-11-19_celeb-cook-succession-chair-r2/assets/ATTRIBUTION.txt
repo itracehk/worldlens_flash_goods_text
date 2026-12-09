@@ -1,0 +1,8 @@
+Portrait library: tim-cook
+Method: 製作（OpenArt paid asset — reuse only; do NOT regenerate）
+Model: nano-banana-2 image2image
+historyId: nYWFYN0wh5XNnqGnL54V
+resourceId: JYUDTCKf0kVWT0QyiKAE
+Canonical: ops/assets/portraits/tim-cook/
+Rule: reuse library only; do NOT re-run OpenArt for the same person.
+Note: AI-generated likeness for circular avatar; not a Wikimedia download.

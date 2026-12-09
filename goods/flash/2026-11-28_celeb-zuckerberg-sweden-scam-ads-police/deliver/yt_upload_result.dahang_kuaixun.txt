@@ -1,0 +1,5 @@
+video_id=4jtYtgzxiog
+privacy=public
+studio=https://studio.youtube.com/video/4jtYtgzxiog/edit
+watch=https://youtu.be/4jtYtgzxiog
+thumb=pending_cover

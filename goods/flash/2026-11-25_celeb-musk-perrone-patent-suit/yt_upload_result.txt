@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-25_celeb-musk-perrone-patent-suit --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=vtyyGSTs5P8
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜專利與訴狀｜2026年11月25日
+published_at=2026-11-25T14:42:28Z
+view_count=21
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/vtyyGSTs5P8/edit
+watch=https://youtu.be/vtyyGSTs5P8
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:33Z
+source=online_refresh

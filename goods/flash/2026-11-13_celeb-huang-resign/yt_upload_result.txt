@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-13_celeb-huang-resign --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=Ug4iQwP0s1Y
+privacy=public
+upload_status=uploaded
+title=黃仁勳｜閃辭｜2026年11月13日
+published_at=2026-11-13T15:20:44Z
+view_count=330
+like_count=1
+comment_count=1
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/Ug4iQwP0s1Y/edit
+watch=https://youtu.be/Ug4iQwP0s1Y
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:42Z
+source=online_refresh

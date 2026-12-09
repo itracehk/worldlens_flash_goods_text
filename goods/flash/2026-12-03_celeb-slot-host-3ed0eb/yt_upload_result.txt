@@ -1,0 +1,18 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-03_celeb-slot-host-3ed0eb --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=EfH543ePwmU
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜合併與晶片帳｜2026年12月3日
+published_at=2026-12-03T11:59:43Z
+view_count=59
+like_count=1
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/EfH543ePwmU/edit
+watch=https://youtu.be/EfH543ePwmU
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-08T02:04:30Z
+source=online_refresh

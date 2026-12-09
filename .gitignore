@@ -1,0 +1,80 @@
+# —— worldlens_flash_goods_text｜只版控文字＋目錄骨架 ——
+# 正本用途：雲端／災備可重建 goods 結構；媒體與 secrets 永不進庫。
+
+# OS／編輯器
+.DS_Store
+**/.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# —— 媒體（硬排除）——
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.webm
+*.mkv
+
+# 圖（run 內肖像／封面／幀；庫肖像仍在主倉 ops/assets）
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.tif
+*.tiff
+*.bmp
+*.ico
+*.psd
+
+# 產線衍生字幕／中間檔（非文字正本）
+*.ass
+*.srt
+*.vtt
+
+# —— 禁 secrets／憑證（硬｜工人亦禁寫進 goods）——
+**/secrets/**
+**/*credential*
+**/*credentials*
+**/token*.json
+**/*token*.json
+**/.env
+**/.env.*
+**/sa.json
+**/client_secret*.json
+
+# —— 本機雜訊／暫存 ——
+*.log
+*.nohup
+*.pid
+*.lock
+*.bak
+*conflicted copy*
+.dropbox*
+__pycache__/
+*.pyc
+
+# 大包
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# —— 可選：產線薄旗標（非內容正本；要進庫可刪下列）——
+**/.queue_done
+**/.queue_skip
+**/.queue_failed
+**/.intake_pass
+**/.audio_pass
+**/.video_pass
+**/.narration_pass
+**/.publish_pass
+**/.res_custom_pass
+**/*.PLACEHOLDER

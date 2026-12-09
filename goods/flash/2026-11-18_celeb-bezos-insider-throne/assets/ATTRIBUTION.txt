@@ -1,0 +1,8 @@
+Portrait library: jeff-bezos
+Method: 製作（OpenArt paid asset — reuse only; do NOT regenerate）
+Model: nano-banana-2 image2image
+historyId: vUqJ2CxDELU0GJIoCURO
+resourceId: PPkiHodL6u1A5gN67Eva
+Canonical: ops/assets/portraits/jeff-bezos/
+Rule: reuse library only; do NOT re-run OpenArt for the same person.
+Note: AI-generated likeness for circular avatar; not a Wikimedia download.

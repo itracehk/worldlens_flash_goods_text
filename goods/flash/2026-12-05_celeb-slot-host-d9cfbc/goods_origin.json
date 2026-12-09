@@ -1,0 +1,15 @@
+{
+  "schema": "worldlens.flash.goods_origin/v2",
+  "born_at": "2026-12-05T05:27:00Z",
+  "birthplace": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "born_via": "manual",
+  "born_via_label": "手動匯入",
+  "origin": "manual",
+  "origin_label": "手動匯入",
+  "recorded_at": "2026-12-05T09:26:47Z",
+  "note": "copy from Mini"
+}

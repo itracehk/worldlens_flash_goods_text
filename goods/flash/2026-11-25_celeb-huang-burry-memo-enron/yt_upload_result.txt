@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-25_celeb-huang-burry-memo-enron --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=NHlziL0Hdp0
+privacy=public
+upload_status=uploaded
+title=黃仁勳 Huang｜駁斥與空方｜2026年11月25日
+published_at=2026-11-25T10:02:23Z
+view_count=28
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/NHlziL0Hdp0/edit
+watch=https://youtu.be/NHlziL0Hdp0
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:33Z
+source=online_refresh

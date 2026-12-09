@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-17_celeb-huang-legend-return --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=nfm0rlA5fJc
+privacy=public
+upload_status=uploaded
+title=黃仁勳｜傳奇與回歸｜2026年11月17日
+published_at=2026-11-16T16:48:24Z
+view_count=47
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/nfm0rlA5fJc/edit
+watch=https://youtu.be/nfm0rlA5fJc
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=human_pass
+online_synced_at=2026-12-07T00:18:06Z
+source=online_refresh

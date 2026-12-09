@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-27_celeb-musk-austin-robotaxi-pledge --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=920tDRsfJws
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜承諾與車隊｜2026年11月27日
+published_at=2026-11-26T17:43:53Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/920tDRsfJws/edit
+watch=https://youtu.be/920tDRsfJws
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:32Z
+source=online_refresh

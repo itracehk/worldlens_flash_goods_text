@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-25_celeb-shotwell-starship-booster-slip --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=Oj2gnhGsgLo
+privacy=public
+upload_status=uploaded
+title=肖特威爾 Shotwell｜爆燃與時程｜2026年11月25日
+published_at=2026-11-25T15:13:29Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/Oj2gnhGsgLo/edit
+watch=https://youtu.be/Oj2gnhGsgLo
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:33Z
+source=online_refresh

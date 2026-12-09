@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-26_celeb-zuck-italy-whatsapp-ai-terms --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=hoc6rSe_90I
+privacy=public
+upload_status=uploaded
+title=祖克柏 Zuckerberg｜條款與對話席｜2026年11月26日
+published_at=2026-11-26T08:04:16Z
+view_count=18
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/hoc6rSe_90I/edit
+watch=https://youtu.be/hoc6rSe_90I
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:32Z
+source=online_refresh

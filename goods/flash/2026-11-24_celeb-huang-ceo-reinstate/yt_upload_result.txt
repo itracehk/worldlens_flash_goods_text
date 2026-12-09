@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-24_celeb-huang-ceo-reinstate --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=2zpdA9JYbto
+privacy=public
+upload_status=uploaded
+title=黃仁勳 Huang｜信賴與歸位｜2026年11月24日
+published_at=2026-11-24T06:42:11Z
+view_count=350
+like_count=8
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/2zpdA9JYbto/edit
+watch=https://youtu.be/2zpdA9JYbto
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:34Z
+source=online_refresh

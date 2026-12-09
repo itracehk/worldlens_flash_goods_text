@@ -1,0 +1,9 @@
+Portrait library: elon-musk
+Method: 下載
+Portrait: File:Elon Musk Royal Society (crop2).jpg
+Source: https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society_(crop2).jpg
+Author: see Commons file page
+License: CC BY-SA 3.0
+Canonical: ops/assets/portraits/elon-musk/
+Rule: reuse library only; do NOT re-download for the same person.
+Note: cropped for circular avatar; attribution required in YouTube description when license requires.

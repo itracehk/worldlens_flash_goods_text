@@ -1,0 +1,2 @@
+- **studio_title:** 貝佐斯｜太空融資與身價席｜2026年12月8日
+- **library_slug:** jeff-bezos

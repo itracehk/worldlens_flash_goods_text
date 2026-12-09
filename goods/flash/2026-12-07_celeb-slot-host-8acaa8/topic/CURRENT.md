@@ -1,0 +1,2 @@
+- **studio_title:** 奧特曼 Altman｜短影音與競購門｜2026年12月7日
+- **library_slug:** 

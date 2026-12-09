@@ -1,0 +1,7 @@
+video_id=HP8fv7P5dC4
+privacy=public
+studio=https://studio.youtube.com/video/HP8fv7P5dC4/edit
+watch=https://youtu.be/HP8fv7P5dC4
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-26_celeb-altman-voice-paid-subscriber --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=x9bbWB9xKFg
+privacy=public
+upload_status=uploaded
+title=奧特曼 Altman｜語音與付費席｜2026年11月26日
+published_at=2026-11-25T23:22:37Z
+view_count=16
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/x9bbWB9xKFg/edit
+watch=https://youtu.be/x9bbWB9xKFg
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:32Z
+source=online_refresh

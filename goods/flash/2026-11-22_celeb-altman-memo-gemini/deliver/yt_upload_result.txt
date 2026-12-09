@@ -1,0 +1,5 @@
+video_id=skuCifTNukk
+privacy=public
+studio=https://studio.youtube.com/video/skuCifTNukk/edit
+watch=https://youtu.be/skuCifTNukk
+thumb=verified

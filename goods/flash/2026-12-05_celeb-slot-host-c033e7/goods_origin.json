@@ -1,0 +1,9 @@
+{
+  "schema": "worldlens.flash.goods_origin/v1",
+  "origin": "manual",
+  "origin_label": "手動匯入",
+  "created_at": "2026-12-05T09:26:18Z",
+  "updated_at": "2026-12-05T09:26:18Z",
+  "host": "host",
+  "note": "copy from Mini"
+}

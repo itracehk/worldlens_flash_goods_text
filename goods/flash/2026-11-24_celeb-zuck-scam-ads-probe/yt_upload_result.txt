@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-24_celeb-zuck-scam-ads-probe --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=7uk1YsXRCGg
+privacy=public
+upload_status=uploaded
+title=祖克柏 Zuckerberg｜詐廣與追繳｜2026年11月24日
+published_at=2026-11-24T00:12:02Z
+view_count=21
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/7uk1YsXRCGg/edit
+watch=https://youtu.be/7uk1YsXRCGg
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:35Z
+source=online_refresh

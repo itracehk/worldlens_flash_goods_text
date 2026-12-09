@@ -1,0 +1,19 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-04_celeb-slot-host-da44b7 --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=X2HWI7Xz7fo
+privacy=public
+upload_status=uploaded
+title=祖克柏 Zuckerberg｜元宇宙與預算門｜2026年12月4日
+published_at=2026-12-04T05:02:11Z
+view_count=1
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/X2HWI7Xz7fo/edit
+watch=https://youtu.be/X2HWI7Xz7fo
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+recorded_at=2026-12-04T05:01:46Z
+online_synced_at=2026-12-08T02:04:30Z
+source=online_refresh

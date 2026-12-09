@@ -1,0 +1,5 @@
+video_id=nSoVc9KfSOE
+privacy=public
+studio=https://studio.youtube.com/video/nSoVc9KfSOE/edit
+watch=https://youtu.be/nSoVc9KfSOE
+thumb=verified

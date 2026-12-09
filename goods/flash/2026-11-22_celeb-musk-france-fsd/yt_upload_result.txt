@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-22_celeb-musk-france-fsd --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=f_v3TnnSSTs
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜調查與上路｜2026年11月22日
+published_at=2026-11-22T06:51:33Z
+view_count=100
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/f_v3TnnSSTs/edit
+watch=https://youtu.be/f_v3TnnSSTs
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:35Z
+source=online_refresh

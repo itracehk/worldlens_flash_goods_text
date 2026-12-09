@@ -1,0 +1,18 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-05_celeb-slot-host-672b16 --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=zQaPYj2mOdA
+privacy=public
+upload_status=uploaded
+title=馬斯克 Musk｜歐盟與藍勾門｜2026年12月5日
+published_at=2026-12-05T03:32:09Z
+view_count=709
+like_count=3
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/zQaPYj2mOdA/edit
+watch=https://youtu.be/zQaPYj2mOdA
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-08T02:04:22Z
+source=online_refresh

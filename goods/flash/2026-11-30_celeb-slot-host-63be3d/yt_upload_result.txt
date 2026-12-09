@@ -1,0 +1,18 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-30_celeb-slot-host-63be3d --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=90fvH5-qjKs
+privacy=public
+upload_status=uploaded
+title=黃仁勳 Huang｜谷歌與晶片門｜2026年11月30日
+published_at=2026-11-30T04:05:41Z
+view_count=161
+like_count=2
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/90fvH5-qjKs/edit
+watch=https://youtu.be/90fvH5-qjKs
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-08T02:04:30Z
+source=online_refresh

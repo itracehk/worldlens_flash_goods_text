@@ -1,0 +1,7 @@
+video_id=WrNkx30BUXY
+privacy=public
+studio=https://studio.youtube.com/video/WrNkx30BUXY/edit
+watch=https://youtu.be/WrNkx30BUXY
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

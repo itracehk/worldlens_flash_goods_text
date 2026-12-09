@@ -1,0 +1,17 @@
+# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-27_celeb-bezos-layoff-vulcan-warehouse --sync-from-run
+# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
+video_id=kHo7DC5ORNU
+privacy=public
+upload_status=uploaded
+title=貝佐斯 Bezos｜裁員與機械臂｜2026年11月27日
+published_at=2026-11-26T16:04:03Z
+view_count=43
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/kHo7DC5ORNU/edit
+watch=https://youtu.be/kHo7DC5ORNU
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+thumb=verified
+online_synced_at=2026-12-08T02:04:32Z
+source=online_refresh

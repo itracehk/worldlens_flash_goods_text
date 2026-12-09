@@ -1,0 +1,5 @@
+video_id=EmqzT-XVLSo
+privacy=public
+studio=https://studio.youtube.com/video/EmqzT-XVLSo/edit
+watch=https://youtu.be/EmqzT-XVLSo
+thumb=verified

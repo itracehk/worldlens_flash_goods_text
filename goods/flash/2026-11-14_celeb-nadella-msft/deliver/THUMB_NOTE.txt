@@ -1,0 +1,4 @@
+applied: YouTube Studio AI Concept 1「The Payoff」
+source: runs/download_from_youtube_studio/2026-11-14_celeb-nadella-msft/Concept 1： The Payoff.png
+copied_to: deliver/thumb.jpg (+ thumb_studio_concept1_payoff.png archive)
+note: 用戶已套用；勿覆蓋除非要求重做

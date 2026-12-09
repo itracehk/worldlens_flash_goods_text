@@ -1,0 +1,8 @@
+Portrait library: satya-nadella
+Method: 製作（OpenArt paid asset — reuse only; do NOT regenerate）
+Model: nano-banana-2 image2image
+historyId: E8Z4E8PfhixmKHXa2lYs
+resourceId: HBwiV7XqoZYETb3U0EJr
+Canonical: ops/assets/portraits/satya-nadella/
+Rule: reuse library only; do NOT re-run OpenArt for the same person.
+Note: AI-generated likeness for circular avatar; not a Wikimedia download.

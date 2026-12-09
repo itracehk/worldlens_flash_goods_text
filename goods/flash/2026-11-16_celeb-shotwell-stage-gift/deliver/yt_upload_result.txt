@@ -1,0 +1,6 @@
+video_id=2ClBsxnHMa8
+privacy=public
+studio=https://studio.youtube.com/video/2ClBsxnHMa8/edit
+watch=https://youtu.be/2ClBsxnHMa8
+note=Studio 手動公開｜2026-11-16
+thumb=verified

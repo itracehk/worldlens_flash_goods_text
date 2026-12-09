@@ -1,0 +1,5 @@
+video_id=8qbsybus-D0
+privacy=public
+studio=https://studio.youtube.com/video/8qbsybus-D0/edit
+watch=https://youtu.be/8qbsybus-D0
+thumb=api_set_studio_check
