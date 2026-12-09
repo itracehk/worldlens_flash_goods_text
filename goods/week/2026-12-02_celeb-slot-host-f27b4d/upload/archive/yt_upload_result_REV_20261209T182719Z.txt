@@ -1,0 +1,9 @@
+video_id=PdD1DGPYe7g
+privacy=public
+studio=https://studio.youtube.com/video/PdD1DGPYe7g/edit
+watch=https://youtu.be/PdD1DGPYe7g
+source=sync_yt_to_goods
+synced_at=2026-12-07T14:04:01Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=馬斯克｜軌道算力獲批與兒童帳戶配股｜2026年12月2日

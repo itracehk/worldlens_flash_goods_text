@@ -1,7 +1,9 @@
 video_id=DccvH3U9bbA
-privacy=private
+privacy=public
 studio=https://studio.youtube.com/video/DccvH3U9bbA/edit
 watch=https://youtu.be/DccvH3U9bbA
+source=sync_yt_to_goods
+synced_at=2026-12-09T18:27:18Z
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
-thumb=deferred
+title=巴黎·傑克森｜百萬訴訟與六億信託案｜2026年12月8日
