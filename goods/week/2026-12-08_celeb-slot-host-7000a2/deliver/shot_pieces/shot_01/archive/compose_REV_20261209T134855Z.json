@@ -1,0 +1,114 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-08_celeb-slot-host-7000a2",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-01-PLATE": {
+      "reuse_key": "openart-2026-12-08_celeb-slot-host-7000a2-shot-01",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_01/plate.png",
+      "title": "鏡1 OpenArt 滿幅資訊圖",
+      "local_ref": "deliver/shot_pieces/shot_01/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜百萬訴訟與六億信託案",
+      "t0": "00:00.000",
+      "t1": "00:49.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.3
+          },
+          "out": {
+            "at": "00:49.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ],
+      "keyword_source": "plate_layout.v1.json",
+      "keywords": [
+        {
+          "id": "kw-title",
+          "kind": "title",
+          "text": "百萬訴訟與六億信託案",
+          "in": { "at": "00:00.000", "effect": "fade", "dur_sec": 0.45 }
+        },
+        {
+          "id": "kw-b1",
+          "kind": "bullet",
+          "text": "①洛杉磯法院最新裁決：遺產委員會須支付104萬美元律師費",
+          "in": { "at": "00:03.000", "effect": "slide_left", "dur_sec": 0.55 }
+        },
+        {
+          "id": "kw-b2",
+          "kind": "bullet",
+          "text": "②巴黎·傑克森保護信託基金免受執行人濫用取得階段性勝利",
+          "in": { "at": "00:07.000", "effect": "slide_left", "dur_sec": 0.55 }
+        },
+        {
+          "id": "kw-b3",
+          "kind": "bullet",
+          "text": "③揭開流行天王邁克爾·傑克森20億美元遺產的豪門宮鬥",
+          "in": { "at": "00:11.000", "effect": "slide_left", "dur_sec": 0.55 }
+        },
+        {
+          "id": "kw-chart",
+          "kind": "chart_card",
+          "text": "",
+          "in": { "at": "00:14.000", "effect": "fade", "dur_sec": 0.4 }
+        },
+        {
+          "id": "kw-bar1",
+          "kind": "bar",
+          "label": "律師費裁決",
+          "note": "104萬美元",
+          "value": 0.3,
+          "in": { "at": "00:16.000", "effect": "grow", "dur_sec": 0.85 }
+        },
+        {
+          "id": "kw-bar2",
+          "kind": "bar",
+          "label": "已保護資產",
+          "note": "175萬美元",
+          "value": 0.5,
+          "in": { "at": "00:20.000", "effect": "grow", "dur_sec": 0.85 }
+        },
+        {
+          "id": "kw-bar3",
+          "kind": "bar",
+          "label": "信託基金主體",
+          "note": "6億美元",
+          "value": 1.0,
+          "in": { "at": "00:24.000", "effect": "grow", "dur_sec": 0.85 }
+        },
+        {
+          "id": "kw-foot",
+          "kind": "footer",
+          "text": "階段進度：開場｜百萬訴訟與六億信託案",
+          "in": { "at": "00:28.000", "effect": "fade", "dur_sec": 0.4 }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 1,
+    "kind": "shot_piece"
+  }
+}

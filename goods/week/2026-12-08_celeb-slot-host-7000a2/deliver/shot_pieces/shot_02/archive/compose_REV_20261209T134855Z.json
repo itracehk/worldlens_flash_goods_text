@@ -1,0 +1,150 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-08_celeb-slot-host-7000a2",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-02-PLATE": {
+      "reuse_key": "openart-2026-12-08_celeb-slot-host-7000a2-shot-02",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_02/plate.png",
+      "title": "鏡2 OpenArt 滿幅資訊圖",
+      "local_ref": "deliver/shot_pieces/shot_02/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 2,
+      "name": "背景｜二十億美元的龐大帝國",
+      "t0": "00:00.000",
+      "t1": "01:02.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_left",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "01:02.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ],
+      "keyword_source": "plate_layout.v1.json",
+      "keywords": [
+        {
+          "id": "kw-title",
+          "kind": "title",
+          "in": {
+            "at": "00:00.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "二十億美元的龐大帝國"
+        },
+        {
+          "id": "kw-b1",
+          "kind": "bullet",
+          "in": {
+            "at": "00:03.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "①邁克爾·傑克森逝世17年，遺產估值高達20億美元"
+        },
+        {
+          "id": "kw-b2",
+          "kind": "bullet",
+          "in": {
+            "at": "00:06.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "②設立信託基金旨在保護三名子女（巴黎、普林斯、比吉）"
+        },
+        {
+          "id": "kw-b3",
+          "kind": "bullet",
+          "in": {
+            "at": "00:09.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "③遺產至今仍未足額撥付，繼承人與執行人爆發激烈內鬥"
+        },
+        {
+          "id": "kw-chart",
+          "kind": "chart_card",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": ""
+        },
+        {
+          "id": "kw-bar1",
+          "kind": "bar",
+          "in": {
+            "at": "00:13.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "天王離世",
+          "note": "設立信託",
+          "value": 0.2
+        },
+        {
+          "id": "kw-bar2",
+          "kind": "bar",
+          "in": {
+            "at": "00:16.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "資產增值",
+          "note": "估值20億",
+          "value": 0.8
+        },
+        {
+          "id": "kw-bar3",
+          "kind": "bar",
+          "in": {
+            "at": "00:19.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "撥付受阻",
+          "note": "未足額撥付",
+          "value": 0.4
+        },
+        {
+          "id": "kw-foot",
+          "kind": "footer",
+          "text": "階段進度：背景｜二十億美元的龐大帝國",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 2,
+    "kind": "shot_piece"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-08_celeb-slot-host-7000a2",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-2026-12-08_celeb-slot-host-7000a2-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_04/plate.png",
+      "title": "鏡4 OpenArt 滿幅資訊圖",
+      "local_ref": "deliver/shot_pieces/shot_04/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 4,
+      "name": "裁決｜百萬訴訟費與資產保護",
+      "t0": "00:00.000",
+      "t1": "01:13.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "scale_in",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "01:13.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 4,
+    "kind": "shot_piece"
+  }
+}

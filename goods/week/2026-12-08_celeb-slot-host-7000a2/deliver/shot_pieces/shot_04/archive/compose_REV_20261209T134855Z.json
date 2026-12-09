@@ -1,0 +1,138 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-08_celeb-slot-host-7000a2",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-04-PLATE": {
+      "reuse_key": "openart-2026-12-08_celeb-slot-host-7000a2-shot-04",
+      "kind": "openart_plate",
+      "uri": "deliver/shot_pieces/shot_04/plate.png",
+      "title": "鏡4 OpenArt 滿幅資訊圖",
+      "local_ref": "deliver/shot_pieces/shot_04/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 4,
+      "name": "裁決｜百萬訴訟費與資產保護",
+      "t0": "00:00.000",
+      "t1": "01:13.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "scale_in",
+            "dur_sec": 0.5
+          },
+          "out": {
+            "at": "01:13.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ],
+      "keyword_source": "plate_layout.v1.json",
+      "keywords": [
+        {
+          "id": "kw-title",
+          "kind": "title",
+          "in": {
+            "at": "00:00.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "百萬訴訟費與資產保護"
+        },
+        {
+          "id": "kw-b1",
+          "kind": "bullet",
+          "in": {
+            "at": "00:03.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "①洛杉磯法院裁定遺產委員會30天內支付104萬美元"
+        },
+        {
+          "id": "kw-b2",
+          "kind": "bullet",
+          "in": {
+            "at": "00:06.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "②法官認定巴黎的訴訟成功為受益人保護了175萬美元資產"
+        },
+        {
+          "id": "kw-b3",
+          "kind": "bullet",
+          "in": {
+            "at": "00:09.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "③正式確認巴黎為保護信託基金免受濫用取得階段性勝利"
+        },
+        {
+          "id": "kw-chart",
+          "kind": "chart_card",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": ""
+        },
+        {
+          "id": "kw-bar1",
+          "kind": "bar",
+          "in": {
+            "at": "00:13.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "獲賠律師費",
+          "note": "104萬美元",
+          "value": 0.4
+        },
+        {
+          "id": "kw-bar2",
+          "kind": "bar",
+          "in": {
+            "at": "00:16.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "成功保護資產",
+          "note": "175萬美元",
+          "value": 0.8
+        },
+        {
+          "id": "kw-foot",
+          "kind": "footer",
+          "text": "階段進度：裁決｜百萬訴訟費與資產保護",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 4,
+    "kind": "shot_piece"
+  }
+}

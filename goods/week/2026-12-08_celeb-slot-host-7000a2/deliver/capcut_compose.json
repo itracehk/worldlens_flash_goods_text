@@ -48,11 +48,7 @@
     "preview_3s": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --preview-sec 3",
     "render": "OUT_ROOT=\"$(pwd -L)\" python3 ops/template/WEEK/week_capcut_worker.py --run goods/week/2026-12-08_celeb-slot-host-7000a2 --render"
   },
-  "last_action": "merge_shots",
-  "render_mode": "week_compose_merge",
-  "crossfade_sec": 0.5,
-  "frame_fit": "safe",
-  "ken_burns": false,
-  "fps": 25,
-  "output_mp4": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/yt_upload.mp4"
+  "last_action": "render_shot_keywords",
+  "render_mode": "week_compose_keywords_shot_01",
+  "output_mp4": "goods/week/2026-12-08_celeb-slot-host-7000a2/deliver/shot_pieces/shot_01/movie_keywords.mp4"
 }

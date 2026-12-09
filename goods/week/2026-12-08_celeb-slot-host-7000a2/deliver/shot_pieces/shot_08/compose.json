@@ -41,6 +41,93 @@
             "dur_sec": 0
           }
         }
+      ],
+      "keyword_source": "plate_layout.v1.json",
+      "keywords": [
+        {
+          "id": "kw-title",
+          "kind": "title",
+          "in": {
+            "at": "00:00.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "帶走這兩件核心事實"
+        },
+        {
+          "id": "kw-b1",
+          "kind": "bullet",
+          "in": {
+            "at": "00:03.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "①信託基金雖能隔離風險，但若無約束，繼承人維權成本極高"
+        },
+        {
+          "id": "kw-b2",
+          "kind": "bullet",
+          "in": {
+            "at": "00:06.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "②此次裁決僅是階段性勝利，六億美元信託最終歸屬仍是懸念"
+        },
+        {
+          "id": "kw-b3",
+          "kind": "bullet",
+          "in": {
+            "at": "00:09.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "③關注頂級豪門信託撥付後續，我們將持續為您追蹤報導"
+        },
+        {
+          "id": "kw-chart",
+          "kind": "chart_card",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": ""
+        },
+        {
+          "id": "kw-bar1",
+          "kind": "bar",
+          "in": {
+            "at": "00:13.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "01｜信託維權代價高昂",
+          "note": "需自掏百萬訴訟費",
+          "value": 0.9
+        },
+        {
+          "id": "kw-bar2",
+          "kind": "bar",
+          "in": {
+            "at": "00:16.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "02｜六億信託歸屬懸念",
+          "note": "豪門宮鬥終局未定",
+          "value": 0.8
+        },
+        {
+          "id": "kw-foot",
+          "kind": "footer",
+          "text": "階段進度：結尾｜帶走這兩件核心事實",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          }
+        }
       ]
     }
   ],

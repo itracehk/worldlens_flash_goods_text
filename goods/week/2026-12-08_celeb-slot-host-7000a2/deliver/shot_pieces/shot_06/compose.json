@@ -41,6 +41,105 @@
             "dur_sec": 0
           }
         }
+      ],
+      "keyword_source": "plate_layout.v1.json",
+      "keywords": [
+        {
+          "id": "kw-title",
+          "kind": "title",
+          "in": {
+            "at": "00:00.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "權力鉗制與權益維護"
+        },
+        {
+          "id": "kw-b1",
+          "kind": "bullet",
+          "in": {
+            "at": "00:03.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "①這不僅僅是錢的問題，更是對父親遺產控制權的爭奪"
+        },
+        {
+          "id": "kw-b2",
+          "kind": "bullet",
+          "in": {
+            "at": "00:06.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "②究竟是合理避稅的權力鉗制，還是繼承人的權益維護"
+        },
+        {
+          "id": "kw-b3",
+          "kind": "bullet",
+          "in": {
+            "at": "00:09.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": "③百萬美元律師費裁決給執行人敲響了響亮的警鐘"
+        },
+        {
+          "id": "kw-chart",
+          "kind": "chart_card",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          },
+          "text": ""
+        },
+        {
+          "id": "kw-bar1",
+          "kind": "bar",
+          "in": {
+            "at": "00:13.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "執行人權力鉗制",
+          "note": "避稅藉口",
+          "value": 0.7
+        },
+        {
+          "id": "kw-bar2",
+          "kind": "bar",
+          "in": {
+            "at": "00:16.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "百萬律師費裁決",
+          "note": "敲響警鐘",
+          "value": 0.5
+        },
+        {
+          "id": "kw-bar3",
+          "kind": "bar",
+          "in": {
+            "at": "00:19.000",
+            "effect": "grow",
+            "dur_sec": 0.85
+          },
+          "label": "繼承人權益維護",
+          "note": "爭奪控制權",
+          "value": 0.8
+        },
+        {
+          "id": "kw-foot",
+          "kind": "footer",
+          "text": "階段進度：警鐘｜權力鉗制與權益維護",
+          "in": {
+            "at": "00:12.000",
+            "effect": "cut",
+            "dur_sec": 0.0
+          }
+        }
       ]
     }
   ],
