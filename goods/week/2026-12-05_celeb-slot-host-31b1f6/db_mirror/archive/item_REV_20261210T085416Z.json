@@ -1,0 +1,104 @@
+{
+  "run": "2026-12-05_celeb-slot-host-31b1f6",
+  "stage": "uploaded",
+  "updated_at": "2026-12-10T08:53:55Z",
+  "narration_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-05_celeb-slot-host-31b1f6/audio/narration_v2_hormone.txt",
+  "portrait": {
+    "library_slug": "mohammed-bin-salman",
+    "file_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-05_celeb-slot-host-31b1f6/assets/portrait.jpg",
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "vertical_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/yt_upload.mp4",
+    "thumb_uri": "https://i.ytimg.com/vi/VVzp4mp__oQ/maxresdefault.jpg",
+    "title_desc_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/week_yt_title_desc.txt",
+    "cover_preview_uri": null,
+    "video_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-05_celeb-slot-host-31b1f6/deliver/yt_upload.mp4"
+  },
+  "youtube": {
+    "video_id": "VVzp4mp__oQ",
+    "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+    "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": null,
+    "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？",
+    "studio_synced_at": "2026-12-10T08:53:55Z",
+    "published_at": "2026-12-05T16:39:10Z"
+  },
+  "channel_key": "dahang_kuaixun",
+  "channel_keys": [
+    "dahang_kuaixun"
+  ],
+  "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "VVzp4mp__oQ",
+      "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+      "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？",
+      "studio_synced_at": "2026-12-10T08:53:55Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "VVzp4mp__oQ",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？",
+      "watch_uri": "https://youtu.be/VVzp4mp__oQ",
+      "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+      "recorded_at": "2026-12-05T18:56:14Z",
+      "updated_at": "2026-12-10T08:53:55Z",
+      "receipt": {
+        "video_id": "VVzp4mp__oQ",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
+        "watch": "https://youtu.be/VVzp4mp__oQ",
+        "thumb": null,
+        "uploaded_at": "2026-12-05T18:56:14Z",
+        "upload_status": "uploaded",
+        "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ],
+  "narration_archive": [],
+  "topic_archive": [],
+  "audio_archive": [],
+  "video_archive": [],
+  "portrait_run_archive": [],
+  "last_error": null,
+  "lifecycle": {
+    "cur_no": 1,
+    "cur_key": "topic",
+    "topic_payload": {
+      "studio_title": "薩勒曼 Salman｜千億體育與沙漠城｜國際視野匯報",
+      "gate_check": null,
+      "vs_public": null,
+      "hooks": [],
+      "risks": null,
+      "k01_at": null,
+      "k02_at": null,
+      "knife_summary": "手握近兆美元主權基金的中東實權王儲，用支票簿買斷全球頂級足球與電競話語權，卻在沙漠千億未來城工程超支與油價震盪下，正式拍板縮減首期建設規模。",
+      "topic_brief": "主權基金千億擴張與沙漠未來城預算重組定案"
+    }
+  },
+  "publish_channel_id": "dahang_kuaixun",
+  "publish_youtube_channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "product_code": "匯報",
+  "title": "薩勒曼 Salman｜千億體育與沙漠城｜國際視野匯報"
+}

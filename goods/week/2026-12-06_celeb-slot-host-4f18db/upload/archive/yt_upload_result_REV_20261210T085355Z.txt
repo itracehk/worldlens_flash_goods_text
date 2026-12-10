@@ -1,0 +1,9 @@
+video_id=jStH7_584dc
+privacy=public
+studio=https://studio.youtube.com/video/jStH7_584dc/edit
+watch=https://youtu.be/jStH7_584dc
+source=sync_yt_to_goods
+synced_at=2026-12-10T08:49:15Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局

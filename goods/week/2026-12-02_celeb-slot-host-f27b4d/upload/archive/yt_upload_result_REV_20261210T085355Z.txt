@@ -1,0 +1,9 @@
+video_id=PdD1DGPYe7g
+privacy=public
+studio=https://studio.youtube.com/video/PdD1DGPYe7g/edit
+watch=https://youtu.be/PdD1DGPYe7g
+source=sync_yt_to_goods
+synced_at=2026-12-10T08:49:16Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=地面限電無解？馬斯克獲批發射100萬顆AI算力衛星，搶佔太空電網

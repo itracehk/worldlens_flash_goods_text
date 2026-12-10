@@ -1,0 +1,9 @@
+video_id=VfD57DSwfT8
+privacy=public
+studio=https://studio.youtube.com/video/VfD57DSwfT8/edit
+watch=https://youtu.be/VfD57DSwfT8
+source=sync_yt_to_goods
+synced_at=2026-12-10T08:49:16Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=五個孩子都進了LVMH核心，77歲阿爾諾為何突然把退休線拉到95歲？
