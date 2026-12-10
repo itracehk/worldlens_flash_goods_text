@@ -1,0 +1,108 @@
+{
+  "run": "2026-12-06_celeb-slot-host-4f18db",
+  "stage": "uploaded",
+  "updated_at": "2026-12-10T07:42:53Z",
+  "narration_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-06_celeb-slot-host-4f18db/audio/narration_v2_hormone.txt",
+  "portrait": {
+    "library_slug": "mark-zuckerberg",
+    "file_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-06_celeb-slot-host-4f18db/assets/portrait.jpg",
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "vertical_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/yt_upload.mp4",
+    "thumb_uri": "https://i.ytimg.com/vi/jStH7_584dc/maxresdefault.jpg",
+    "title_desc_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/yt_title_desc.txt",
+    "cover_preview_uri": null,
+    "video_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-06_celeb-slot-host-4f18db/deliver/yt_upload.mp4"
+  },
+  "youtube": {
+    "video_id": "jStH7_584dc",
+    "watch_uri": "https://youtu.be/jStH7_584dc",
+    "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": "deferred",
+    "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+    "studio_synced_at": "2026-12-10T07:42:53Z",
+    "published_at": "2026-12-06T11:59:46Z"
+  },
+  "channel_key": "dahang_kuaixun",
+  "channel_keys": [
+    "dahang_kuaixun"
+  ],
+  "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "jStH7_584dc",
+      "watch_uri": "https://youtu.be/jStH7_584dc",
+      "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+      "studio_synced_at": "2026-12-10T07:42:53Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "jStH7_584dc",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+      "watch_uri": "https://youtu.be/jStH7_584dc",
+      "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+      "recorded_at": "2026-12-06T11:50:27Z",
+      "updated_at": "2026-12-10T07:42:53Z",
+      "receipt": {
+        "video_id": "jStH7_584dc",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/jStH7_584dc/edit",
+        "watch": "https://youtu.be/jStH7_584dc",
+        "thumb": null,
+        "uploaded_at": "2026-12-06T11:50:27Z",
+        "upload_status": "uploaded",
+        "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ],
+  "narration_archive": [],
+  "topic_archive": [],
+  "audio_archive": [],
+  "video_archive": [],
+  "portrait_run_archive": [],
+  "last_error": "youtube_upload",
+  "lifecycle": {
+    "cur_no": 1,
+    "cur_key": "topic",
+    "topic_payload": {
+      "studio_title": "祖克柏 Zuckerberg｜拆鏡頭與百款框｜國際視野匯報",
+      "gate_check": null,
+      "vs_public": null,
+      "hooks": [],
+      "risks": null,
+      "k01_at": null,
+      "k02_at": null,
+      "slot_reserved_at": "2026-12-06T03:25:14.578867+08:00",
+      "slot_note": "flash_open_product",
+      "knife_summary": "在面對公共場所偷拍反彈與整體穿戴市場降溫的壓力下，祖克柏正式推出拿掉鏡頭的純音訊眼鏡並聯手明星推出上百種鏡框，成功在第三季拉高均價並穩住龍頭地位。",
+      "topic_brief": "拆掉鏡頭平息偷拍疑慮，百款聯名眼鏡搶佔日常視線"
+    }
+  },
+  "product_code": "匯報",
+  "topic_note": "flash_open_product",
+  "title": "祖克柏 Zuckerberg｜拆鏡頭與百款框｜國際視野匯報",
+  "publish_channel_id": "dahang_kuaixun",
+  "publish_youtube_channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+  "publish_secrets_slot": "B"
+}

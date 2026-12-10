@@ -1,0 +1,9 @@
+video_id=1OhyuGGjOXI
+privacy=public
+studio=https://studio.youtube.com/video/1OhyuGGjOXI/edit
+watch=https://youtu.be/1OhyuGGjOXI
+source=sync_yt_to_goods
+synced_at=2026-12-09T18:27:20Z
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+title=黃仁勳｜私人風波→辭職空窗與復職定錨｜2026年12月2日
