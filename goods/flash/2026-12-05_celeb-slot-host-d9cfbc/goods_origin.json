@@ -10,7 +10,7 @@
   "born_via_label": "手動匯入",
   "origin": "local",
   "origin_label": "手動匯入",
-  "recorded_at": "2026-12-11T09:13:23Z",
+  "recorded_at": "2026-12-11T14:35:43Z",
   "note": "copy from Mini",
   "realm": "local",
   "realm_label": "本機產線（ground）",
@@ -23,7 +23,7 @@
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-11T09:11:10Z"
+    "stamped_at": "2026-12-11T14:35:43Z"
   },
   "ground_place": {
     "host_nickname": "小秘书 MBP",

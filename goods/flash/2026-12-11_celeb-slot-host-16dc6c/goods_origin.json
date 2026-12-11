@@ -10,7 +10,7 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-11T09:05:12Z",
+  "recorded_at": "2026-12-11T13:19:06Z",
   "local_kind": "k00",
   "local_kind_label": "開產品 K00",
   "note": "flash_maker_episode_full",
@@ -23,7 +23,7 @@
       "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-11T09:05:12Z"
+    "stamped_at": "2026-12-11T13:19:06Z"
   },
   "ground_place": {
     "host_nickname": "ITRACE-MM",

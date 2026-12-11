@@ -20,7 +20,7 @@
   "origin": "local",
   "local_kind": "import",
   "local_kind_label": "匯入／手拷",
-  "recorded_at": "2026-12-11T09:13:22Z",
+  "recorded_at": "2026-12-11T14:35:44Z",
   "note": "inferred: ground content over cloud tree",
   "video_id": "GMPj6zGVX4s",
   "producer_authority": {
@@ -32,6 +32,6 @@
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-11T09:10:55Z"
+    "stamped_at": "2026-12-11T14:35:44Z"
   }
 }
