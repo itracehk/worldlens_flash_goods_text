@@ -10,5 +10,5 @@ stats_source=yt_data_api
 studio=https://studio.youtube.com/video/N7OMygEgkts/edit
 watch=https://youtu.be/N7OMygEgkts
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
-online_synced_at=2026-12-11T04:31:52Z
+online_synced_at=2026-12-11T09:05:15Z
 source=online_refresh

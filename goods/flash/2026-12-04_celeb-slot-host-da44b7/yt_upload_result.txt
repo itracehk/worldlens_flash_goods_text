@@ -13,5 +13,5 @@ channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
 recorded_at=2026-12-04T05:01:46Z
-online_synced_at=2026-12-11T04:31:56Z
+online_synced_at=2026-12-11T09:05:19Z
 source=online_refresh

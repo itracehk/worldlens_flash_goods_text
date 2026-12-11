@@ -12,5 +12,5 @@ watch=https://youtu.be/QKnYNaWazxE
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-11T04:31:49Z
+online_synced_at=2026-12-11T09:05:12Z
 source=online_refresh

@@ -11,5 +11,5 @@ studio=https://studio.youtube.com/video/L_IVFFkkspg/edit
 watch=https://youtu.be/L_IVFFkkspg
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 thumb=pending_cover
-online_synced_at=2026-12-11T04:32:03Z
+online_synced_at=2026-12-11T09:05:21Z
 source=online_refresh
