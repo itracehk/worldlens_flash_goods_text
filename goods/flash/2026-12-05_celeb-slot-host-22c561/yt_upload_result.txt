@@ -1,11 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-05_celeb-slot-host-22c561 --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=3rMT4DmcRdo
 privacy=public
 upload_status=uploaded
 title=皮查 Pichai｜深思與訂閱席｜2026年12月5日
 published_at=2026-12-05T06:29:01Z
-view_count=53
+view_count=52
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -14,5 +12,5 @@ watch=https://youtu.be/3rMT4DmcRdo
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T02:04:22Z
+online_synced_at=2026-12-11T04:31:58Z
 source=online_refresh

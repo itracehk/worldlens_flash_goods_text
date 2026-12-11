@@ -1,6 +1,7 @@
 video_id=YXrCYlbx3zM
 privacy=public
 upload_status=uploaded
+title=皮查｜歐盟內容門與搜尋帳｜2026年12月9日
 published_at=2026-12-09T08:26:23Z
 view_count=11
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/YXrCYlbx3zM
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-10T17:32:41Z
+online_synced_at=2026-12-11T04:31:50Z
 source=online_refresh

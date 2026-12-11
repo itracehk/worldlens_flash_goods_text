@@ -1,10 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-08_celeb-slot-host-431dbf --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=yuj2GOmZPHQ
 privacy=public
 upload_status=uploaded
+title=祖克柏 Zuckerberg｜晚會露面與形象裂縫｜2026年12月8日
 published_at=2026-12-08T06:20:11Z
-view_count=24
+view_count=33
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -13,5 +12,5 @@ watch=https://youtu.be/yuj2GOmZPHQ
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T10:42:50Z
+online_synced_at=2026-12-11T04:31:53Z
 source=online_refresh

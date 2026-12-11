@@ -1,7 +1,16 @@
 video_id=_unQhOKGUIA
 privacy=public
+upload_status=uploaded
+title=奧特曼 Sam Altman｜奇點前夜警告與密碼防線危機｜2026年12月11日
+published_at=2026-12-10T19:02:02Z
+view_count=1
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/_unQhOKGUIA/edit
 watch=https://youtu.be/_unQhOKGUIA
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-11T04:31:49Z
+source=online_refresh

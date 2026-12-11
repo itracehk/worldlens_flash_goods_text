@@ -1,10 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-06_celeb-slot-host-61139a --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=XCLhhw4Ser0
 privacy=public
 upload_status=uploaded
+title=馬斯克 Musk｜聖誕與表決門｜2026年12月6日
 published_at=2026-12-06T03:56:19Z
-view_count=398
+view_count=419
 like_count=7
 comment_count=0
 stats_source=yt_data_api
@@ -13,5 +12,5 @@ watch=https://youtu.be/XCLhhw4Ser0
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T02:04:15Z
+online_synced_at=2026-12-11T04:31:56Z
 source=online_refresh

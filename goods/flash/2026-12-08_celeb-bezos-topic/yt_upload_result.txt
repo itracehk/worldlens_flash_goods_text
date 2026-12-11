@@ -1,8 +1,9 @@
 video_id=ASXrOEQKD2k
 privacy=public
 upload_status=uploaded
+title=貝佐斯｜太空融資與身價席｜2026年12月8日
 published_at=2026-12-08T15:07:08Z
-view_count=46
+view_count=120
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/ASXrOEQKD2k
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-09T06:41:44Z
+online_synced_at=2026-12-11T04:31:52Z
 source=online_refresh

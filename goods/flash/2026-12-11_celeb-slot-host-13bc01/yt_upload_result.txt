@@ -1,7 +1,16 @@
 video_id=H6adl1fT0TU
 privacy=public
+upload_status=uploaded
+title=庫克 Tim Cook｜地圖門神與廣告反壟斷｜2026年12月11日
+published_at=2026-12-10T19:00:13Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/H6adl1fT0TU/edit
 watch=https://youtu.be/H6adl1fT0TU
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-11T04:31:49Z
+source=online_refresh

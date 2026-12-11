@@ -1,5 +1,3 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-22_celeb-cook-china-qwen --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=LN6D4nKCIm4
 privacy=public
 upload_status=uploaded
@@ -13,5 +11,5 @@ studio=https://studio.youtube.com/video/LN6D4nKCIm4/edit
 watch=https://youtu.be/LN6D4nKCIm4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 thumb=verified
-online_synced_at=2026-12-08T02:04:36Z
+online_synced_at=2026-12-11T04:32:08Z
 source=online_refresh

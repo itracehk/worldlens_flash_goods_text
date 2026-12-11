@@ -1,13 +1,14 @@
 video_id=N7OMygEgkts
 privacy=public
 upload_status=uploaded
+title=黃仁勳｜H200出口與白宮線｜2026年12月8日
 published_at=2026-12-08T15:29:43Z
-view_count=11
+view_count=14
 like_count=0
 comment_count=0
 stats_source=yt_data_api
 studio=https://studio.youtube.com/video/N7OMygEgkts/edit
 watch=https://youtu.be/N7OMygEgkts
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
-online_synced_at=2026-12-09T09:15:43Z
+online_synced_at=2026-12-11T04:31:52Z
 source=online_refresh

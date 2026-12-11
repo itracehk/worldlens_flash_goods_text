@@ -1,10 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-06_celeb-slot-host-f5cdbc --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=5yONvCY9IwY
 privacy=public
 upload_status=uploaded
+title=艾利森 Ellison｜片廠與接班門｜2026年12月6日
 published_at=2026-12-06T04:19:05Z
-view_count=86
+view_count=88
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -13,5 +12,5 @@ watch=https://youtu.be/5yONvCY9IwY
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T02:04:15Z
+online_synced_at=2026-12-11T04:31:55Z
 source=online_refresh

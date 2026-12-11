@@ -1,8 +1,9 @@
 video_id=tJ1Xhuz7aiY
 privacy=public
 upload_status=uploaded
+title=肖特威爾｜戰場誤用與政府網｜2026年12月8日
 published_at=2026-12-08T08:26:11Z
-view_count=4
+view_count=5
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/tJ1Xhuz7aiY
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-09T04:03:50Z
+online_synced_at=2026-12-11T04:31:53Z
 source=online_refresh

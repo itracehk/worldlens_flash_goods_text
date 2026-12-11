@@ -1,10 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-08_celeb-slot-host-3b61a6 --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=Jksfq2o8iZ8
 privacy=public
 upload_status=uploaded
+title=艾利森 Ellison｜股東訴與算力帳｜2026年12月8日
 published_at=2026-12-07T17:57:58Z
-view_count=10
+view_count=13
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -13,5 +12,5 @@ watch=https://youtu.be/Jksfq2o8iZ8
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T10:42:50Z
+online_synced_at=2026-12-11T04:31:54Z
 source=online_refresh

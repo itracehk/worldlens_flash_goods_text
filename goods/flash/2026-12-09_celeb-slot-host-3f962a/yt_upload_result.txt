@@ -1,8 +1,9 @@
 video_id=OWgtuT8W4Qw
 privacy=public
 upload_status=uploaded
+title=艾利森｜個人擔保與片廠席｜2026年12月9日
 published_at=2026-12-09T04:00:58Z
-view_count=12
+view_count=13
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/OWgtuT8W4Qw
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-10T05:59:51Z
+online_synced_at=2026-12-11T04:31:51Z
 source=online_refresh

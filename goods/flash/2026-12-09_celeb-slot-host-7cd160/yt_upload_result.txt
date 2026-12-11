@@ -1,8 +1,9 @@
 video_id=HP8fv7P5dC4
 privacy=public
 upload_status=uploaded
+title=庫克｜高管出走與Siri帳｜2026年12月9日
 published_at=2026-12-09T03:32:18Z
-view_count=118
+view_count=159
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/HP8fv7P5dC4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-10T05:59:51Z
+online_synced_at=2026-12-11T04:31:51Z
 source=online_refresh

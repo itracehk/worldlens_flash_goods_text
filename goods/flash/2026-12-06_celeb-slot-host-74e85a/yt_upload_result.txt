@@ -1,8 +1,7 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-12-06_celeb-slot-host-74e85a --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=iqnVZMrtwmI
 privacy=public
 upload_status=uploaded
+title=肖特威爾 Shotwell｜星艦與發射門｜2026年12月6日
 published_at=2026-12-06T04:50:44Z
 view_count=0
 like_count=0
@@ -13,5 +12,5 @@ watch=https://youtu.be/iqnVZMrtwmI
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-08T02:04:15Z
+online_synced_at=2026-12-11T04:31:55Z
 source=online_refresh

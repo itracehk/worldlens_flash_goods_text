@@ -1,8 +1,9 @@
 video_id=O_noAa8NJc0
 privacy=public
 upload_status=uploaded
+title=祖克柏 Zuckerberg｜十億算力與購物帳｜2026年12月10日
 published_at=2026-12-10T06:03:23Z
-view_count=0
+view_count=4
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/O_noAa8NJc0
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-10T17:32:40Z
+online_synced_at=2026-12-11T04:31:50Z
 source=online_refresh

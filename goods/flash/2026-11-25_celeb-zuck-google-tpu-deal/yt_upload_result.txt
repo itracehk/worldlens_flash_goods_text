@@ -1,11 +1,9 @@
-# goods 正本｜Studio 狀態｜鏡像入庫＝flash_manifest.py --slug 2026-11-25_celeb-zuck-google-tpu-deal --sync-from-run
-# 公開欄位：線上 refresh 先寫本檔，再 --sync-from-run 進庫（硬）
 video_id=d-J7M6JpPmM
 privacy=public
 upload_status=uploaded
 title=祖克柏 Zuckerberg｜算力與分流｜2026年11月25日
 published_at=2026-11-25T02:12:01Z
-view_count=14
+view_count=15
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -13,5 +11,5 @@ studio=https://studio.youtube.com/video/d-J7M6JpPmM/edit
 watch=https://youtu.be/d-J7M6JpPmM
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 thumb=verified
-online_synced_at=2026-12-08T02:04:34Z
+online_synced_at=2026-12-11T04:32:00Z
 source=online_refresh

@@ -1,7 +1,16 @@
 video_id=UOX2oq_H8U8
 privacy=public
+upload_status=uploaded
+title=黃仁勳 Jensen Huang｜資安新規與大單保衛｜2026年12月11日
+published_at=2026-12-10T18:41:22Z
+view_count=21
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/UOX2oq_H8U8/edit
 watch=https://youtu.be/UOX2oq_H8U8
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-11T04:31:49Z
+source=online_refresh
