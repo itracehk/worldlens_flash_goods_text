@@ -20,7 +20,18 @@
   "origin": "local",
   "local_kind": "import",
   "local_kind_label": "匯入／手拷",
-  "recorded_at": "2026-12-07T04:31:08Z",
+  "recorded_at": "2026-12-11T09:13:22Z",
   "note": "inferred: ground content over cloud tree",
-  "video_id": "GMPj6zGVX4s"
+  "video_id": "GMPj6zGVX4s",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1796033009,
+    "mp4_mtime_iso": "2026-11-30T10:03:29Z",
+    "birthplace": {
+      "host_nickname": "小秘书 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-11T09:10:55Z"
+  }
 }

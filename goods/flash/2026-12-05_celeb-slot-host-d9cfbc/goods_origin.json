@@ -6,10 +6,30 @@
     "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
-  "born_via": "manual",
+  "born_via": "local",
   "born_via_label": "手動匯入",
-  "origin": "manual",
+  "origin": "local",
   "origin_label": "手動匯入",
-  "recorded_at": "2026-12-05T09:26:47Z",
-  "note": "copy from Mini"
+  "recorded_at": "2026-12-11T09:13:23Z",
+  "note": "copy from Mini",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1796448577,
+    "mp4_mtime_iso": "2026-12-05T05:29:37Z",
+    "birthplace": {
+      "host_nickname": "小秘书 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-11T09:11:10Z"
+  },
+  "ground_place": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "local_kind": "import",
+  "local_kind_label": "匯入／手拷"
 }

@@ -10,8 +10,24 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-07T01:49:36Z",
+  "recorded_at": "2026-12-11T09:13:23Z",
   "local_kind": "k00",
   "local_kind_label": "開產品 K00",
-  "note": "flash_open_product"
+  "note": "flash_open_product",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1796610669,
+    "mp4_mtime_iso": "2026-12-07T02:31:09Z",
+    "birthplace": {
+      "host_nickname": "小秘书 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-11T09:00:38Z"
+  },
+  "ground_place": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
 }

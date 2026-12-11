@@ -10,8 +10,24 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-05T10:06:27Z",
+  "recorded_at": "2026-12-11T09:13:15Z",
   "local_kind": "import",
   "local_kind_label": "匯入／手拷",
-  "note": "inferred ground tree (copied or legacy; no birth file)"
+  "note": "inferred ground tree (copied or legacy; no birth file)",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1795144804,
+    "mp4_mtime_iso": "2026-11-20T03:20:04Z",
+    "birthplace": {
+      "host_nickname": "小秘书 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-11T09:00:45Z"
+  },
+  "ground_place": {
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
 }

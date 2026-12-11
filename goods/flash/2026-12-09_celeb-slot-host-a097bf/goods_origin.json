@@ -4,13 +4,13 @@
   "realm_label": "本機產線（ground）",
   "born_at": "2026-12-09T04:28:01Z",
   "birthplace": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-11T09:05:14Z",
+  "recorded_at": "2026-12-11T09:13:25Z",
   "local_kind": "k00",
   "local_kind_label": "開產品 K00",
   "note": "flash_maker_episode_full",
@@ -19,15 +19,15 @@
     "mp4_mtime_unix": 1796790622,
     "mp4_mtime_iso": "2026-12-09T04:30:22Z",
     "birthplace": {
-      "host_nickname": "ITRACE-MM",
-      "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+      "host_nickname": "小秘书 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-11T09:05:14Z"
+    "stamped_at": "2026-12-11T09:00:29Z"
   },
   "ground_place": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "host_nickname": "小秘书 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   }
 }

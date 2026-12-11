@@ -12,5 +12,9 @@ watch=https://youtu.be/Vr3gt5SJNnw
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-11T09:05:13Z
+online_synced_at=2026-12-11T09:10:51Z
 source=online_refresh
+producer_mp4_mtime=1796881913
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=小秘书 MBP
+=======

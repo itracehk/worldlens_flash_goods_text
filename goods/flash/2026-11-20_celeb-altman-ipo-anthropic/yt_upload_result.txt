@@ -11,5 +11,9 @@ studio=https://studio.youtube.com/video/kqG-PW2kZzQ/edit
 watch=https://youtu.be/kqG-PW2kZzQ
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 thumb=verified
-online_synced_at=2026-12-11T09:05:28Z
+online_synced_at=2026-12-11T09:10:58Z
 source=online_refresh
+producer_mp4_mtime=1795144804
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=小秘书 MBP
+=======
