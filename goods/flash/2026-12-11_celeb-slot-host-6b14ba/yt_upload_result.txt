@@ -1,7 +1,16 @@
 video_id=Vi8jVMQqUh8
 privacy=public
+upload_status=uploaded
+title=祖克柏 Mark Zuckerberg｜四胎喜訊與家庭帝國｜2026年12月11日
+published_at=2026-12-11T14:53:53Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/Vi8jVMQqUh8/edit
 watch=https://youtu.be/Vi8jVMQqUh8
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-11T16:32:05Z
+source=online_refresh

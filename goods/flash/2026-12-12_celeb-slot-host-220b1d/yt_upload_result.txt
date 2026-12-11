@@ -1,0 +1,10 @@
+video_id=afW_hMsXkHU
+privacy=public
+studio=https://studio.youtube.com/video/afW_hMsXkHU/edit
+watch=https://youtu.be/afW_hMsXkHU
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+producer_mp4_mtime=1797016354
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=小秘书 MBP
