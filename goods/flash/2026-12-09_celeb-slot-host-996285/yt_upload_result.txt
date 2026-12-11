@@ -15,6 +15,6 @@ thumb=deferred
 online_synced_at=2026-12-11T16:32:08Z
 source=online_refresh
 producer_mp4_mtime=1796798055
-producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
-producer_host_nickname=小秘书 MBP
+producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9
+producer_host_nickname=ITRACE-MM
 =======

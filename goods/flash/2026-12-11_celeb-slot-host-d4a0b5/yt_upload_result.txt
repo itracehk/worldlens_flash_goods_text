@@ -3,7 +3,7 @@ privacy=public
 upload_status=uploaded
 title=黃仁勳 Jensen Huang｜聽證認錯與資安升格門｜2026年12月11日
 published_at=2026-12-11T14:51:26Z
-view_count=8
+view_count=50
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -12,5 +12,6 @@ watch=https://youtu.be/tXzScyaeB34
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-11T16:32:05Z
+online_synced_at=2026-12-11T19:28:37Z
 source=online_refresh
+=======
