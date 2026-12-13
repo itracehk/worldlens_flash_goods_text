@@ -1,14 +1,14 @@
 {
   "schema": "worldlens.upload_history/v1",
   "slug": "2026-12-08_celeb-slot-host-7000a2",
-  "updated_at": "2026-12-13T13:33:06Z",
-  "note": "cli_mirror_from_catalog",
+  "updated_at": "2026-12-13T14:29:23Z",
+  "note": "record_video_deleted PB-uZ7_8ECU",
   "youtube": {
     "video_id": "PB-uZ7_8ECU",
     "watch_uri": "https://youtu.be/PB-uZ7_8ECU",
     "studio_uri": "https://studio.youtube.com/video/PB-uZ7_8ECU/edit",
-    "privacy": "public",
-    "upload_status": "uploaded",
+    "privacy": "deleted",
+    "upload_status": "deleted",
     "thumb_status": "deferred",
     "title": "對抗遺產執行人17年！邁克爾·傑克森之女贏得首勝，6億信託為何仍卡關？",
     "studio_synced_at": "2026-12-10T08:53:55Z",
@@ -19,11 +19,11 @@
       "product_code": "匯報",
       "channel_key": "dahang_kuaixun",
       "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
-      "video_id": "PB-uZ7_8ECU",
-      "watch_uri": "https://youtu.be/PB-uZ7_8ECU",
-      "studio_uri": "https://studio.youtube.com/video/PB-uZ7_8ECU/edit",
-      "privacy": "public",
-      "upload_status": "uploaded",
+      "video_id": null,
+      "watch_uri": null,
+      "studio_uri": null,
+      "privacy": "deleted",
+      "upload_status": "deleted",
       "thumb_status": null,
       "title": "對抗遺產執行人17年！邁克爾·傑克森之女贏得首勝，6億信託為何仍卡關？",
       "studio_synced_at": "2026-12-10T08:53:55Z"
@@ -60,26 +60,31 @@
     },
     {
       "video_id": "PB-uZ7_8ECU",
-      "privacy": "public",
-      "upload_status": "uploaded",
+      "privacy": "deleted",
+      "upload_status": "deleted",
       "title": "對抗遺產執行人17年！邁克爾·傑克森之女贏得首勝，6億信託為何仍卡關？",
       "watch_uri": "https://youtu.be/PB-uZ7_8ECU",
       "studio_uri": "https://studio.youtube.com/video/PB-uZ7_8ECU/edit",
       "recorded_at": "2026-12-10T08:43:22Z",
-      "updated_at": "2026-12-10T08:53:55Z",
+      "updated_at": "2026-12-13T14:29:23Z",
       "receipt": {
         "video_id": "PB-uZ7_8ECU",
-        "privacy": "public",
+        "privacy": "deleted",
         "studio": "https://studio.youtube.com/video/PB-uZ7_8ECU/edit",
         "watch": "https://youtu.be/PB-uZ7_8ECU",
         "thumb": null,
         "uploaded_at": "2026-12-10T08:43:22Z",
-        "upload_status": "uploaded",
-        "title": "對抗遺產執行人17年！邁克爾·傑克森之女贏得首勝，6億信託為何仍卡關？"
+        "upload_status": "deleted",
+        "title": "對抗遺產執行人17年！邁克爾·傑克森之女贏得首勝，6億信託為何仍卡關？",
+        "deleted_at": "2026-12-13T14:29:23Z",
+        "delete_reason": "O25 Studio刪片登記"
       },
       "product_code": "匯報",
       "channel_key": "dahang_kuaixun",
-      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "deleted_at": "2026-12-13T14:29:23Z",
+      "reason": "O25 Studio刪片登記",
+      "result_archive_uri": null
     }
   ]
 }
