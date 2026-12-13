@@ -1,0 +1,57 @@
+{
+  "schema": "worldlens.upload_history/v1",
+  "slug": "2026-12-02_celeb-slot-host-f27b4d",
+  "updated_at": "2026-12-13T13:50:27Z",
+  "note": "record_studio",
+  "youtube": {
+    "video_id": "PdD1DGPYe7g",
+    "watch_uri": "https://youtu.be/PdD1DGPYe7g",
+    "studio_uri": "https://studio.youtube.com/video/PdD1DGPYe7g/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": "human_pass",
+    "title": "地面限電無解？馬斯克獲批發射100萬顆AI算力衛星，搶佔太空電網",
+    "studio_synced_at": "2026-12-13T13:50:27Z",
+    "published_at": "2026-12-04T14:38:26Z"
+  },
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "PdD1DGPYe7g",
+      "watch_uri": "https://youtu.be/PdD1DGPYe7g",
+      "studio_uri": "https://studio.youtube.com/video/PdD1DGPYe7g/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "地面限電無解？馬斯克獲批發射100萬顆AI算力衛星，搶佔太空電網",
+      "studio_synced_at": "2026-12-13T13:50:27Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "PdD1DGPYe7g",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "地面限電無解？馬斯克獲批發射100萬顆AI算力衛星，搶佔太空電網",
+      "watch_uri": "https://youtu.be/PdD1DGPYe7g",
+      "studio_uri": "https://studio.youtube.com/video/PdD1DGPYe7g/edit",
+      "recorded_at": "2026-12-04T14:24:00Z",
+      "updated_at": "2026-12-13T13:50:27Z",
+      "receipt": {
+        "video_id": "PdD1DGPYe7g",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/PdD1DGPYe7g/edit",
+        "watch": "https://youtu.be/PdD1DGPYe7g",
+        "thumb": null,
+        "uploaded_at": "2026-12-04T14:24:00Z",
+        "upload_status": "uploaded",
+        "title": "地面限電無解？馬斯克獲批發射100萬顆AI算力衛星，搶佔太空電網"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ]
+}

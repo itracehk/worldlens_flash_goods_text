@@ -1,7 +1,7 @@
 {
   "schema": "worldlens.upload_history/v1",
   "slug": "2026-12-05_celeb-slot-host-31b1f6",
-  "updated_at": "2026-12-13T13:50:27Z",
+  "updated_at": "2026-12-13T14:10:28Z",
   "note": "record_studio",
   "youtube": {
     "video_id": "VVzp4mp__oQ",
@@ -11,7 +11,7 @@
     "upload_status": "uploaded",
     "thumb_status": null,
     "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？",
-    "studio_synced_at": "2026-12-13T13:50:27Z",
+    "studio_synced_at": "2026-12-13T14:10:28Z",
     "published_at": "2026-12-05T16:39:10Z"
   },
   "youtube_by_channel": {
@@ -26,7 +26,7 @@
       "upload_status": "uploaded",
       "thumb_status": null,
       "title": "近兆美元主權基金大轉向！薩勒曼為何急踩170公里未來城煞車？",
-      "studio_synced_at": "2026-12-13T13:50:27Z"
+      "studio_synced_at": "2026-12-13T14:10:28Z"
     }
   },
   "upload_history": [
@@ -38,7 +38,7 @@
       "watch_uri": "https://youtu.be/VVzp4mp__oQ",
       "studio_uri": "https://studio.youtube.com/video/VVzp4mp__oQ/edit",
       "recorded_at": "2026-12-05T18:56:14Z",
-      "updated_at": "2026-12-13T13:50:27Z",
+      "updated_at": "2026-12-13T14:10:28Z",
       "receipt": {
         "video_id": "VVzp4mp__oQ",
         "privacy": "public",
