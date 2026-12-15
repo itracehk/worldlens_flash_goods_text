@@ -1,7 +1,16 @@
 video_id=1So3pHvCgLs
 privacy=public
+upload_status=uploaded
+title=祖克柏 Mark Zuckerberg｜親子戒斷與安全帳｜2026年12月14日
+published_at=2026-12-13T16:56:08Z
+view_count=25
+like_count=1
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/1So3pHvCgLs/edit
 watch=https://youtu.be/1So3pHvCgLs
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-15T02:52:58Z
+source=online_refresh
