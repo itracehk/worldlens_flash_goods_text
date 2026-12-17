@@ -1,0 +1,7 @@
+video_id=KfkVH-Ip3Do
+privacy=public
+studio=https://studio.youtube.com/video/KfkVH-Ip3Do/edit
+watch=https://youtu.be/KfkVH-Ip3Do
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
