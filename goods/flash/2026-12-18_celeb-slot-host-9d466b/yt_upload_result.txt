@@ -1,0 +1,15 @@
+video_id=HBakLo7juNg
+privacy=public
+upload_status=uploaded
+published_at=2026-12-17T16:04:05Z
+view_count=66
+like_count=1
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/HBakLo7juNg/edit
+watch=https://youtu.be/HBakLo7juNg
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-18T01:50:23Z
+source=online_refresh

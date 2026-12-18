@@ -1,0 +1,15 @@
+video_id=5-HVSqv6CGI
+privacy=public
+upload_status=uploaded
+published_at=2026-12-17T08:04:11Z
+view_count=125
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/5-HVSqv6CGI/edit
+watch=https://youtu.be/5-HVSqv6CGI
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-18T01:50:23Z
+source=online_refresh
