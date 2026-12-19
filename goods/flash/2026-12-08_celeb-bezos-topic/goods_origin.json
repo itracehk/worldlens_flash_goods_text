@@ -10,7 +10,7 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-18T01:49:51Z",
+  "recorded_at": "2026-12-19T09:51:48Z",
   "local_kind": "topic",
   "local_kind_label": "選題 K01",
   "note": "vertex_topic",
@@ -23,7 +23,7 @@
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-18T01:49:51Z"
+    "stamped_at": "2026-12-19T09:51:48Z"
   },
   "ground_place": {
     "host_nickname": "小秘书 MBP",

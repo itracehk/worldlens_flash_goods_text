@@ -1,0 +1,14 @@
+{
+  "schema": "worldlens.compose_shots_manifest/v1",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜過繼會長勝訴定案",
+      "duration_sec": 43.49,
+      "audio_t0": 0.0,
+      "mp4": "deliver/shot_pieces/shot_01/movie.mp4",
+      "status": "pending"
+    }
+  ],
+  "merge_ready": false
+}

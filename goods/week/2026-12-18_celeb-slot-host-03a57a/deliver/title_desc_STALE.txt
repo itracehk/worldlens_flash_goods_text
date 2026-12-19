@@ -1,0 +1,5 @@
+title_desc_stale=1
+at=2026-12-18T10:35:24Z
+reason=k03
+studio_title=新集｜國際視野匯報｜2026年12月18日
+hint=依 prompts/發佈prompt.md 補滿【說明】後刪除本檔與稿末 title_desc_status=draft

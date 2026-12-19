@@ -1,0 +1,81 @@
+{
+  "worker": "week_shot_audio_worker.py",
+  "run": "goods/week/2026-12-18_celeb-slot-host-03a57a",
+  "last_action": "render_shot_06",
+  "mode": "shot_piece|goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_06/narration.txt",
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜過繼會長勝訴定案",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_01/audio.mp3",
+      "chunk_span": [
+        0,
+        7
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_01/narration.txt",
+      "piece_lines": 7,
+      "status": "missing"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜客廳家電背後的四代家法",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_02/audio.mp3",
+      "chunk_span": [
+        0,
+        5
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_02/narration.txt",
+      "piece_lines": 5,
+      "status": "missing"
+    },
+    {
+      "id": 3,
+      "name": "階段一｜過繼親姪子與股權分配",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_03/audio.mp3",
+      "chunk_span": [
+        0,
+        6
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_03/narration.txt",
+      "piece_lines": 6,
+      "status": "missing"
+    },
+    {
+      "id": 4,
+      "name": "階段二｜雙線訴訟與解除收養反撲",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_04/audio.mp3",
+      "chunk_span": [
+        0,
+        6
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_04/narration.txt",
+      "piece_lines": 6,
+      "status": "missing"
+    },
+    {
+      "id": 5,
+      "name": "階段三｜雙案勝訴落槌與外部資本退場",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_05/audio.mp3",
+      "chunk_span": [
+        0,
+        8
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_05/narration.txt",
+      "piece_lines": 8,
+      "status": "missing"
+    },
+    {
+      "id": 6,
+      "name": "結尾｜帶走這兩件",
+      "mp3": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_06/audio.mp3",
+      "chunk_span": [
+        0,
+        3
+      ],
+      "narration_piece": "goods/week/2026-12-18_celeb-slot-host-03a57a/deliver/shot_pieces/shot_06/narration.txt",
+      "piece_lines": 3,
+      "status": "missing"
+    }
+  ],
+  "merge_target": "audio/ep_auto_1p2x.mp3"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "worldlens.plate_layout/v1",
+  "id": 4,
+  "name": "雙線訴訟與解除收養反撲",
+  "title": "母女雙線提告試圖改寫繼承盤局",
+  "bullets": [
+    "①主張協議認知有誤要求法定重分",
+    "②另案提起解除二十年收養關係",
+    "③若任一案翻盤控股股權恐被稀釋"
+  ],
+  "chart": {
+    "kind": "none",
+    "items": []
+  },
+  "footer": "訴訟定案｜長子家法｜控股穩盤",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC"
+  },
+  "transparent": true
+}

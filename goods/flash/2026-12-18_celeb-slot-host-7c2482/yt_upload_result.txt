@@ -1,0 +1,15 @@
+video_id=rpxmH_Gm130
+privacy=public
+upload_status=uploaded
+published_at=2026-12-18T02:04:30Z
+view_count=55
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/rpxmH_Gm130/edit
+watch=https://youtu.be/rpxmH_Gm130
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-19T09:50:30Z
+source=online_refresh
