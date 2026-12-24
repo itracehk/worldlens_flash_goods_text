@@ -1,0 +1,33 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2026-12-24T10:23:38Z",
+  "birthplace": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "born_via": "local",
+  "origin": "local",
+  "recorded_at": "2026-12-24T10:32:12Z",
+  "local_kind": "k00",
+  "local_kind_label": "開產品 K00",
+  "note": "xmas5 chat",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1798108325,
+    "mp4_mtime_iso": "2026-12-24T10:32:05Z",
+    "birthplace": {
+      "host_nickname": "國際視野 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-24T10:32:12Z"
+  },
+  "ground_place": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
+}

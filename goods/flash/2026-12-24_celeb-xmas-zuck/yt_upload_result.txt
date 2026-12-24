@@ -1,0 +1,10 @@
+video_id=smDm9-hCr1Y
+privacy=public
+studio=https://studio.youtube.com/video/smDm9-hCr1Y/edit
+watch=https://youtu.be/smDm9-hCr1Y
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+producer_mp4_mtime=1798108325
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=國際視野 MBP
