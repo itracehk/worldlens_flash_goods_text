@@ -1,0 +1,7 @@
+video_id=SI-rhSi_Phk
+privacy=public
+studio=https://studio.youtube.com/video/SI-rhSi_Phk/edit
+watch=https://youtu.be/SI-rhSi_Phk
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

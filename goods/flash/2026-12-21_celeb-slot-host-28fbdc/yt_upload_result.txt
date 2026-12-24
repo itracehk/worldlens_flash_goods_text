@@ -1,0 +1,15 @@
+video_id=nP6p-vaQTcQ
+privacy=public
+upload_status=uploaded
+published_at=2026-12-20T22:34:04Z
+view_count=5
+like_count=0
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/nP6p-vaQTcQ/edit
+watch=https://youtu.be/nP6p-vaQTcQ
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-21T06:22:01Z
+source=online_refresh

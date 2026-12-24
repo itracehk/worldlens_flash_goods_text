@@ -1,0 +1,7 @@
+video_id=lBB-MdyjkIw
+privacy=public
+studio=https://studio.youtube.com/video/lBB-MdyjkIw/edit
+watch=https://youtu.be/lBB-MdyjkIw
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

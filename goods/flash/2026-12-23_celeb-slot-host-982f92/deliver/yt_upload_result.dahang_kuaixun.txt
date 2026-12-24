@@ -1,0 +1,7 @@
+video_id=cuyzaTfhMFA
+privacy=public
+studio=https://studio.youtube.com/video/cuyzaTfhMFA/edit
+watch=https://youtu.be/cuyzaTfhMFA
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
