@@ -1,0 +1,22 @@
+{
+  "schema": "worldlens.plate_layout/v1",
+  "id": 1,
+  "name": "過繼會長勝訴定案",
+  "title": "LG會長具光謨保住控股大位",
+  "bullets": [
+    "①過繼姪子接班的長子家法",
+    "②養母與親生女聯手提告翻盤",
+    "③首爾雙法院裁決養子全勝訴"
+  ],
+  "chart": {
+    "kind": "none",
+    "items": []
+  },
+  "footer": "訴訟定案｜長子家法｜控股穩盤",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC"
+  },
+  "transparent": true
+}

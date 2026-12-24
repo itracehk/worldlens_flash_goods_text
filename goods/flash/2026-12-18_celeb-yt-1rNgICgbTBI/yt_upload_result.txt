@@ -1,0 +1,16 @@
+video_id=1rNgICgbTBI
+privacy=public
+upload_status=uploaded
+published_at=2026-12-18T03:58:53Z
+view_count=269
+like_count=4
+comment_count=0
+stats_source=yt_data_api
+studio=https://studio.youtube.com/video/1rNgICgbTBI/edit
+watch=https://youtu.be/1rNgICgbTBI
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+online_synced_at=2026-12-19T09:50:30Z
+source=online_refresh
+producer_mp4_mtime=1796033009
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=小秘书 MBP

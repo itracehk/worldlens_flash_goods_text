@@ -1,0 +1,57 @@
+{
+  "schema": "worldlens.upload_history/v1",
+  "slug": "2026-12-05_celeb-slot-host-22adae",
+  "updated_at": "2026-12-13T13:56:00Z",
+  "note": "record_studio",
+  "youtube": {
+    "video_id": "VfD57DSwfT8",
+    "watch_uri": "https://youtu.be/VfD57DSwfT8",
+    "studio_uri": "https://studio.youtube.com/video/VfD57DSwfT8/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": "deferred",
+    "title": "五個孩子都進了LVMH核心，77歲阿爾諾為何突然把退休線拉到95歲？",
+    "studio_synced_at": "2026-12-13T13:56:00Z",
+    "published_at": "2026-12-05T04:07:51Z"
+  },
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "VfD57DSwfT8",
+      "watch_uri": "https://youtu.be/VfD57DSwfT8",
+      "studio_uri": "https://studio.youtube.com/video/VfD57DSwfT8/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "五個孩子都進了LVMH核心，77歲阿爾諾為何突然把退休線拉到95歲？",
+      "studio_synced_at": "2026-12-13T13:56:00Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "VfD57DSwfT8",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "五個孩子都進了LVMH核心，77歲阿爾諾為何突然把退休線拉到95歲？",
+      "watch_uri": "https://youtu.be/VfD57DSwfT8",
+      "studio_uri": "https://studio.youtube.com/video/VfD57DSwfT8/edit",
+      "recorded_at": "2026-12-05T04:01:20Z",
+      "updated_at": "2026-12-13T13:56:00Z",
+      "receipt": {
+        "video_id": "VfD57DSwfT8",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/VfD57DSwfT8/edit",
+        "watch": "https://youtu.be/VfD57DSwfT8",
+        "thumb": null,
+        "uploaded_at": "2026-12-05T04:01:20Z",
+        "upload_status": "uploaded",
+        "title": "五個孩子都進了LVMH核心，77歲阿爾諾為何突然把退休線拉到95歲？"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ]
+}

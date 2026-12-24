@@ -1,0 +1,57 @@
+{
+  "schema": "worldlens.upload_history/v1",
+  "slug": "2026-12-06_celeb-slot-host-4f18db",
+  "updated_at": "2026-12-13T14:10:28Z",
+  "note": "record_studio",
+  "youtube": {
+    "video_id": "jStH7_584dc",
+    "watch_uri": "https://youtu.be/jStH7_584dc",
+    "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+    "privacy": "public",
+    "upload_status": "uploaded",
+    "thumb_status": "deferred",
+    "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+    "studio_synced_at": "2026-12-13T14:10:28Z",
+    "published_at": "2026-12-06T11:59:46Z"
+  },
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "jStH7_584dc",
+      "watch_uri": "https://youtu.be/jStH7_584dc",
+      "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "thumb_status": null,
+      "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+      "studio_synced_at": "2026-12-13T14:10:28Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "jStH7_584dc",
+      "privacy": "public",
+      "upload_status": "uploaded",
+      "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局",
+      "watch_uri": "https://youtu.be/jStH7_584dc",
+      "studio_uri": "https://studio.youtube.com/video/jStH7_584dc/edit",
+      "recorded_at": "2026-12-06T11:50:27Z",
+      "updated_at": "2026-12-13T14:10:28Z",
+      "receipt": {
+        "video_id": "jStH7_584dc",
+        "privacy": "public",
+        "studio": "https://studio.youtube.com/video/jStH7_584dc/edit",
+        "watch": "https://youtu.be/jStH7_584dc",
+        "thumb": null,
+        "uploaded_at": "2026-12-06T11:50:27Z",
+        "upload_status": "uploaded",
+        "title": "拆掉鏡頭反而漲價20%？祖克柏用百款鏡框打開智慧眼鏡新局"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ]
+}
