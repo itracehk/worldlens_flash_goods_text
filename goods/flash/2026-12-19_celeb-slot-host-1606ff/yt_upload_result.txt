@@ -1,6 +1,7 @@
 video_id=yE7PPPdTKeM
 privacy=public
 upload_status=uploaded
+title=黃仁勳｜溫泉挽手外流與先進封裝產能分配表決席｜2026年12月19日
 published_at=2026-12-19T10:48:32Z
 view_count=122
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/yE7PPPdTKeM
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-21T06:22:02Z
+online_synced_at=2026-12-24T10:03:33Z
 source=online_refresh
 producer_mp4_mtime=1797677252
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

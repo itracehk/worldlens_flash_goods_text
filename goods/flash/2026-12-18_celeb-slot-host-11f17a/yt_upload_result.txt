@@ -1,6 +1,7 @@
 video_id=6K8HBHsZZlE
 privacy=public
 upload_status=uploaded
+title=黃仁勳｜滑雪全家福外流與推理晶片優先供貨表決席｜2026年12月18日
 published_at=2026-12-17T18:04:19Z
 view_count=8
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/6K8HBHsZZlE
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:47Z
+online_synced_at=2026-12-24T10:03:35Z
 source=online_refresh
 producer_mp4_mtime=1797530618
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

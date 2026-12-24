@@ -1,8 +1,9 @@
 video_id=9IKurf4P7VQ
 privacy=public
 upload_status=uploaded
+title=埃里森｜搖滾慶功後台摟腰外流與雲端訓練授權表決席｜2026年12月20日
 published_at=2026-12-19T22:38:46Z
-view_count=32
+view_count=33
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/9IKurf4P7VQ
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-21T06:22:02Z
+online_synced_at=2026-12-24T10:03:32Z
 source=online_refresh

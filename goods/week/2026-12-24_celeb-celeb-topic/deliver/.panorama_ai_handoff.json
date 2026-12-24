@@ -1,0 +1,34 @@
+{
+  "schema": "worldlens.story_panorama/v1",
+  "title": "娃哈哈跨境信託與繼承戰",
+  "logic_weight": "complex",
+  "summary": "香港保全離岸資產、杭州確認信託效力；宗馥莉與非婚生三兄妹爭奪匯豐賬與受益安排。",
+  "nodes": [
+    {"id": "core", "kind": "event", "label": "娃哈哈家族跨境繼承戰", "media_ref": ""},
+    {"id": "zfl", "kind": "person", "label": "宗馥莉（董事長）", "media_ref": ""},
+    {"id": "sibs", "kind": "person", "label": "宗家三兄妹（原告）", "media_ref": ""},
+    {"id": "zqh", "kind": "person", "label": "宗慶后（已故）", "media_ref": ""},
+    {"id": "wahaha", "kind": "org", "label": "娃哈哈集團", "media_ref": ""},
+    {"id": "trust", "kind": "object", "label": "離岸信託（未成立爭議）", "media_ref": ""},
+    {"id": "hsbc", "kind": "object", "label": "香港匯豐賬≈18億美元", "media_ref": ""},
+    {"id": "hkcourt", "kind": "event", "label": "香港高院禁令／開庭", "media_ref": ""},
+    {"id": "hzcourt", "kind": "event", "label": "杭州中院主案", "media_ref": ""},
+    {"id": "mar23", "kind": "event", "label": "2024.3 和解協議", "media_ref": ""}
+  ],
+  "edges": [
+    {"from": "core", "to": "trust", "label": "主線"},
+    {"from": "zqh", "to": "zfl", "label": "婚生／委託"},
+    {"from": "zqh", "to": "sibs", "label": "手諭信託"},
+    {"from": "sibs", "to": "zfl", "label": "訴訟"},
+    {"from": "zfl", "to": "wahaha", "label": "掌舵"},
+    {"from": "zfl", "to": "hsbc", "label": "控賬"},
+    {"from": "hsbc", "to": "trust", "label": "本金爭議"},
+    {"from": "sibs", "to": "trust", "label": "索受益"},
+    {"from": "hkcourt", "to": "hsbc", "label": "凍結提款"},
+    {"from": "hzcourt", "to": "trust", "label": "效力認定"},
+    {"from": "mar23", "to": "trust", "label": "承諾設立"},
+    {"from": "mar23", "to": "sibs", "label": "暫緩挑戰"},
+    {"from": "wahaha", "to": "trust", "label": "現金龍頭"}
+  ],
+  "panoramas": []
+}

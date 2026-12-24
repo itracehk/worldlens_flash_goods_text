@@ -1,6 +1,7 @@
 video_id=3lt21DTlFhg
 privacy=public
 upload_status=uploaded
+title=貝佐斯｜帆船賽港邊慶功貼肩外流與當日達會員費率表決席｜2026年12月23日
 published_at=2026-12-22T23:03:43Z
 view_count=5
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/3lt21DTlFhg
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:24:00Z
+online_synced_at=2026-12-24T10:03:24Z
 source=online_refresh

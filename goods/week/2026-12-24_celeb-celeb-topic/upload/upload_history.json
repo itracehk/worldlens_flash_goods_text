@@ -1,0 +1,56 @@
+{
+  "schema": "worldlens.upload_history/v1",
+  "slug": "2026-12-24_celeb-celeb-topic",
+  "updated_at": "2026-12-24T16:34:09Z",
+  "note": "record_studio",
+  "youtube": {
+    "video_id": "DMkPGortAPs",
+    "watch_uri": "https://youtu.be/DMkPGortAPs",
+    "studio_uri": "https://studio.youtube.com/video/DMkPGortAPs/edit",
+    "privacy": "private",
+    "upload_status": "uploaded",
+    "thumb_status": "deferred",
+    "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託",
+    "studio_synced_at": "2026-12-24T16:34:09Z"
+  },
+  "youtube_by_channel": {
+    "dahang_kuaixun": {
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g",
+      "video_id": "DMkPGortAPs",
+      "watch_uri": "https://youtu.be/DMkPGortAPs",
+      "studio_uri": "https://studio.youtube.com/video/DMkPGortAPs/edit",
+      "privacy": "private",
+      "upload_status": "uploaded",
+      "thumb_status": "deferred",
+      "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託",
+      "studio_synced_at": "2026-12-24T16:34:09Z"
+    }
+  },
+  "upload_history": [
+    {
+      "video_id": "DMkPGortAPs",
+      "privacy": "private",
+      "upload_status": "uploaded",
+      "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託",
+      "watch_uri": "https://youtu.be/DMkPGortAPs",
+      "studio_uri": "https://studio.youtube.com/video/DMkPGortAPs/edit",
+      "recorded_at": "2026-12-24T16:34:09Z",
+      "updated_at": "2026-12-24T16:34:09Z",
+      "receipt": {
+        "video_id": "DMkPGortAPs",
+        "privacy": "private",
+        "studio": "https://studio.youtube.com/video/DMkPGortAPs/edit",
+        "watch": "https://youtu.be/DMkPGortAPs",
+        "thumb": "deferred",
+        "uploaded_at": "2026-12-24T16:34:09Z",
+        "upload_status": "uploaded",
+        "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託"
+      },
+      "product_code": "匯報",
+      "channel_key": "dahang_kuaixun",
+      "channel_id": "UCk5HsRpgBAfxgthEmhzJM3g"
+    }
+  ]
+}

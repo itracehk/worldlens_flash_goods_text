@@ -1,8 +1,9 @@
 video_id=FJb9EGBzBtc
 privacy=public
 upload_status=uploaded
+title=祖克柏｜陪產請假與董事質詢席｜2026年12月15日
 published_at=2026-12-15T09:45:05Z
-view_count=3
+view_count=4
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/FJb9EGBzBtc
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-15T17:43:16Z
+online_synced_at=2026-12-24T10:05:13Z
 source=online_refresh

@@ -1,6 +1,7 @@
 video_id=5-HVSqv6CGI
 privacy=public
 upload_status=uploaded
+title=皮查｜畢業站台同框外流與搜尋匣計費表決席｜2026年12月17日
 published_at=2026-12-17T08:04:11Z
 view_count=125
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/5-HVSqv6CGI
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:48Z
+online_synced_at=2026-12-24T10:03:40Z
 source=online_refresh

@@ -1,6 +1,7 @@
 video_id=Iy6lUGm-Lm0
 privacy=public
 upload_status=uploaded
+title=馬斯克｜發射台全家福外流與手機直連頻譜表決席｜2026年12月17日
 published_at=2026-12-16T18:03:42Z
 view_count=102
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/Iy6lUGm-Lm0
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:49Z
+online_synced_at=2026-12-24T10:03:36Z
 source=online_refresh

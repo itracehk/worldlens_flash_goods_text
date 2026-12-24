@@ -1,7 +1,16 @@
 video_id=dK2a0M9M0GA
 privacy=public
+upload_status=uploaded
+title=馬斯克｜拳擊賽後慶功合影外流與社群付費驗證年約表決席｜2026年12月23日
+published_at=2026-12-22T21:33:46Z
+view_count=229
+like_count=2
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/dK2a0M9M0GA/edit
 watch=https://youtu.be/dK2a0M9M0GA
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-24T10:03:26Z
+source=online_refresh

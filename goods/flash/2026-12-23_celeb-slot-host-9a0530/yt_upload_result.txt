@@ -1,7 +1,16 @@
 video_id=EDM8zyVZsU4
 privacy=public
+upload_status=uploaded
+title=皮查｜古典音樂節貴賓席貼肩外流與影音會員家庭方案表決席｜2026年12月23日
+published_at=2026-12-22T21:03:55Z
+view_count=44
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/EDM8zyVZsU4/edit
 watch=https://youtu.be/EDM8zyVZsU4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-24T10:03:25Z
+source=online_refresh

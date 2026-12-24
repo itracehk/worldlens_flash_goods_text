@@ -10,11 +10,11 @@ stats_source=yt_data_api
 studio=https://studio.youtube.com/video/GMPj6zGVX4s/edit
 watch=https://youtu.be/GMPj6zGVX4s
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
-online_synced_at=2026-12-15T02:53:08Z
+online_synced_at=2026-12-24T10:04:29Z
 source=online_refresh
 producer_mp4_mtime=1796033009
 producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
-producer_host_nickname=小秘书 MBP
+producer_host_nickname=國際視野 MBP
 =======
 # privacy=public
 # studio=https://studio.youtube.com/video/<id>/edit

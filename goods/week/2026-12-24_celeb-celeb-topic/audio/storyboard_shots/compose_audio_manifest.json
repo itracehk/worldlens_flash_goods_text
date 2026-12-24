@@ -1,0 +1,80 @@
+{
+  "worker": "week_shot_audio_worker.py",
+  "run": "goods/week/2026-12-24_celeb-celeb-topic",
+  "last_action": "merge_shots",
+  "mode": "merge",
+  "chunk_count": 27,
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜平安夜十八億美元修羅場",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_01/audio.mp3",
+      "chunk_span": [
+        0,
+        2
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜誰在台上互撕",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_02/audio.mp3",
+      "chunk_span": [
+        2,
+        7
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 3,
+      "name": "階段｜遺囑與二十一億信託謎團",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_03/audio.mp3",
+      "chunk_span": [
+        7,
+        12
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 4,
+      "name": "階段｜三月協議與一百零八萬提款",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_04/audio.mp3",
+      "chunk_span": [
+        12,
+        15
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 5,
+      "name": "階段｜香港禁令與十二月再開庭",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_05/audio.mp3",
+      "chunk_span": [
+        15,
+        19
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 6,
+      "name": "看戲｜兩套敘事與進行式",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_06/audio.mp3",
+      "chunk_span": [
+        19,
+        24
+      ],
+      "status": "ok"
+    },
+    {
+      "id": 7,
+      "name": "結尾｜帶走這兩件",
+      "mp3": "goods/week/2026-12-24_celeb-celeb-topic/deliver/shot_pieces/shot_07/audio.mp3",
+      "chunk_span": [
+        24,
+        27
+      ],
+      "status": "ok"
+    }
+  ],
+  "merge_target": "audio/ep_auto_1p2x.mp3"
+}

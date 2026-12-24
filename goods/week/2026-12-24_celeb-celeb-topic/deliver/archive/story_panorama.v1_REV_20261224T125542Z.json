@@ -1,0 +1,17 @@
+{
+  "schema": "worldlens.story_panorama/v1",
+  "title": "娃哈哈跨境信託與繼承戰",
+  "logic_weight": "complex",
+  "summary": "香港保全離岸資產、杭州確認信託效力；宗馥莉與非婚生三兄妹爭奪匯豐賬與受益安排。",
+  "nodes": [
+    {
+      "id": "core",
+      "kind": "event",
+      "label": "娃哈哈跨境信託與繼承戰",
+      "media_ref": ""
+    }
+  ],
+  "edges": [],
+  "panoramas": [],
+  "source": "ai"
+}

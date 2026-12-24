@@ -1,0 +1,143 @@
+{
+  "schema": "worldlens.story_panorama/v1",
+  "title": "宗慶后遺產與離岸信託戰",
+  "logic_weight": "complex",
+  "summary": "正本對齊 deliver/【已故創辦人：宗慶后】.md｜遺囑／手諭、和解、匯豐18億、雙線法院。",
+  "nodes": [
+    {
+      "id": "core",
+      "kind": "event",
+      "label": "娃哈哈跨境繼承戰",
+      "media_ref": ""
+    },
+    {
+      "id": "zqh",
+      "kind": "person",
+      "label": "宗慶后（已故）",
+      "media_ref": ""
+    },
+    {
+      "id": "will_feb",
+      "kind": "object",
+      "label": "2024.2 境外遺囑",
+      "media_ref": ""
+    },
+    {
+      "id": "handnote",
+      "kind": "object",
+      "label": "手寫信託指示",
+      "media_ref": ""
+    },
+    {
+      "id": "zfl",
+      "kind": "person",
+      "label": "宗馥莉（董事長）",
+      "media_ref": ""
+    },
+    {
+      "id": "sibs",
+      "kind": "person",
+      "label": "宗家三兄妹（原告）",
+      "media_ref": ""
+    },
+    {
+      "id": "mar23",
+      "kind": "event",
+      "label": "2024.3 和解協議",
+      "media_ref": ""
+    },
+    {
+      "id": "hsbc",
+      "kind": "object",
+      "label": "匯豐賬約18億美元",
+      "media_ref": ""
+    },
+    {
+      "id": "trust",
+      "kind": "object",
+      "label": "離岸信託是否成立",
+      "media_ref": ""
+    },
+    {
+      "id": "hkcourt",
+      "kind": "event",
+      "label": "香港高院保全",
+      "media_ref": ""
+    },
+    {
+      "id": "hzcourt",
+      "kind": "event",
+      "label": "杭州中院主案",
+      "media_ref": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "zqh",
+      "label": "主線"
+    },
+    {
+      "from": "zqh",
+      "to": "will_feb",
+      "label": "同日遺囑"
+    },
+    {
+      "from": "zqh",
+      "to": "handnote",
+      "label": "臨終指示"
+    },
+    {
+      "from": "will_feb",
+      "to": "zfl",
+      "label": "受益"
+    },
+    {
+      "from": "handnote",
+      "to": "sibs",
+      "label": "三信託"
+    },
+    {
+      "from": "mar23",
+      "to": "zfl",
+      "label": "承諾設立"
+    },
+    {
+      "from": "mar23",
+      "to": "sibs",
+      "label": "暫緩挑戰"
+    },
+    {
+      "from": "zfl",
+      "to": "hsbc",
+      "label": "建浩控賬"
+    },
+    {
+      "from": "sibs",
+      "to": "zfl",
+      "label": "訴訟"
+    },
+    {
+      "from": "sibs",
+      "to": "trust",
+      "label": "索受益"
+    },
+    {
+      "from": "hsbc",
+      "to": "trust",
+      "label": "本金爭議"
+    },
+    {
+      "from": "hkcourt",
+      "to": "hsbc",
+      "label": "凍結"
+    },
+    {
+      "from": "hzcourt",
+      "to": "trust",
+      "label": "效力認定"
+    }
+  ],
+  "panoramas": [],
+  "source": "ai"
+}

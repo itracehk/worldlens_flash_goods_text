@@ -4,13 +4,13 @@
   "realm_label": "本機產線（ground）",
   "born_at": "2026-12-02T19:14:20Z",
   "birthplace": {
-    "host_nickname": "小秘书 MBP",
+    "host_nickname": "國際視野 MBP",
     "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-24T03:43:30Z",
+  "recorded_at": "2026-12-24T10:04:31Z",
   "local_kind": "import",
   "local_kind_label": "匯入／手拷",
   "note": "inferred ground tree (copied or legacy; no birth file)",
@@ -19,14 +19,14 @@
     "mp4_mtime_unix": 1796239325,
     "mp4_mtime_iso": "2026-12-02T19:22:05Z",
     "birthplace": {
-      "host_nickname": "小秘书 MBP",
+      "host_nickname": "國際視野 MBP",
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-19T09:51:51Z"
+    "stamped_at": "2026-12-24T10:04:31Z"
   },
   "ground_place": {
-    "host_nickname": "小秘书 MBP",
+    "host_nickname": "國際視野 MBP",
     "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   }

@@ -1,0 +1,245 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-24_celeb-celeb-topic",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#F6F3EC",
+    "fps": 25
+  },
+  "resources": {
+    "SHOT-01-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-01",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_01/plate.png",
+      "title": "鏡1 開場｜平安夜十八億美元修羅場",
+      "local_ref": "deliver/shot_pieces/shot_01/plate.png"
+    },
+    "SHOT-02-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-02",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_02/plate.png",
+      "title": "鏡2 日常連結｜誰在台上互撕",
+      "local_ref": "deliver/shot_pieces/shot_02/plate.png"
+    },
+    "SHOT-03-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-03",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_03/plate.png",
+      "title": "鏡3 階段｜遺囑與二十一億信託謎團",
+      "local_ref": "deliver/shot_pieces/shot_03/plate.png"
+    },
+    "SHOT-04-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-04",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_04/plate.png",
+      "title": "鏡4 階段｜三月協議與一百零八萬提款",
+      "local_ref": "deliver/shot_pieces/shot_04/plate.png"
+    },
+    "SHOT-05-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-05",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_05/plate.png",
+      "title": "鏡5 階段｜香港禁令與十二月再開庭",
+      "local_ref": "deliver/shot_pieces/shot_05/plate.png"
+    },
+    "SHOT-06-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-06",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_06/plate.png",
+      "title": "鏡6 看戲｜兩套敘事與進行式",
+      "local_ref": "deliver/shot_pieces/shot_06/plate.png"
+    },
+    "SHOT-07-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-07",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_07/plate.png",
+      "title": "鏡7 結尾｜帶走這兩件",
+      "local_ref": "deliver/shot_pieces/shot_07/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 1,
+      "name": "開場｜平安夜十八億美元修羅場",
+      "t0": "00:00.000",
+      "t1": "00:28.000",
+      "layers": [
+        {
+          "rid": "SHOT-01-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:28.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "日常連結｜誰在台上互撕",
+      "t0": "00:00.000",
+      "t1": "00:37.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_left",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "階段｜遺囑與二十一億信託謎團",
+      "t0": "00:00.000",
+      "t1": "00:43.000",
+      "layers": [
+        {
+          "rid": "SHOT-03-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "scale_in",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:43.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "階段｜三月協議與一百零八萬提款",
+      "t0": "00:00.000",
+      "t1": "00:35.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "階段｜香港禁令與十二月再開庭",
+      "t0": "00:00.000",
+      "t1": "00:35.000",
+      "layers": [
+        {
+          "rid": "SHOT-05-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_up",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "看戲｜兩套敘事與進行式",
+      "t0": "00:00.000",
+      "t1": "00:44.000",
+      "layers": [
+        {
+          "rid": "SHOT-06-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:44.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:40.000",
+      "layers": [
+        {
+          "rid": "SHOT-07-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:40.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ]
+}

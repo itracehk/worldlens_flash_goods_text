@@ -1,8 +1,9 @@
 video_id=QCHpZfnxNg4
 privacy=public
 upload_status=uploaded
+title=奧特曼｜新居喬遷合影外流與語音對話留存授權表決席｜2026年12月18日
 published_at=2026-12-17T22:03:37Z
-view_count=8
+view_count=9
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/QCHpZfnxNg4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T22:10:47Z
+online_synced_at=2026-12-24T10:03:35Z
 source=online_refresh

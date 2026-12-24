@@ -1,6 +1,7 @@
 video_id=50-RHjQq6oE
 privacy=public
 upload_status=uploaded
+title=貝佐斯｜火箭發射台慶功挽臂外流與亞軌旅行票價調整表決席｜2026年12月24日
 published_at=2026-12-23T22:34:13Z
 view_count=1
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/50-RHjQq6oE
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:23:59Z
+online_synced_at=2026-12-24T10:03:23Z
 source=online_refresh
 producer_mp4_mtime=1798065214
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

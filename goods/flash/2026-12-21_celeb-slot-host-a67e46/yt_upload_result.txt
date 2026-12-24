@@ -1,6 +1,7 @@
 video_id=Dn97W51MQ5s
 privacy=public
 upload_status=uploaded
+title=納德拉｜聖誕市集同窗挽臂外流與辦公AI席位年約漲價表決席｜2026年12月21日
 published_at=2026-12-20T23:03:47Z
 view_count=49
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/Dn97W51MQ5s
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-21T06:22:01Z
+online_synced_at=2026-12-24T10:03:29Z
 source=online_refresh
 producer_mp4_mtime=1797807785
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

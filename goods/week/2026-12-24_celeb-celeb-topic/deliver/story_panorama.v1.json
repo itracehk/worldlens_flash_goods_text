@@ -1,0 +1,184 @@
+{
+  "schema": "worldlens.story_panorama/v1",
+  "title": "宗慶后遺產與離岸信託戰",
+  "logic_weight": "complex",
+  "summary": "對齊 Google 關係表 11 行｜施幼珍／杜建英／三兄妹／建浩賬／雙線法院。",
+  "nodes": [
+    {
+      "id": "core",
+      "kind": "event",
+      "label": "跨境繼承戰",
+      "media_ref": ""
+    },
+    {
+      "id": "zqh",
+      "kind": "person",
+      "label": "宗慶后（已故）",
+      "media_ref": ""
+    },
+    {
+      "id": "syz",
+      "kind": "person",
+      "label": "施幼珍",
+      "media_ref": ""
+    },
+    {
+      "id": "djy",
+      "kind": "person",
+      "label": "杜建英",
+      "media_ref": ""
+    },
+    {
+      "id": "zfl",
+      "kind": "person",
+      "label": "宗馥莉（董事長）",
+      "media_ref": ""
+    },
+    {
+      "id": "sibs",
+      "kind": "person",
+      "label": "宗家三兄妹（原告）",
+      "media_ref": ""
+    },
+    {
+      "id": "jh",
+      "kind": "object",
+      "label": "建浩創投／匯豐賬",
+      "media_ref": ""
+    },
+    {
+      "id": "wills",
+      "kind": "object",
+      "label": "2024境外兩份遺囑",
+      "media_ref": ""
+    },
+    {
+      "id": "handnote",
+      "kind": "object",
+      "label": "手寫信託指示",
+      "media_ref": ""
+    },
+    {
+      "id": "pact",
+      "kind": "event",
+      "label": "2024.3和解協議",
+      "media_ref": ""
+    },
+    {
+      "id": "hkcourt",
+      "kind": "event",
+      "label": "香港高院保全",
+      "media_ref": ""
+    },
+    {
+      "id": "hzcourt",
+      "kind": "event",
+      "label": "杭州中院主案",
+      "media_ref": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "zqh",
+      "label": "主線"
+    },
+    {
+      "from": "zqh",
+      "to": "syz",
+      "label": "原配夫妻"
+    },
+    {
+      "from": "zqh",
+      "to": "zfl",
+      "label": "婚生父女"
+    },
+    {
+      "from": "syz",
+      "to": "zfl",
+      "label": "母女"
+    },
+    {
+      "from": "zqh",
+      "to": "sibs",
+      "label": "非婚生父"
+    },
+    {
+      "from": "djy",
+      "to": "sibs",
+      "label": "非婚生母"
+    },
+    {
+      "from": "zfl",
+      "to": "jh",
+      "label": "BVI控賬"
+    },
+    {
+      "from": "zqh",
+      "to": "wills",
+      "label": "兩份遺囑"
+    },
+    {
+      "from": "wills",
+      "to": "zfl",
+      "label": "受益人"
+    },
+    {
+      "from": "wills",
+      "to": "syz",
+      "label": "受益人"
+    },
+    {
+      "from": "zqh",
+      "to": "handnote",
+      "label": "手諭"
+    },
+    {
+      "from": "handnote",
+      "to": "sibs",
+      "label": "三信託"
+    },
+    {
+      "from": "zfl",
+      "to": "pact",
+      "label": "簽署"
+    },
+    {
+      "from": "sibs",
+      "to": "pact",
+      "label": "簽署"
+    },
+    {
+      "from": "zfl",
+      "to": "jh",
+      "label": "5月提款"
+    },
+    {
+      "from": "zfl",
+      "to": "sibs",
+      "label": "信託爭議"
+    },
+    {
+      "from": "sibs",
+      "to": "hkcourt",
+      "label": "聲請"
+    },
+    {
+      "from": "sibs",
+      "to": "hzcourt",
+      "label": "主案"
+    },
+    {
+      "from": "zfl",
+      "to": "hzcourt",
+      "label": "主案"
+    },
+    {
+      "from": "hkcourt",
+      "to": "jh",
+      "label": "凍結"
+    }
+  ],
+  "panoramas": [],
+  "source": "google_edges"
+}

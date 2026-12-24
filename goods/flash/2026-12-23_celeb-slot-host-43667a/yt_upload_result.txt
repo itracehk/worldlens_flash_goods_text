@@ -1,8 +1,9 @@
 video_id=dgATR4szBts
 privacy=public
 upload_status=uploaded
+title=奧特曼｜獨立電影節紅毯並肩外流與語音合成商用授權分成表決席｜2026年12月23日
 published_at=2026-12-23T08:03:49Z
-view_count=8
+view_count=9
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/dgATR4szBts
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:24:00Z
+online_synced_at=2026-12-24T10:03:26Z
 source=online_refresh

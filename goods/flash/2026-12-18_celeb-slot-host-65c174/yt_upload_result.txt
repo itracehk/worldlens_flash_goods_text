@@ -1,8 +1,9 @@
 video_id=48FTxUFNnXw
 privacy=public
 upload_status=uploaded
+title=奧特曼 Sam Altman｜國會遊說與散戶募資席｜2026年12月18日
 published_at=2026-12-18T04:00:56Z
-view_count=41
+view_count=46
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/48FTxUFNnXw
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-20T18:08:04Z
+online_synced_at=2026-12-24T10:03:34Z
 source=online_refresh

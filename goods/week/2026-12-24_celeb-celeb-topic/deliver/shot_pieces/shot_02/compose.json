@@ -1,0 +1,52 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-24_celeb-celeb-topic",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#141820",
+    "fps": 25,
+    "keywords_bg": "#141820"
+  },
+  "resources": {
+    "SHOT-02-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-02",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_02/plate.png",
+      "title": "鏡2 日常連結｜誰在台上互撕",
+      "local_ref": "deliver/shot_pieces/shot_02/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 2,
+      "name": "日常連結｜誰在台上互撕",
+      "t0": "00:00.000",
+      "t1": "00:37.000",
+      "layers": [
+        {
+          "rid": "SHOT-02-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "slide_left",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:37.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 2,
+    "kind": "shot_piece"
+  }
+}

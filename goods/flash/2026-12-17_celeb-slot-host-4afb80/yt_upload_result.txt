@@ -1,6 +1,7 @@
 video_id=pMnIc7xfoyI
 privacy=public
 upload_status=uploaded
+title=肖特威爾｜慈善馬拉松終點擁抱外流與星鏈鄉村覆蓋補貼表決席｜2026年12月17日
 published_at=2026-12-17T10:04:09Z
 view_count=86
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/pMnIc7xfoyI
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:48Z
+online_synced_at=2026-12-24T10:03:39Z
 source=online_refresh

@@ -1,6 +1,7 @@
 video_id=cuyzaTfhMFA
 privacy=public
 upload_status=uploaded
+title=埃里森｜網球季決賽貴賓席貼肩外流與新聞直播付費牆表決席｜2026年12月23日
 published_at=2026-12-23T07:33:50Z
 view_count=4
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/cuyzaTfhMFA
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:24:00Z
+online_synced_at=2026-12-24T10:03:25Z
 source=online_refresh

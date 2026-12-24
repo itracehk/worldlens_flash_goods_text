@@ -2,7 +2,7 @@
   "schema": "worldlens.flash.goods_origin/v2",
   "born_at": "2026-12-05T05:27:00Z",
   "birthplace": {
-    "host_nickname": "小秘书 MBP",
+    "host_nickname": "國際視野 MBP",
     "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
@@ -10,7 +10,7 @@
   "born_via_label": "手動匯入",
   "origin": "local",
   "origin_label": "手動匯入",
-  "recorded_at": "2026-12-24T03:43:30Z",
+  "recorded_at": "2026-12-24T10:04:24Z",
   "note": "copy from Mini",
   "realm": "local",
   "realm_label": "本機產線（ground）",
@@ -19,14 +19,14 @@
     "mp4_mtime_unix": 1796448577,
     "mp4_mtime_iso": "2026-12-05T05:29:37Z",
     "birthplace": {
-      "host_nickname": "小秘书 MBP",
+      "host_nickname": "國際視野 MBP",
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-19T09:51:50Z"
+    "stamped_at": "2026-12-24T10:04:24Z"
   },
   "ground_place": {
-    "host_nickname": "小秘书 MBP",
+    "host_nickname": "國際視野 MBP",
     "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },

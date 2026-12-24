@@ -1,6 +1,7 @@
 video_id=rpxmH_Gm130
 privacy=public
 upload_status=uploaded
+title=埃里森｜帆船賽港邊家宴外流與企業資料庫續約漲價表決席｜2026年12月18日
 published_at=2026-12-18T02:04:30Z
 view_count=55
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/rpxmH_Gm130
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T22:10:47Z
+online_synced_at=2026-12-24T10:03:34Z
 source=online_refresh

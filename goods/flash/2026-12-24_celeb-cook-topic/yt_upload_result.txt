@@ -1,7 +1,16 @@
 video_id=XkL8GAheoZg
 privacy=public
+upload_status=uploaded
+title=蘋果一夜少兩員大將：庫克還坐得穩嗎？傳晶片功臣下一步就要跳槽，Siri 又拖一年半
+published_at=2026-12-24T09:43:54Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/XkL8GAheoZg/edit
 watch=https://youtu.be/XkL8GAheoZg
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-24T10:03:22Z
+source=online_refresh

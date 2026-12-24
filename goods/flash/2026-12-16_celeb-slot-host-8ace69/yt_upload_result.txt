@@ -1,7 +1,16 @@
 video_id=C5TWdTirNbs
 privacy=public
+upload_status=uploaded
+title=黃仁勳｜尾牙落淚與獎酬追回表決席｜2026年12月16日
+published_at=2026-12-16T14:03:47Z
+view_count=29
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/C5TWdTirNbs/edit
 watch=https://youtu.be/C5TWdTirNbs
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-24T10:05:12Z
+source=online_refresh

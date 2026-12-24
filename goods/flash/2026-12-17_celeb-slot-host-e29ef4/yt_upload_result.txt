@@ -1,6 +1,7 @@
 video_id=KSwBxBaKGiE
 privacy=public
 upload_status=uploaded
+title=黃仁勳｜歲末營火牽手外流與雲端算力配額表決席｜2026年12月17日
 published_at=2026-12-17T12:04:22Z
 view_count=19
 like_count=2
@@ -11,5 +12,5 @@ watch=https://youtu.be/KSwBxBaKGiE
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:47Z
+online_synced_at=2026-12-24T10:03:37Z
 source=online_refresh

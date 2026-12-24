@@ -1,6 +1,7 @@
 video_id=NuJLPzxHET8
 privacy=public
 upload_status=uploaded
+title=庫克｜矽谷私宴牽手與商店分潤表決席｜2026年12月16日
 published_at=2026-12-16T04:11:54Z
 view_count=5
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/NuJLPzxHET8
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-16T13:14:05Z
+online_synced_at=2026-12-24T10:03:41Z
 source=online_refresh
 producer_mp4_mtime=1797392008
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

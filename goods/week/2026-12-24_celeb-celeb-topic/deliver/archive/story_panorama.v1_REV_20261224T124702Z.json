@@ -1,0 +1,204 @@
+{
+  "schema": "worldlens.story_panorama/v1",
+  "title": "選題｜2026-12-24_celeb-celeb-topic",
+  "logic_weight": "complex",
+  "summary": "聽完整集口播後腦內總圖（邏輯聯繫為主；非多格漫畫）",
+  "nodes": [
+    {
+      "id": "core",
+      "kind": "event",
+      "label": "選題｜2026-12-24_celeb-celeb-topic",
+      "media_ref": ""
+    },
+    {
+      "id": "t1",
+      "kind": "topic",
+      "label": "選題",
+      "media_ref": ""
+    },
+    {
+      "id": "t2",
+      "kind": "topic",
+      "label": "2026-12-24_celeb-celeb-topic",
+      "media_ref": ""
+    },
+    {
+      "id": "t3",
+      "kind": "topic",
+      "label": "- **主角",
+      "media_ref": ""
+    },
+    {
+      "id": "t4",
+      "kind": "topic",
+      "label": "** 宗馥莉（娃哈哈集團董事長）",
+      "media_ref": ""
+    },
+    {
+      "id": "t5",
+      "kind": "topic",
+      "label": "宗慶後家族",
+      "media_ref": ""
+    },
+    {
+      "id": "t6",
+      "kind": "topic",
+      "label": "`library_slug`（可空）",
+      "media_ref": ""
+    },
+    {
+      "id": "t7",
+      "kind": "topic",
+      "label": "- **studio_title",
+      "media_ref": ""
+    },
+    {
+      "id": "t8",
+      "kind": "topic",
+      "label": "** 平安夜香港開庭",
+      "media_ref": ""
+    },
+    {
+      "id": "t9",
+      "kind": "topic",
+      "label": "宗馥莉守住18億美元",
+      "media_ref": ""
+    },
+    {
+      "id": "t10",
+      "kind": "topic",
+      "label": "非婚生三兄妹要吃掉娃哈哈信託",
+      "media_ref": ""
+    },
+    {
+      "id": "e11",
+      "kind": "person",
+      "label": "主角",
+      "media_ref": ""
+    },
+    {
+      "id": "e12",
+      "kind": "person",
+      "label": "宗馥莉",
+      "media_ref": ""
+    },
+    {
+      "id": "e13",
+      "kind": "object",
+      "label": "娃哈哈集團董事長",
+      "media_ref": ""
+    },
+    {
+      "id": "e14",
+      "kind": "person",
+      "label": "可空",
+      "media_ref": ""
+    },
+    {
+      "id": "e15",
+      "kind": "object",
+      "label": "平安夜香港開庭",
+      "media_ref": ""
+    },
+    {
+      "id": "e16",
+      "kind": "object",
+      "label": "非婚生三兄妹要吃",
+      "media_ref": ""
+    },
+    {
+      "id": "e17",
+      "kind": "object",
+      "label": "掉娃哈哈信託",
+      "media_ref": ""
+    }
+  ],
+  "edges": [
+    {
+      "from": "core",
+      "to": "t1",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t2",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t3",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t4",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t5",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t6",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t7",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t8",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t9",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "t10",
+      "label": ""
+    },
+    {
+      "from": "core",
+      "to": "e11",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e12",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e13",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e14",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e15",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e16",
+      "label": "涉及"
+    },
+    {
+      "from": "core",
+      "to": "e17",
+      "label": "涉及"
+    }
+  ],
+  "panoramas": []
+}

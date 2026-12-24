@@ -1,6 +1,7 @@
 video_id=RjrWmTfsbOs
 privacy=public
 upload_status=uploaded
+title=納德拉｜街頭挽手遛狗外流與雲端席位調價表決席｜2026年12月17日
 published_at=2026-12-17T06:03:50Z
 view_count=6
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/RjrWmTfsbOs
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T10:06:48Z
+online_synced_at=2026-12-24T10:03:36Z
 source=online_refresh
 producer_mp4_mtime=1797487391
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

@@ -1,0 +1,52 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-24_celeb-celeb-topic",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#141820",
+    "fps": 25,
+    "keywords_bg": "#141820"
+  },
+  "resources": {
+    "SHOT-04-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-04",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_04/plate.png",
+      "title": "鏡4 階段｜三月協議與一百零八萬提款",
+      "local_ref": "deliver/shot_pieces/shot_04/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 4,
+      "name": "階段｜三月協議與一百零八萬提款",
+      "t0": "00:00.000",
+      "t1": "00:35.000",
+      "layers": [
+        {
+          "rid": "SHOT-04-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:35.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 4,
+    "kind": "shot_piece"
+  }
+}

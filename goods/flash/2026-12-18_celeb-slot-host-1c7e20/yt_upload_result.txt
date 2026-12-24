@@ -1,6 +1,7 @@
 video_id=ejLKt1uJk8M
 privacy=public
 upload_status=uploaded
+title=貝佐斯｜海濱慢跑同框外流與政府雲端合約續約表決席｜2026年12月18日
 published_at=2026-12-18T00:03:57Z
 view_count=0
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/ejLKt1uJk8M
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-19T22:10:47Z
+online_synced_at=2026-12-24T10:03:35Z
 source=online_refresh
 producer_mp4_mtime=1797552204
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

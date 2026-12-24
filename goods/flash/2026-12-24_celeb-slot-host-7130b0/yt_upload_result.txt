@@ -1,8 +1,9 @@
 video_id=syq_cU_b5Jc
 privacy=public
 upload_status=uploaded
+title=馬斯克｜聖誕發射觀禮並肩外流與星鏈漫遊日租表決席｜2026年12月24日
 published_at=2026-12-23T21:34:05Z
-view_count=60
+view_count=92
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/syq_cU_b5Jc
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:24:00Z
+online_synced_at=2026-12-24T10:03:23Z
 source=online_refresh

@@ -1,7 +1,16 @@
 video_id=wKW2cE0PoDk
 privacy=public
+upload_status=uploaded
+title=埃里森｜個人擔保四百億與華納搶購席｜2026年12月21日
+published_at=2026-12-21T07:34:30Z
+view_count=15
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/wKW2cE0PoDk/edit
 watch=https://youtu.be/wKW2cE0PoDk
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-24T10:03:30Z
+source=online_refresh

@@ -1,8 +1,9 @@
 video_id=rhUb3BJkaYs
 privacy=public
 upload_status=uploaded
+title=祖克柏｜跨年晚會共舞外流與AI聊天留存設定表決席｜2026年12月19日
 published_at=2026-12-19T10:58:33Z
-view_count=68
+view_count=69
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/rhUb3BJkaYs
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-21T06:22:02Z
+online_synced_at=2026-12-24T10:03:32Z
 source=online_refresh

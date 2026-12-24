@@ -1,0 +1,52 @@
+{
+  "schema": "worldlens.storyboard_compose/v1",
+  "slug": "2026-12-24_celeb-celeb-topic",
+  "canvas": {
+    "w": 1920,
+    "h": 1080,
+    "bg": "#141820",
+    "fps": 25,
+    "keywords_bg": "#141820"
+  },
+  "resources": {
+    "SHOT-07-PLATE": {
+      "reuse_key": "plate-2026-12-24_celeb-celeb-topic-shot-07",
+      "kind": "plate_static",
+      "uri": "deliver/shot_pieces/shot_07/plate.png",
+      "title": "鏡7 結尾｜帶走這兩件",
+      "local_ref": "deliver/shot_pieces/shot_07/plate.png"
+    }
+  },
+  "shots": [
+    {
+      "id": 7,
+      "name": "結尾｜帶走這兩件",
+      "t0": "00:00.000",
+      "t1": "00:40.000",
+      "layers": [
+        {
+          "rid": "SHOT-07-PLATE",
+          "z": 10,
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "in": {
+            "at": "00:00.000",
+            "effect": "fade",
+            "dur_sec": 0.35
+          },
+          "out": {
+            "at": "00:40.000",
+            "effect": "cut",
+            "dur_sec": 0
+          }
+        }
+      ]
+    }
+  ],
+  "piece": {
+    "shot_id": 7,
+    "kind": "shot_piece"
+  }
+}

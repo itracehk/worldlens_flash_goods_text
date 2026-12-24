@@ -1,8 +1,9 @@
 video_id=kxcSB0TKd5w
 privacy=public
 upload_status=uploaded
+title=埃里森｜合併慶功首映挽臂外流與Skydance併線裁員表決席｜2026年12月22日
 published_at=2026-12-22T08:04:41Z
-view_count=4
+view_count=20
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/kxcSB0TKd5w
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-22T12:22:25Z
+online_synced_at=2026-12-24T10:03:28Z
 source=online_refresh

@@ -1,6 +1,7 @@
 video_id=LB_m1x7bwMU
 privacy=public
 upload_status=uploaded
+title=馬斯克｜球賽包廂同框外流與超級充電分成表決席｜2026年12月19日
 published_at=2026-12-19T10:38:16Z
 view_count=279
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/LB_m1x7bwMU
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-20T18:08:03Z
+online_synced_at=2026-12-24T10:03:32Z
 source=online_refresh
 producer_mp4_mtime=1797676670
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

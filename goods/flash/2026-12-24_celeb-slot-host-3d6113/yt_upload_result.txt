@@ -1,6 +1,7 @@
 video_id=FUhK3R0qQX4
 privacy=public
 upload_status=uploaded
+title=祖克柏｜聖誕民俗遊行觀禮並肩外流與Threads付費訂閱年約表決席｜2026年12月24日
 published_at=2026-12-23T22:03:36Z
 view_count=0
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/FUhK3R0qQX4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-24T03:24:00Z
+online_synced_at=2026-12-24T10:03:24Z
 source=online_refresh
 producer_mp4_mtime=1798063369
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

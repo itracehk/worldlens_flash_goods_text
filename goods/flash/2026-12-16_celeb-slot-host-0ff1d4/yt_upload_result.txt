@@ -1,6 +1,7 @@
 video_id=dKBA8SiDJUY
 privacy=public
 upload_status=uploaded
+title=黃仁勳｜家宴挽手與出口授權席｜2026年12月16日
 published_at=2026-12-15T17:37:43Z
 view_count=0
 like_count=0
@@ -11,7 +12,7 @@ watch=https://youtu.be/dKBA8SiDJUY
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-16T13:14:05Z
+online_synced_at=2026-12-24T10:03:42Z
 source=online_refresh
 producer_mp4_mtime=1797356205
 producer_host_id=4d342972-f321-4382-a0a3-5454fe610de9

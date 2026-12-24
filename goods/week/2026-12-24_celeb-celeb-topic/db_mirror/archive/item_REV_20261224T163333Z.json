@@ -1,0 +1,88 @@
+{
+  "run": "2026-12-24_celeb-celeb-topic",
+  "stage": "draft",
+  "updated_at": "2026-12-24T12:46:44Z",
+  "narration_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/audio/narration_v2_hormone.txt",
+  "portrait": {
+    "library_slug": null,
+    "file_uri": null,
+    "source_uri": null,
+    "attribution_uri": null,
+    "meta_uri": null,
+    "prompt_uri": null,
+    "openart_history_id": null,
+    "openart_resource_id": null
+  },
+  "deliver": {
+    "vertical_uri": null,
+    "thumb_uri": null,
+    "title_desc_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/deliver/week_yt_title_desc.txt",
+    "cover_preview_uri": null,
+    "video_uri": null
+  },
+  "youtube": {
+    "video_id": null,
+    "watch_uri": null,
+    "studio_uri": null,
+    "privacy": null,
+    "upload_status": null,
+    "thumb_status": null,
+    "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託",
+    "studio_synced_at": null
+  },
+  "channel_key": null,
+  "channel_keys": [],
+  "channel_id": null,
+  "youtube_by_channel": {},
+  "upload_history": [],
+  "narration_archive": [
+    {
+      "uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/audio/archive/narration_v2_hormone_REV_20261224T110708Z.txt",
+      "saved_at": "2026-12-24T11:07:08Z",
+      "note": "narration_v2_hormone.txt｜匯報｜進行式平安夜章",
+      "kind": "redo_snapshot",
+      "source_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/audio/narration_v2_hormone.txt",
+      "part": "narration"
+    },
+    {
+      "uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/audio/archive/narration_v2_hormone_REV_20261224T110708Z.txt",
+      "saved_at": "2026-12-24T11:07:08Z",
+      "note": "narration_v2_hormone.txt｜匯報｜進行式平安夜章",
+      "kind": "write_snapshot",
+      "source_uri": "/Users/dev1012/Projects/worldlens_flash_goods_text/goods/week/2026-12-24_celeb-celeb-topic/audio/narration_v2_hormone.txt"
+    }
+  ],
+  "topic_archive": [],
+  "audio_archive": [],
+  "video_archive": [],
+  "portrait_run_archive": [],
+  "last_error": null,
+  "lifecycle": {
+    "cur_no": 2,
+    "cur_key": "narration",
+    "topic_payload": {
+      "studio_title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託",
+      "gate_check": "門檻自檢｜①過｜②過｜③過｜④過｜⑥過（看戲｜平安夜香港開庭｜18億美元信託戰）",
+      "vs_public": "近窗 YT public 僅 LG 具光謨軸（ZgiZ79u2A8w）｜無娃哈哈／宗馥莉同人同軸｜可過",
+      "hooks": [
+        "情緒：看戲",
+        "錢：18億美元離岸保全",
+        "權：娃哈哈董事長位",
+        "色：非婚生三兄妹／遺囑博弈"
+      ],
+      "risks": null,
+      "k01_at": "2026-12-24T11:04:26Z",
+      "k02_at": null,
+      "knife_summary": "礦泉水帝國接班人，在聖誕前被同父異母三兄妹在香港鉗住18億美元賬戶，錢權色修羅場公開開打。",
+      "topic_brief": "平安夜香港開庭｜離岸信託保全戰（進行中）",
+      "title_desc_stale": false,
+      "title_desc_refresh_reason": "topic_ready_k03",
+      "title_desc_refreshed_at": null
+    },
+    "topic_rank": 1,
+    "topic_recommend": true
+  },
+  "product_code": "匯報",
+  "topic_note": "chat LOCK #1｜online search 2025-12-23/24 香港高院",
+  "title": "平安夜香港開庭：宗馥莉守住18億美元？非婚生三兄妹要吃掉娃哈哈信託"
+}
