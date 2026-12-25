@@ -10,7 +10,7 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-24T10:04:02Z",
+  "recorded_at": "2026-12-25T05:22:14Z",
   "local_kind": "k00",
   "local_kind_label": "開產品 K00",
   "note": "flash_open_product",
@@ -23,7 +23,7 @@
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-24T10:04:02Z"
+    "stamped_at": "2026-12-25T05:22:14Z"
   },
   "ground_place": {
     "host_nickname": "國際視野 MBP",

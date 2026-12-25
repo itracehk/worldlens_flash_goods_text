@@ -10,7 +10,7 @@
   "born_via_label": "手動匯入",
   "origin": "local",
   "origin_label": "手動匯入",
-  "recorded_at": "2026-12-24T10:04:24Z",
+  "recorded_at": "2026-12-25T05:21:57Z",
   "note": "copy from Mini",
   "realm": "local",
   "realm_label": "本機產線（ground）",
@@ -23,7 +23,7 @@
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-24T10:04:24Z"
+    "stamped_at": "2026-12-25T05:21:57Z"
   },
   "ground_place": {
     "host_nickname": "國際視野 MBP",
