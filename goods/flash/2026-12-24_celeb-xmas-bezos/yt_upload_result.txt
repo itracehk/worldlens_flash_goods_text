@@ -1,6 +1,7 @@
 video_id=wxlvCZepY80
 privacy=public
 upload_status=uploaded
+title=聖誕包裹堆滿門口：假期網購跑得比逛店兇，貝佐斯帝國抽的是哪一層便利？
 published_at=2026-12-24T10:31:14Z
 view_count=0
 like_count=0
@@ -11,5 +12,5 @@ watch=https://youtu.be/wxlvCZepY80
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-25T23:54:17Z
+online_synced_at=2026-12-27T03:14:39Z
 source=online_refresh

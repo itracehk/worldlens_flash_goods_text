@@ -1,7 +1,16 @@
 video_id=Sf55oT80E4I
 privacy=public
+upload_status=uploaded
+title=把電商與太空公司綁在同一張臉上的貝佐斯，婚後第一個聖誕卻把比佛利山莊十英畝豪宅變成九零風派對現場，讓新婚姻形象再度佔滿社群。
+published_at=2026-12-26T05:33:38Z
+view_count=39
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/Sf55oT80E4I/edit
 watch=https://youtu.be/Sf55oT80E4I
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-27T15:34:33Z
+source=online_refresh

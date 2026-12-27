@@ -1,7 +1,16 @@
 video_id=3dZadGBYCsM
 privacy=public
+upload_status=uploaded
+title=把電動車、社群與衛星連網握在手裡的馬斯克，十二月十二日卻被加州州長辦公室一句公開嗆聲，把自己最難收場的家族裂縫又推上熱搜。
+published_at=2026-12-26T05:03:24Z
+view_count=136
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/3dZadGBYCsM/edit
 watch=https://youtu.be/3dZadGBYCsM
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-27T15:34:33Z
+source=online_refresh

@@ -1,8 +1,9 @@
 video_id=rFiZckC0wKM
 privacy=public
 upload_status=uploaded
+title=把社群帝國推到日常的祖克柏，聖誕夜兒童醫院探訪後台挽臂卻先刷屏，同一週股東卻要表決頭戴裝置訂閱能不能全家共用、創作者分成要不要上調。
 published_at=2026-12-25T05:53:43Z
-view_count=3
+view_count=4
 like_count=0
 comment_count=0
 stats_source=yt_data_api
@@ -11,5 +12,5 @@ watch=https://youtu.be/rFiZckC0wKM
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-25T23:54:17Z
+online_synced_at=2026-12-27T03:14:39Z
 source=online_refresh
