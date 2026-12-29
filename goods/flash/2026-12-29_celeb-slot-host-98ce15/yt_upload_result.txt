@@ -1,7 +1,10 @@
-video_id=G1Vkr44NIeg
+video_id=auEZceo0dO4
 privacy=public
-studio=https://studio.youtube.com/video/G1Vkr44NIeg/edit
-watch=https://youtu.be/G1Vkr44NIeg
+studio=https://studio.youtube.com/video/auEZceo0dO4/edit
+watch=https://youtu.be/auEZceo0dO4
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+producer_mp4_mtime=1798545566
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=國際視野 MBP
