@@ -1,14 +1,11 @@
-# 快訊選題｜產品ID=2026-12-29_celeb-musk-merge-terminated
-大標：馬斯克｜特斯拉併SpaceX談判終止
-
-## 要点
-
-狀態：已終止
-
-刀：特斯拉與SpaceX合併磋商已終止SEC文件2026年12月7日
-
-vs public：特斯拉SpaceX合併談判終止SEC披露2026年12月
-
-來源：SEC文件與財經報導
-
-gate：①過｜②過｜③過｜④過｜⑥過
+# 選題｜2026-12-29_celeb-musk-merge-terminated
+- studio_title: 馬斯克｜特斯拉併SpaceX談判終止｜2026年12月29日
+- library_slug: elon-musk
+- topic_status: 已終止
+- gate_check: ①帝國席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過（SEC文件：特斯拉與SpaceX合併磋商已終止）
+- vs_public: 特斯拉SpaceX合併談判終止SEC披露｜情緒點：捏一把｜可過
+- hooks:
+  - 情緒：捏一把｜巨艦合體夢當場熄火
+  - SEC文件：合併磋商 terminated（狀態已終止，禁當進行式合併敘事）
+  - 大眾：散戶過期劇本／打工人無終止鍵（車貸學費照跑，頭條一夜換標）
+- risks: 嚴守SEC披露轉述；不作投資建議；口播全華語
