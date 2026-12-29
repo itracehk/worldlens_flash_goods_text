@@ -1,7 +1,7 @@
-video_id=njrJLYtyYzc
+video_id=k5cfA4QItQA
 privacy=public
-studio=https://studio.youtube.com/video/njrJLYtyYzc/edit
-watch=https://youtu.be/njrJLYtyYzc
+studio=https://studio.youtube.com/video/k5cfA4QItQA/edit
+watch=https://youtu.be/k5cfA4QItQA
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred

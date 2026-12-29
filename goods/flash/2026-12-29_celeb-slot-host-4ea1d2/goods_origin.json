@@ -10,20 +10,20 @@
   },
   "born_via": "local",
   "origin": "local",
-  "recorded_at": "2026-12-29T11:46:35Z",
+  "recorded_at": "2026-12-29T11:57:32Z",
   "local_kind": "k00",
   "local_kind_label": "開產品 K00",
   "note": "flash_maker_episode_full",
   "producer_authority": {
     "mp4_relpath": "deliver/yt_upload_vertical.mp4",
-    "mp4_mtime_unix": 1798544787,
-    "mp4_mtime_iso": "2026-12-29T11:46:27Z",
+    "mp4_mtime_unix": 1798545452,
+    "mp4_mtime_iso": "2026-12-29T11:57:32Z",
     "birthplace": {
       "host_nickname": "國際視野 MBP",
       "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
       "out": "worldlens_flash"
     },
-    "stamped_at": "2026-12-29T11:46:35Z"
+    "stamped_at": "2026-12-29T11:57:32Z"
   },
   "ground_place": {
     "host_nickname": "國際視野 MBP",
