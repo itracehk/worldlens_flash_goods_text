@@ -6,5 +6,4 @@
 - 刀一句：股東諮詢票多數贊成約1580億美元CEO薪酬包，實際股票尚未按條件解鎖
 - vs public：特斯拉2026年12月股東會對馬斯克薪酬方案諮詢性表決
 - 貼簽：`馬斯克 · Tesla／SpaceX`
-- 講稿：`audio/narration_v2_hormone.txt`
 - 肖像：重用 `elon-musk`
