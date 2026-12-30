@@ -4,15 +4,15 @@
   "realm_label": "本機產線（ground）",
   "born_at": "2026-12-29T17:56:16Z",
   "birthplace": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
   "cloud_born_at": "2026-12-29T17:56:16Z",
   "grounded_at": "2026-12-29T17:56:16Z",
   "ground_place": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
   "previous_realm": "cloud",
@@ -20,7 +20,18 @@
   "origin": "local",
   "local_kind": "import",
   "local_kind_label": "匯入／手拷",
-  "recorded_at": "2026-12-29T17:56:16Z",
+  "recorded_at": "2026-12-29T19:37:02Z",
   "note": "inferred: ground content over cloud tree",
-  "video_id": "k5cfA4QItQA"
+  "video_id": "k5cfA4QItQA",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1798545452,
+    "mp4_mtime_iso": "2026-12-29T11:57:32Z",
+    "birthplace": {
+      "host_nickname": "國際視野 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-29T19:37:02Z"
+  }
 }

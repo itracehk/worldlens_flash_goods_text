@@ -2,25 +2,32 @@
   "schema": "worldlens.flash.goods_origin/v3",
   "realm": "local",
   "realm_label": "本機產線（ground）",
-  "born_at": "2026-12-29T17:56:16Z",
+  "born_at": "2026-12-29T11:25:33Z",
   "birthplace": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
     "out": "worldlens_flash"
   },
-  "cloud_born_at": "2026-12-29T17:56:16Z",
-  "grounded_at": "2026-12-29T17:56:16Z",
-  "ground_place": {
-    "host_nickname": "ITRACE-MM",
-    "host_id": "4d342972-f321-4382-a0a3-5454fe610de9",
-    "out": "worldlens_flash"
-  },
-  "previous_realm": "cloud",
   "born_via": "local",
   "origin": "local",
-  "local_kind": "import",
-  "local_kind_label": "匯入／手拷",
-  "recorded_at": "2026-12-29T17:56:16Z",
-  "note": "inferred: ground content over cloud tree",
-  "video_id": "auEZceo0dO4"
+  "recorded_at": "2026-12-30T14:32:02Z",
+  "local_kind": "k00",
+  "local_kind_label": "開產品 K00",
+  "note": "flash_maker_episode_full",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1798545566,
+    "mp4_mtime_iso": "2026-12-29T11:59:26Z",
+    "birthplace": {
+      "host_nickname": "國際視野 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2026-12-30T14:32:02Z"
+  },
+  "ground_place": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
 }

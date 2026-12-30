@@ -1,7 +1,15 @@
 video_id=mGIlVfntLfk
 privacy=public
+upload_status=uploaded
+published_at=2026-12-30T03:22:33Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/mGIlVfntLfk/edit
 watch=https://youtu.be/mGIlVfntLfk
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2026-12-30T14:32:32Z
+source=online_refresh

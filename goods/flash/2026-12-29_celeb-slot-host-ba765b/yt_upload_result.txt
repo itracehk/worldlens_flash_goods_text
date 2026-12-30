@@ -9,5 +9,11 @@ stats_source=yt_data_api
 studio=https://studio.youtube.com/video/oXfocKLJ03k/edit
 watch=https://youtu.be/oXfocKLJ03k
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
-online_synced_at=2026-12-29T19:34:55Z
+channel_key=dahang_kuaixun
+thumb=deferred
+online_synced_at=2026-12-29T19:35:16Z
 source=online_refresh
+producer_mp4_mtime=1798545936
+producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
+producer_host_nickname=國際視野 MBP
+=======
