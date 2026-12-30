@@ -1,0 +1,11 @@
+# 選題｜2026-12-31_celeb-slot-host-e5fd7c
+- studio_title: 司法部還在談怎麼拆 Chrome，皮查伊卻把 Gemini 3 焊進你預設瀏覽器——你真的還換得了路嗎？
+- library_slug: sundar-pichai
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝國席過（Alphabet／Google CEO，對外決策面孔）｜②鎖喉帝國過（搜尋、Chrome、Android、雲端綁路人每日入口）｜③華語熟臉過｜④肖像已入庫過（sundar-pichai）｜⑥職業CEO例外不適用（本集刀＝監管拆售救濟×產品焊死預設路徑，一級刀）
+- vs_public: vs public：12-30近窗無皮查伊 public；12-30奧特曼Gemini對撞（sam-altman）情緒：不服｜本集捏一把×Chrome救濟｜可過
+- hooks:
+  - 情緒：捏一把｜法庭談拆瀏覽器，產品卻把三代模型焊進預設分頁
+  - 十二月下旬：美國司法部對谷歌反壟斷救濟方案持續審理，媒體傳可能要求出售 Chrome 或鬆綁預設搜尋
+  - 同期：Gemini 3 更深整合 Chrome 與 Android，創辦人級對手比拼生成式搜尋入口
+- risks: 禁定罪腔；監管程序≤2句；勿複製奧特曼同情緒；口播全華語
