@@ -1,0 +1,11 @@
+# 選題｜2026-12-31_celeb-slot-host-c93e74
+- studio_title: 九十九歲酒業王朝內鬨公開化，女兒與姪子要集團CEO辭職？
+- topic_status: 進行中
+- gate_check: ①帝國席過（王朝創辦人脈絡）｜②鎖喉全球酒飲供應過｜③華語熟臉擦邊｜④肖像庫外｜製片前補庫｜⑥創辦人狠過
+- vs_public: vs public：無同人近作｜情緒點：捏一把｜可過（12/22家族逼宮CEO）
+- hooks:
+  - 情緒：捏一把｜繼承人召集股東會要撤換外聘CEO
+  - 2025年12月22日Fortune/Bloomberg：Romy Castel與Alain Castel要求Gregory Clerc辭職並推動表決
+- risks:
+  - 家族訴訟與表決未定；不作投資建議；庫外新臉
+  - 人物：Pierre Castel王朝／Romy Castel｜庫外肖像（可用創辦人皮）
