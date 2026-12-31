@@ -1,0 +1,12 @@
+# 選題｜2026-12-31_celeb-slot-host-52d5c7
+- studio_title: 特斯拉自己晒年度高光片，卻在同天掛出第四季交車可能不如預期？
+- library_slug: elon-musk
+- topic_status: 進行中
+- gate_check: ①帝國席過｜②鎖喉電動車與AI訂閱過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：第三棟算力與併購終止｜情緒點：羨慕｜可過（新刀12月30日交車前瞻對撞年度Recap）
+- hooks:
+  - 情緒：不服｜一邊放英雄剪輯、一邊掛保守交車數
+  - 2025年12月30日特斯拉官網貼分析師Q4交車均值約42.3萬輛、年減約15%（Bloomberg）
+- risks:
+  - 銷量為前瞻均值非定案；不作投資建議
+  - 來源：Bloomberg 2025-12-30；Teslarati Recap 2025-12-30；Electrek年終檢視公開承諾
