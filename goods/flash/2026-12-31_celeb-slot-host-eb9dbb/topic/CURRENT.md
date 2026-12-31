@@ -1,0 +1,12 @@
+# 選題｜2026-12-31_celeb-slot-host-eb9dbb
+- studio_title: 祖克柏說眼鏡賣量估少三到五倍，元宇宙部門預算卻傳要砍三成？
+- library_slug: mark-zuckerberg
+- topic_status: 進行中
+- gate_check: ①帝國席過｜②鎖喉社群與眼鏡過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：AI代理收購與詐廣訴狀｜情緒點：看戲｜可過（新情緒軸眼鏡爆量對撞元宇宙縮表）
+- hooks:
+  - 情緒：羨慕｜臉上戴AI、帳上砍虛擬世界
+  - 2025年12月稱Ray-Ban Meta需求较初代估計低估3至5倍（Meta／路透）
+- risks:
+  - 隱私爭議點到為止；不作投資建議
+  - 來源：Reuters 2025-12-09；Zuckerberg公開發言；EssilorLuxottica業績會表述
