@@ -1,0 +1,11 @@
+# 選題｜2026-12-31_celeb-slot-host-962792
+- studio_title: 瑞典石油大亨售股退場，Gunvor称要彻底重置公司路線？
+- topic_status: 已落地
+- gate_check: ①帝國席過｜②鎖喉能源貿易過｜③華語熟臉不過（臉生）｜④肖像庫外｜庫外實驗｜⑥創辦人狠過
+- vs_public: vs public：無同人近作｜情緒點：看戲｜可過（12/1創辦人MBO退CEO）
+- hooks:
+  - 情緒：看戲｜創辦人甩持股把公司交給管理層買斷
+  - 2025年12月1日路透：Torbjorn Tornqvist卸任CEO並出售86%持股予員工MBO
+- risks:
+  - ③臉生｜K01實驗｜弱勢華語熟臉；不作投資建議
+  - 人物：Torbjorn Tornqvist（Gunvor）｜庫外肖像｜③實驗
