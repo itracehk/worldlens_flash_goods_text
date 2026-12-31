@@ -1,0 +1,11 @@
+# 選題｜2026-12-31_celeb-slot-host-e49522
+- studio_title: 阿爾諾領耶魯傳奇領導獎，卻說接班人十年後再談？
+- topic_status: 進行中
+- gate_check: ①帝國席過｜②鎖喉奢侈品消費過｜③華語熟臉過｜④肖像庫外｜製片前補庫｜⑥創辦人狠過
+- vs_public: vs public：無同人近作｜情緒點：羨慕｜可過（12/17接班話術對撞王朝敘事）
+- hooks:
+  - 情緒：羨慕｜帝王頒獎台上把接班人問題推十年
+  - 2025年12月17日耶魯Legend in Leadership：Bernard Arnault稱十年後再談接班
+- risks:
+  - 家族接班傳聞未定；不作投資建議；庫外新臉
+  - 人物：Bernard Arnault｜庫外肖像
