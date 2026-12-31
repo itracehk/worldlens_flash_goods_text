@@ -1,0 +1,12 @@
+# 選題｜2026-12-31_celeb-slot-host-88d8cc
+- studio_title: 奧特曼剛把OpenAI改成營利架構，加州卻出現選票想翻案？
+- library_slug: sam-altman
+- topic_status: 進行中
+- gate_check: ①帝國席過｜②鎖喉AI訂閱過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：兆美元掛牌傳聞｜情緒點：羨慕｜可過（新刀12月慈善資產保護倡議立案）
+- hooks:
+  - 情緒：不服｜檢察長十月放行重組，倡議卻要重審慈善殼
+  - 2025年12月加州倡議立案，擬設委員會審2024年以來研究型非營利改組（SF Standard／WSJ）
+- risks:
+  - 訴訟與倡議進行中勿定罪；不作投資建議
+  - 來源：California AG 2025-10-28聲明；SF Standard 2025-12-03；OpenAI回應稱baseless
