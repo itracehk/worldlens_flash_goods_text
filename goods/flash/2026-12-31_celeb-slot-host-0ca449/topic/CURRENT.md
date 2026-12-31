@@ -1,0 +1,11 @@
+# 選題｜2026-12-31_celeb-slot-host-0ca449
+- studio_title: Lululemon創辦人發動董事改選，瑜伽帝国CEO離場後誰接棒？
+- topic_status: 進行中
+- gate_check: ①帝國席過（創辦人主敘）｜②鎖喉運動精品消費過｜③華語熟臉擦邊（需補品牌脈絡）｜④肖像庫外｜製片前補庫｜⑥創辦人狠過
+- vs_public: vs public：無同人近作｜情緒點：看戲｜可過（12/29創辦人proxy fight）
+- hooks:
+  - 情緒：看戲｜創辦人提名三席搶改組董事會
+  - 2025年12月29日路透：Chip Wilson提名三名獨立董事，CEO Calvin McDonald一月離任後無正式接班人
+- risks:
+  - 改選結果未定；不作投資建議；庫外新臉｜K01實驗
+  - 人物：Chip Wilson（Lululemon創辦人）｜來源：Reuters 2025-12-29｜庫外肖像
