@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-e8f776
+- studio_title: 孫正義買下SkyVault又賣回，輝達點名的模組資料中心為何閃退？
+- library_slug: masayoshi-son
+- topic_status: 已落地
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉AI基建與算力過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：SoftBank擱置SB Energy上市五千億融資卡關｜情緒點：捏一把｜可過（看戲軸SkyVault閃賣非同軸）
+- hooks:
+  - 情緒：看戲｜九月買進十二月賣回，走私調查陰影先退一步
+  - 2026年12月12日WSJ等：SoftBank買下SkyVault後迅速賣回創辦人；憂與美調查中晶片流向案前高管關聯；OpenAI曾退出Lordstown合作
+- risks:
+  - 據媒體轉述，未證實關聯；非投資建議｜來源：WSJ/Investing.com 2026-12-12；Nvidia GTC合作名單未含SkyVault
+  - 來源：WSJ/Investing.com 2026-12-12
