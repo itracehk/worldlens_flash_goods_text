@@ -1,0 +1,13 @@
+# 選題｜2027-01-02_celeb-slot-host-0b3b7c
+- studio_title: 機構股東逼問阿爾諾接班，他卻說十年後再談？
+- library_slug: bernard-arnault
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉奢侈品消費過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：近作「中國奢侈品賣不動…」2027-01-01_celeb-slot-host-b04342 public｜情緒點：看戲｜可過（不服新軸機構股東逼問接班透明度）
+- hooks:
+  - 情緒：不服｜大戶公開要接班清單，家族席仍說十年後再談
+  - 2026年1月26日路透：DWS、Edmond de Rothschild 等LVMH機構股東稱接班規劃不透明已成治理折價
+  - 2026年1月1日：LVMH時尚集團CEO換由貝加利接任，托萊達諾改任特別顧問；阿爾諾十二月CNBC仍稱接班話題十年後再答
+- risks:
+  - 治理爭議為公開報導；禁投資建議；來源：Reuters 2026-01-26；LVMH 2025-12-02；CNBC 2025-12-17
+  - 人物：Bernard Arnault／LVMH創辦人實控；刀齡：約72h內機構表態＋元月人事洗牌
