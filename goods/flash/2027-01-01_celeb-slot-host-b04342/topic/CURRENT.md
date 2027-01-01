@@ -1,0 +1,11 @@
+# 選題｜2027-01-01_celeb-slot-host-b04342
+- studio_title: 中國奢侈品賣不動，阿爾諾頒獎台上卻說接班十年後再談？
+- library_slug: bernard-arnault
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉奢侈品消費過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：今日黃仁勳看戲稅單、庫克羨慕圍牆、祖克柏不服稅檔｜情緒點：看戲｜可過（奢侈帝王×景氣下行與接班拖延新餡）
+- hooks:
+  - 情緒：看戲｜店面冷清照片滿網，台上卻說接班人十年後再談
+  - 2026年1月多家路透與歐媒：LVMH在中國與遊客零售轉弱下銷售展望承壓
+  - 2025年12月17日耶魯Legend in Leadership：阿爾諾稱接班話題十年後再談
+- risks: 銷售與漲價為媒體轉述；禁投資建議；來源：Reuters/Bloomberg 2026-01；Yale SOM 2025-12-17
