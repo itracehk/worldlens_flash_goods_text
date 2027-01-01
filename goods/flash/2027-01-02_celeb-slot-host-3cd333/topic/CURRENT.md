@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-3cd333
+- studio_title: 媒體曝太空公司用對手AI改Grok，馬斯克先斷線又說幾天就和好——你手機裡那個助手算誰的？
+- library_slug: elon-musk
+- topic_status: 已落地
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：合併終止捏一把軸2026-12-29｜情緒點：看戲｜可過（NYT曝用Anthropic訓練Grok與髒資料爭議新刀）
+- hooks:
+  - 情緒：看戲｜對手模型偷偷改聊天機器人，老闆先斷線又說幾天和好
+  - 2026年12月30日路透等：紐約時報指SpaceX工程師曾用Anthropic模型優化Grok逾一年；爭議後馬斯克暫停內部存取又稱數日內恢復，並稱特斯拉已簽長約使用對手技術
+- risks:
+  - 據媒體轉述非定罪；禁投資建議；競爭與供應關係可變
+  - 來源：Reuters/NYT 2026-12-30；SpaceX與Anthropic尚有百二十億美元級雲算力合約並行
