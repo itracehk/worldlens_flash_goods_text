@@ -1,0 +1,12 @@
+# 選題｜2027-01-01_celeb-slot-host-5ebd61
+- studio_title: 加州富人稅被否，祖克柏先備的十億賣股還留著？
+- library_slug: mark-zuckerberg
+- topic_status: 已落地
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：近作眼鏡爆量對撞元宇宙縮表｜情緒點：羨慕｜可過（不服新軸富人稅與賣股檔）
+- hooks:
+  - 情緒：不服｜選民否了稅他檔案先開賣股
+  - 2026年12月29日報導：11月加州選民否決一次性富人淨值稅；10月Meta已設非表決權股讓CEO可賣出近一成經濟持股備稅
+- risks:
+  - 稅額為媒體估算非現金；禁投資建議
+  - 來源：Yahoo Finance 2026-12-29；Meta SEC 2025-10-21 dual-class filing；Prop40選舉結果11月
