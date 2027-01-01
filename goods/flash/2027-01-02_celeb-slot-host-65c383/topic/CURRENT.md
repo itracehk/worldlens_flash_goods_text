@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-65c383
+- studio_title: 廣告先喊AI助手今年上線，庫克轉身簽對手Gemini養Siri？
+- library_slug: tim-cook
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥降權（職業CEO｜Siri延宕×Gemini多年合約一級刀過）
+- vs_public: vs public：1-1庫克羨慕歐盟另類商店軸（未public）｜情緒點：不服｜可過（Gemini救Siri×延期廣告新刀）
+- hooks:
+  - 情緒：不服｜預告先放AI助手，上市前改找對手模型
+  - 2026年1月12日蘋果與谷歌宣布多年合作，Gemini將支援新一代Apple基礎模型與個人化Siri；2025年3月蘋果已承認Siri升級需更久、延至2026年；1月29日財報會庫克稱合作為Siri個人化基礎
+- risks:
+  - 合作條款未披露；功能時程仍寫2026年內；禁投資建議
+  - 來源：Reuters/CNBC 2026-01-12；Six Colors 2026-01-29財報轉錄
