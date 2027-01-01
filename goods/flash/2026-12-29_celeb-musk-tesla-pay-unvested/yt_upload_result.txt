@@ -2,7 +2,7 @@ video_id=RYhk0-yA9h8
 privacy=public
 upload_status=uploaded
 published_at=2026-12-29T07:07:59Z
-view_count=244
+view_count=489
 like_count=1
 comment_count=0
 stats_source=yt_data_api
@@ -11,9 +11,6 @@ watch=https://youtu.be/RYhk0-yA9h8
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
-<<<<<<< Updated upstream
-online_synced_at=2026-12-29T19:34:55Z
-=======
-online_synced_at=2026-12-29T19:35:17Z
->>>>>>> Stashed changes
+online_synced_at=2027-01-01T03:06:12Z
 source=online_refresh
+=======

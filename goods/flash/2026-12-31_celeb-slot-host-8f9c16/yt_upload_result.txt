@@ -1,7 +1,15 @@
 video_id=b1dDg62r0-c
 privacy=public
+upload_status=uploaded
+published_at=2026-12-30T23:04:16Z
+view_count=0
+like_count=0
+comment_count=0
+stats_source=yt_data_api
 studio=https://studio.youtube.com/video/b1dDg62r0-c/edit
 watch=https://youtu.be/b1dDg62r0-c
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
 channel_key=dahang_kuaixun
 thumb=deferred
+online_synced_at=2027-01-01T03:06:07Z
+source=online_refresh

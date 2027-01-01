@@ -2,20 +2,16 @@ video_id=qcZjg9qWI8U
 privacy=public
 upload_status=uploaded
 published_at=2026-12-29T12:11:51Z
-view_count=1
+view_count=0
 like_count=0
 comment_count=0
 stats_source=yt_data_api
 studio=https://studio.youtube.com/video/qcZjg9qWI8U/edit
 watch=https://youtu.be/qcZjg9qWI8U
 channel_id=UCk5HsRpgBAfxgthEmhzJM3g
-<<<<<<< Updated upstream
-online_synced_at=2026-12-29T19:34:55Z
-=======
 channel_key=dahang_kuaixun
 thumb=deferred
-online_synced_at=2026-12-29T19:35:16Z
->>>>>>> Stashed changes
+online_synced_at=2027-01-01T03:06:11Z
 source=online_refresh
 producer_mp4_mtime=1798546284
 producer_host_id=ae63b8d1-340c-4d4f-a172-d888525bc89d
