@@ -1,0 +1,12 @@
+# 選題｜2027-01-01_celeb-slot-host-6a4e40
+- studio_title: 財經訪談問八億稅單，黃仁勳說他一次都沒想過？
+- library_slug: jensen-huang
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：加州富人稅被否祖克柏賣股檔｜情緒點：不服｜可過（黃仁勳看戲軸對撞同議題）
+- hooks:
+  - 情緒：看戲｜八億稅單他說沒想過
+  - 2026年1月6–7日彭博／CNBC：黃仁勳稱對加州擬議一次性富人淨值稅 perfectly fine、從未想過
+- risks:
+  - 稅額為媒體估算；禁投資建議；不作個人定罪
+  - 來源：CNBC Make It 2026-01-07；Forbes 2026-01-06；加州擬議5%淨值稅尚須蒐集簽名上2026年11月公投
