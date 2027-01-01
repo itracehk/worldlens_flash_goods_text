@@ -1,0 +1,11 @@
+# 選題｜2027-01-01_celeb-slot-host-e5ed9e
+- studio_title: 拉斯維加斯剛亮燈，蘇姿丰說AI筆電全面鋪貨，你還在搶不到顯卡的候補名單？
+- library_slug: lisa-su
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉換機與算力過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：12-31蘇姿丰近作無public；12-28蘇姿丰捏一把推理缺貨｜情緒點：羨慕｜可過（CES鋪貨演說×消費端搶卡新軸）
+- hooks:
+  - 情緒：羨慕｜台上喊AI筆電遍地，台下卻刷不出原價顯卡
+  - 2026年1月6日AMD在CES主題演講推AI PC與新一代表Ryzen全面上市節奏
+  - 2026年1月上旬多家科技媒體：遊戲顯卡零售仍缺貨、第三方轉售價高於建議售價
+- risks: 缺貨為市場轉述；禁投資建議；來源：AMD CES 2026 keynote；Reuters/Tech media 2026-01
