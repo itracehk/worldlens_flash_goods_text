@@ -1,0 +1,12 @@
+# 選題｜2027-01-01_celeb-slot-host-ac48e2
+- studio_title: 法庭逼共享搜索數據，皮查說這等於把公司核心拆出去？
+- library_slug: sundar-pichai
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：近12h無皮查public；12-09皮查歐盟內容門看戲軸｜情緒點：捏一把｜可過（DOJ搜索數據共享證詞新軸）
+- hooks:
+  - 情緒：捏一把｜法院要開搜索底庫，廣告主跟著發抖
+  - 2025年12月下旬—2026年12月：Mehta法官搜索壟斷補救階段；皮查12月出庭稱強制共享用戶搜索行為數據與索引等於de facto divestiture，會讓搜索研發不可持續；DOJ提案邊際成本授權、技術委員會訂價爭議持續
+- risks:
+  - 司法程序進行中非終局；禁投資建議
+  - 來源：Reuters/Bloomberg/The Verge 2025-12 證詞報導；ppc.land 2026-12 補救訴訟文件
