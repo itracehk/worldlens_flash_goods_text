@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-b6e1b5
+- studio_title: SoftBank擱置SB Energy上市，孫正義五千億美元AI資料中心融資傳卡關？
+- library_slug: masayoshi-son
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉AI訂閱與算力過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：近作無孫正義人｜近窗多捏一把／不服軸｜情緒點：捏一把｜可過（資料中心IPO與融資新刀）
+- hooks:
+  - 情緒：捏一把｜五百億園區慶功九個月後上市計畫先按暫停
+  - 2026年12月24–25日彭博等：SoftBank擱置SB Energy IPO；俄亥俄五千億美元級AI基建融資與輝達備用信貸疑問；借貸成本上升
+- risks:
+  - 據媒體與知情人士轉述，非投資建議；融資條款可變
+  - 來源：Bloomberg/Yahoo 2026-12-24、Japan Times 2026-12-25；日本經濟新聞2026-12-14信用風險
