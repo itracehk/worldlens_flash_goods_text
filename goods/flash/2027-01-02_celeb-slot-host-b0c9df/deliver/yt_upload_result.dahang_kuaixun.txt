@@ -1,0 +1,7 @@
+video_id=FkePU4IMU5s
+privacy=public
+studio=https://studio.youtube.com/video/FkePU4IMU5s/edit
+watch=https://youtu.be/FkePU4IMU5s
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

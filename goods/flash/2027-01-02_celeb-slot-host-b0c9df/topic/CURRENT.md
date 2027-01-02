@@ -1,0 +1,11 @@
+# 選題｜2027-01-02_celeb-slot-host-b0c9df
+- studio_title: 跨年開盤蘇姿丰往上彈的同一天，ChatGPT跟TensorWave簽四百五十七兆瓦Helios六年專櫃——你下一則對話算力要排誰後面？
+- library_slug: lisa-su
+- topic_status: 進行中
+- gate_check: ①帝國席過（AMD董事長兼執行長，AI機櫃與雲端客戶對外決策面孔）｜②鎖喉帝國過（遊戲主機、筆電、企業訓練與ChatGPT背後算力訂閱鎖路人帳單）｜③華語熟臉過｜④肖像已入庫過（lisa-su）｜⑥實控狠過（2027年1月2日媒體轉述TensorWave與OpenAI簽六年約供四百五十七兆瓦專用容量，以Instinct MI455X Helios機櫃承載、二零二七年上半年起量、二零二八年初滿載，屬十月以來六吉瓦AMD夥伴首個公開點名neocloud一級刀）
+- vs_public: vs public：1-1 e5ed9e CES AI筆電鋪貨缺顯卡｜情緒點：羨慕｜1-12-31 b59aa2 北京聯想十五趴稅｜情緒點：看戲｜本槽捏一把｜可過（OpenAI專櫃六年約×跨年期貨算力新軸）
+- hooks:
+  - 情緒：捏一把｜ChatGPT先鎖四百五十七兆瓦機櫃六年，你下一則對話算力排誰後面
+  - 2027年1月2日New Market Perspective等：TensorWave與OpenAI簽六年約，以AMD Instinct MI455X Helios機櫃供四百五十七兆瓦專用算力，二零二七年上半年起線、二零二八年初達滿載
+  - 2026年11月16日Telecom Gazette／data center媒體：合約為十月OpenAI與AMD六吉瓦夥伴下首個公開點名neocloud部署；同日AMD股價跨年後開盤上揚
+- risks: 嚴守公開轉述；不作壟斷定罪；禁投資建議；口播全華語；避開近作CES消費端缺貨與華府出口稅雙拍
