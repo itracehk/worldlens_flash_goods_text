@@ -1,0 +1,7 @@
+video_id=IqGTX8R3G30
+privacy=public
+studio=https://studio.youtube.com/video/IqGTX8R3G30/edit
+watch=https://youtu.be/IqGTX8R3G30
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred

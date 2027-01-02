@@ -1,0 +1,11 @@
+# 選題｜2027-01-02_celeb-slot-host-32ec4b
+- studio_title: 荷蘭禁賣Meta智慧眼鏡還日罰十萬歐，祖克柏卻說要上訴？
+- library_slug: mark-zuckerberg
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝國席過（Meta創辦人兼CEO）｜②鎖喉帝國過（社群與智慧眼鏡）｜③華語熟臉過｜④肖像庫mark-zuckerberg過｜⑥創辦人狠過
+- vs_public: vs public：Threads三億裁員軸（e0bf78）｜情緒點：捏一把｜本集荷蘭禁售眼鏡×日罰十萬歐＝不服｜可過
+- hooks:
+  - 情緒：不服｜法院先下架眼鏡，他還要你不被路人鏡頭掃進AI
+  - 狀態：進行中｜2026-12-24荷蘭法院臨時裁定禁售並禁AI訓練；Meta上訴中；1月18日起日罰十萬歐（AP／BBC／CNBC）
+  - 一級刀：出口門＋監管裁定＋路人隱私鎖喉（戴眼鏡陌生人＝你的臉進模型）
+- risks: 據公開法院摘要與媒體轉述；禁投資建議；已購眼鏡使用權法院未全面禁止
