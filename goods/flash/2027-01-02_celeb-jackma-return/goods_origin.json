@@ -1,0 +1,33 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2027-01-02T03:52:17Z",
+  "birthplace": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "born_via": "local",
+  "origin": "local",
+  "recorded_at": "2027-01-02T04:19:34Z",
+  "local_kind": "topic",
+  "local_kind_label": "選題 K01",
+  "note": "K01華人五題測試取向",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1798863567,
+    "mp4_mtime_iso": "2027-01-02T04:19:27Z",
+    "birthplace": {
+      "host_nickname": "國際視野 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2027-01-02T04:19:34Z"
+  },
+  "ground_place": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
+}
