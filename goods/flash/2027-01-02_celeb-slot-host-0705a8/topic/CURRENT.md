@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-0705a8
+- studio_title: 聖誕夜駭客拷走Gemini 4程式碼，Alphabet向SEC報重大資安——皮查伊還護得住搜索帝國嗎？
+- library_slug: sundar-pichai
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝國席過（Alphabet／Google CEO，資安對外面孔）｜②鎖喉過（Gemini／搜尋／雲綁路人日活入口）｜③華語熟臉過｜④肖像已入庫過（sundar-pichai）｜⑥降權（職業CEO｜FORCE_PERSON｜12/29重大資安8-K＋核心模型程式外洩一級刀）
+- vs_public: vs public：0780a8羨慕收購電力｜ac48e2捏一把法庭數據｜e5fd7c捏一把Chrome｜情緒點：不服｜可過（聖誕測試環境外洩×SEC material新軸）
+- hooks:
+  - 情緒：不服｜聖誕駭客拷走兩版Gemini 4程式，母公司隔天丟重大資安文件
+  - 2026-12-24至25日：Google公告獨立雲端測試環境遭入侵，攻擊者利用員工憑證拷貝Gemini 4 Hydrogen與Carbon程式碼；12-29 Alphabet依8-K Item 1.05向SEC通報重大資安事件；公司稱無客戶資料外洩、已阻斷存取並配合執法調查
+- risks:
+  - 嚴守Google公告與8-K表述；未證實權重是否外洩勿寫定局；禁投資建議；避開電力收購／法庭共享數據近作雙拍
+  - 人物：皮查伊 Sundar Pichai｜來源：Google Security Blog 2026-12-29、Alphabet Form 8-K、CNBC／Business Insider轉述｜刀齡：72h內官宣

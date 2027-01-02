@@ -1,0 +1,33 @@
+{
+  "schema": "worldlens.flash.goods_origin/v3",
+  "realm": "local",
+  "realm_label": "本機產線（ground）",
+  "born_at": "2027-01-02T12:06:42Z",
+  "birthplace": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  },
+  "born_via": "local",
+  "origin": "local",
+  "recorded_at": "2027-01-02T12:12:02Z",
+  "local_kind": "topic",
+  "local_kind_label": "選題 K01",
+  "note": "無頭K01 FORCE_PERSON sundar-pichai",
+  "producer_authority": {
+    "mp4_relpath": "deliver/yt_upload_vertical.mp4",
+    "mp4_mtime_unix": 1798891912,
+    "mp4_mtime_iso": "2027-01-02T12:11:52Z",
+    "birthplace": {
+      "host_nickname": "國際視野 MBP",
+      "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+      "out": "worldlens_flash"
+    },
+    "stamped_at": "2027-01-02T12:12:02Z"
+  },
+  "ground_place": {
+    "host_nickname": "國際視野 MBP",
+    "host_id": "ae63b8d1-340c-4d4f-a172-d888525bc89d",
+    "out": "worldlens_flash"
+  }
+}
