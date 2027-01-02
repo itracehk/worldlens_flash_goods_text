@@ -1,0 +1,7 @@
+video_id=VfaMaialWS4
+privacy=public
+studio=https://studio.youtube.com/video/VfaMaialWS4/edit
+watch=https://youtu.be/VfaMaialWS4
+channel_id=UCk5HsRpgBAfxgthEmhzJM3g
+channel_key=dahang_kuaixun
+thumb=deferred
