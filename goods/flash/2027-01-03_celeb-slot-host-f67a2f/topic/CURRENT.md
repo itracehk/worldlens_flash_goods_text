@@ -1,0 +1,12 @@
+# 選題｜2027-01-03_celeb-slot-host-f67a2f
+- studio_title: 馬斯克元旦又買一棟AI訓練樓要湊近兩千兆瓦，同一天卻說自動駕駛出租車還藏著沒曝光的功能——你車上那顆腦最後算誰家的？
+- library_slug: elon-musk
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：2027-01-02_celeb-slot-host-32a247 public｜情緒點：不服｜可過（xAI第三棟2GW×Cybercab隱藏功能＝羨慕）
+- hooks:
+  - 情緒：羨慕｜別人還在租雲，他已按棟買機房還嗆對手
+  - 2025年12月30日至2026年1月2日馬斯克在X稱xAI購入第三棟「MACROHARDR」，訓練算力目標近2GW，外媒指孟菲斯Colossus集群；1月2日另稱Cybercab表面下還有很多不顯眼設計
+- risks:
+  - 擴產與入市時程仍變數；禁投資建議；來源：路透/Yahoo Finance/Teslarati轉述
+  - 來源：Reuters via Yahoo 2026-01-02；Teslarati 2026-01-02
