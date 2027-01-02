@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-807723
+- studio_title: 納德拉升格老將掌商業帝國，自己押AI戰場還傳逼高管表態——你的Office還聽誰的？
+- library_slug: satya-nadella
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝國席過（微軟執行長）｜②鎖喉過（365／Teams／Azure訂閱）｜③華語熟臉過｜④肖像已入庫過｜⑥降權（職業CEO｜FORCE_PERSON｜董事席政變＋高管去留表態一級刀）
+- vs_public: vs public：57e9f4看戲財報積壓｜b200f3羨慕國防雲｜5e847f不服漲價｜情緒點：捏一把｜可過（商業線換帥×接班試煉新刀）
+- hooks:
+  - 情緒：捏一把｜商業帝國另立CEO，執行長親押AI還傳喊高管選邊
+  - 2025年10月至2026年1月公開報導：納德拉擢升Judson Althoff為商業業務CEO統括行銷銷售營運；Financial Times等轉述組織重組亦涉及接班路線試探；Business Insider引內部文件與員工稱推動AI轉型須高管表態投入強度
+- risks:
+  - 嚴守媒體轉述；接班試探未官宣勿判定局；禁投資建議；避開財報積壓近作雙拍
+  - 人物：納德拉 Satya Nadella｜來源：FT 2025-12組織報導、TOI 2026-01-02綜述、Business Insider 2025-12-17｜刀齡：72h內綜述＋進行中重組
