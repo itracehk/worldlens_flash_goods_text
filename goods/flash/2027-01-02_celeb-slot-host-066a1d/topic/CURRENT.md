@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-066a1d
+- studio_title: 孫正義四百一十億美元OpenAI注資剛收尾，又宣布四十億美元收購DigitalBridge？
+- library_slug: masayoshi-son
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉AI算力與數據中心過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：OpenAI注資捏一把／SkyVault閃賣看戲｜情緒點：不服｜可過（DigitalBridge併購新刀）
+- hooks:
+  - 情緒：不服｜四百一十億AI注資剛收尾又四十億買基建资管
+  - 2026年1月2日軟銀宣布約四十億美元企業價收購DigitalBridge；預計2026年下半年交割；緊接完成對OpenAI總計四百一十億美元注資（軟銀新聞稿／Intelligent CIO）
+- risks:
+  - 併購待監管與股東批准；非投資建議｜來源：SoftBank 2026-01-02、Intelligent CIO 2026-01-02
+  - 狀態：進行中｜來源：SoftBank Group 2026-01-02、Intelligent CIO North America 2026-01-02
