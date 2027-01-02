@@ -1,0 +1,12 @@
+# 選題｜2027-01-03_celeb-slot-host-56cec0
+- studio_title: 華納董事會一紙信叫股東別接兒子收購，艾利森四百億美元個人擔保卻早就押在派拉蒙敵意要约上？
+- library_slug: larry-ellison
+- topic_status: 進行中
+- gate_check: ①帝國席過｜②鎖喉雲端與娛樂控股過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：2027-01-02_celeb-slot-host-ea114b public｜情緒點：看戲｜可過（新刀2026年1月7日董事會信一致拒Paramount修訂收購×捏一把軸）
+- hooks:
+  - 情緒：捏一把｜董事會說槓桿像賭局，父親信用卻先上桌
+  - 2026年1月7日WBD董事會致股東信重申Netflix協議，稱Paramount修訂收購高槓桿風險（路透）
+- risks:
+  - 併購未成勿寫定局；不作投資建議；口播全華語
+  - 來源：Reuters 2026-01-07；CNN對埃里森擔保表述；Paramount延長要约至2026-02-20
