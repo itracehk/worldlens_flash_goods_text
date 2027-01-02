@@ -1,0 +1,12 @@
+# 選題｜2027-01-02_celeb-slot-host-d6547c
+- studio_title: 史上最大兩百億美元買Groq資產，黃仁勳內部信仍說沒收購整家公司——你掛的推理API下一季算不算被他綁死？
+- library_slug: jensen-huang
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝國席過（輝達創辦人兼執行長，對外併購與授權決策面孔）｜②鎖喉帝國過（雲端大模型推理API與企業算力訂閱鎖開發者帳單）｜③華語熟臉過｜④肖像已入庫過（jensen-huang）｜⑥創辦人狠過（2027年1月2日媒體轉述以約二百億美元取得Groq資產授權、創辦人Jonathan Ross等核心團隊轉入輝達，黃仁勳內部信稱整合低延遲推理晶片、Groq仍獨立營運，身價賭局級授權交割一級刀）
+- vs_public: vs public：1-2捏一把H20許可bdfb8a、1-1看戲稅單6a4e40｜情緒點：不服｜可過（Groq資產二百億交割×人才收編新刀）
+- hooks:
+  - 情緒：不服｜兩百億買資產收人不買公司
+  - 2027年1月2日CNBC／路透等：輝達以約二百億美元取得Groq資產授權，Groq創辦人Jonathan Ross與總裁Sunny Madra等轉入輝達；黃仁勳致員工信稱整合低延遲推理處理器進AI工廠架構，Groq公司續獨立、GroqCloud不中斷
+- risks:
+  - 嚴守公開轉述；不作壟斷定罪；禁投資建議；口播全華語
+  - 來源：CNBC/Reuters/PM360 2027-01-02；Groq官方博客2026-12授權公告
