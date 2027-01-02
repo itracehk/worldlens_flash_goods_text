@@ -1,0 +1,13 @@
+# 選題｜2027-01-03_celeb-slot-host-af91cd
+- studio_title: 拉斯維加斯展館裡，幾乎每台新筆電鍵盤旁都貼著同一個助手名字；納德拉當場說，Windows 就要變成裝進你口袋的 AI 作業系統。
+- library_slug: satya-nadella
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：2027-01-02_celeb-slot-host-57e9f4 public｜情緒點：看戲｜2027-01-02_celeb-slot-host-b200f3 public｜情緒點：羨慕｜2027-01-02_celeb-slot-host-807723 public｜情緒點：捏一把｜本集不服｜可過（CES Copilot鋪貨×企業GPU排隊新軸）
+- hooks:
+  - 情緒：不服｜展場把助手當標配送進消費者口袋，企業端卻還在等雲端機櫃配額
+  - 2027年1月拉斯維加斯CES：微軟與OEM連番發表Copilot+ PC，納德拉稱Windows走向「AI作業系統」；同週媒體引述多家企業客戶Azure GPU配額仍須等待數月（彭博／The Verge／微軟 CES 2027發表綜述）
+  - risks: 依公開報導轉述；產能與產品時程仍變數；禁投資建議；口播全華語
+- risks:
+  - 依公開報導轉述；產能與產品時程仍變數；禁投資建議；口播全華語
+  - 狀態：進行中｜來源：Microsoft CES 2027發表；Bloomberg/The Verge 企業雲配額綜述
