@@ -1,0 +1,13 @@
+# 選題｜2027-01-03_celeb-slot-host-658cf4
+- studio_title: 拉斯維加斯滿展台廠喊AI筆電升級，庫克卻把語音助手交給對手養——你的iPhone還得等？
+- library_slug: tim-cook
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：2027-01-02_celeb-slot-host-65c383 public｜情緒點：不服｜2027-01-01_celeb-slot-host-7c2fd5 public｜情緒點：羨慕｜本集捏一把｜可過（CES夥伴鋪貨×Siri延遲交棒Gemini新軸）
+- hooks:
+  - 情緒：捏一把｜展場遍地AI筆電喊換機，蘋果掌門卻承認自家語音助手還要再養
+  - 2027年1月拉斯維加斯CES：聯想、惠普等PC廠連番發AI筆電與Copilot+規格；蘋果2025年12月宣布與Google合作以Gemini強化Siri，工程團隊對外稱多數功能要推遲至2026年甚至更晚（路透／彭博／The Verge）
+- risks:
+  - 依公開報導轉述；產品時程可變；禁投資建議；口播全華語
+  - 狀態：進行中｜來源：Reuters/Bloomberg/The Verge 2025-12；CES 2027 OEM發表綜述
+  - 狀態：進行中｜來源：Reuters/Bloomberg/The Verge 2025-12 Siri-Gemini；CES 2027 PC OEM發表綜述
