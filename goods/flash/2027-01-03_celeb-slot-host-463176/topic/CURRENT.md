@@ -1,0 +1,13 @@
+# 選題｜2027-01-03_celeb-slot-host-463176
+- studio_title: 蘇姿丰去年還親自主持拉斯維加斯全場，今年開場卻換成另一位掌門上台。
+- library_slug: lisa-su
+- topic_status: 進行中
+- gate_check: 門檻自檢｜①帝王席過｜②鎖喉帝國過｜③華語熟臉過｜④肖像已入庫過｜⑥創辦人狠過
+- vs_public: vs public：2027-01-02_celeb-slot-host-b0c9df public｜情緒點：捏一把｜本集不服｜可過（CES主舞台換人×聯想Sphere同框英特爾新軸）
+- hooks:
+  - 情緒：不服｜去年還是她站滿場頭條，今年自家發表會換人，她轉去幫別人站台
+  - 2027年1月5日AMD CES記者會改由運算與顯示業務主管Jack Huynh主講；蘇姿丰去年曾親自主持CES 2026全場keynote（路透／AMD官網）
+  - 2027年1月6日蘇姿丰將現身聯想Tech World，與英特爾執行長Lip-Bu Tan、LeCun等同台談混合式AI（Lenovo新聞稿2026-12-10）
+- risks:
+  - 依公開報導轉述；產品與發表內容仍變數；禁投資建議；口播全華語
+  - 狀態：進行中｜來源：AMD CES頁；Digital Citizen 2027-01-01；Lenovo 2026-12-10；Herald 2027-01-02
